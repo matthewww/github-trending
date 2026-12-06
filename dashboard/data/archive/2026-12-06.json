@@ -1,0 +1,6165 @@
+{
+  "generated_at": "2026-12-06T19:13:18.113701Z",
+  "as_of_date": "2026-12-06",
+  "today": {
+    "daily": [
+      {
+        "repo_name": "Niko1221/Strata",
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "language": "C++",
+        "owner_name": "Niko1221",
+        "owner_type": "individual",
+        "stars_in_period": 1171,
+        "total_stars": 53365,
+        "forks": 6136,
+        "rank": 1,
+        "purpose": "Provides a one\u2011click install and inference engine to run large language models locally on consumer hardware across Windows, Linux, and macOS.",
+        "category": "AI/ML",
+        "key_themes": [
+          "local inference",
+          "cross\u2011platform",
+          "hardware\u2011agnostic",
+          "one\u2011click install",
+          "open source"
+        ],
+        "notable_because": "Unlike the comparison repos, Strata focuses on universal, hardware\u2011agnostic local deployment of large models with a single installer, targeting a broader range of consumer devices rather than a specific productivity or security niche.",
+        "first_seen": "2026-12-05",
+        "days_trended": 2,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "bitcoin/bitcoin",
+        "description": "Bitcoin Core integration/staging tree",
+        "language": "C++",
+        "owner_name": "bitcoin",
+        "owner_type": "open_source_org",
+        "stars_in_period": 276,
+        "total_stars": 91578,
+        "forks": 39688,
+        "rank": 2,
+        "purpose": "Implements the reference Bitcoin full node software, enabling peer-to-peer transaction validation, block verification, and wallet functionality.",
+        "category": "Security",
+        "key_themes": [
+          "cryptocurrency",
+          "peer-to-peer",
+          "consensus",
+          "wallet",
+          "C++"
+        ],
+        "notable_because": "Unlike the other trending repos, which focus on AI agents, container runtimes, or educational content, Bitcoin Core is the de\u2011facto reference implementation of a globally critical, security\u2011sensitive financial protocol, with a massive codebase, rigorous testing, and a long history of stability.",
+        "first_seen": "2026-12-04",
+        "days_trended": 3,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "andrewyng/openworker",
+        "description": null,
+        "language": "Python",
+        "owner_name": "andrewyng",
+        "owner_type": "individual",
+        "stars_in_period": 498,
+        "total_stars": 21254,
+        "forks": 3080,
+        "rank": 3,
+        "purpose": "Provides a desktop application and SDK that enable users to create AI-powered agentic workflows for everyday work tasks.",
+        "category": "Productivity",
+        "key_themes": [
+          "AI coworker",
+          "Desktop app",
+          "Harness SDK",
+          "Agentic workflows",
+          "Model agnostic",
+          "Safety approvals"
+        ],
+        "notable_because": "Unlike generic AI assistants, OpenWorker combines a user\u2011facing desktop app with an extensible TypeScript/Rust SDK, allowing both end\u2011users and developers to build custom agentic experiences while retaining fine\u2011grained permission and approval controls.",
+        "first_seen": "2026-12-04",
+        "days_trended": 2,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "jundot/omlx",
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+        "language": "Python",
+        "owner_name": "jundot",
+        "owner_type": "individual",
+        "stars_in_period": 307,
+        "total_stars": 24683,
+        "forks": 2380,
+        "rank": 4,
+        "purpose": "LLM inference server with continuous batching & SSD caching for Apple Silicon, managed from the macOS menu bar.",
+        "category": "AI/ML",
+        "key_themes": [
+          "apple-silicon",
+          "inference-server",
+          "llm",
+          "macos",
+          "mlx",
+          "openai-api"
+        ],
+        "notable_because": "oMLX offers a unique combination of convenience and control, allowing users to manage LLMs directly from the menu bar while maintaining persistent caching across different contexts, which is not commonly found in other LLM tools.",
+        "first_seen": "2026-05-10",
+        "days_trended": 6,
+        "weeks_trended": 3
+      },
+      {
+        "repo_name": "Infisical/infisical",
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "language": "TypeScript",
+        "owner_name": "Infisical",
+        "owner_type": "startup",
+        "stars_in_period": 702,
+        "total_stars": 32450,
+        "forks": 2754,
+        "rank": 5,
+        "purpose": "Infisical provides an open-source platform to centrally manage secrets, certificates, privileged access, and AI agent credentials.",
+        "category": "Security",
+        "key_themes": [
+          "secret-management",
+          "privileged-access",
+          "certificate-management",
+          "AI-agent-access",
+          "self-hosted"
+        ],
+        "notable_because": "Unlike generic secret stores, Infisical combines secrets, certificates, PAM, and AI agent credential management in one UI\u2011driven platform, targeting both cloud and self\u2011hosted deployments.",
+        "first_seen": "2026-12-04",
+        "days_trended": 3,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "ChromeDevTools/chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "owner_name": "ChromeDevTools",
+        "owner_type": "open_source_org",
+        "stars_in_period": 405,
+        "total_stars": 61264,
+        "forks": 5063,
+        "rank": 6,
+        "purpose": "Chrome DevTools for Agents lets coding agents control and inspect a live Chrome browser.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "browser",
+          "debugging",
+          "automation",
+          "performance",
+          "AI"
+        ],
+        "notable_because": "This repository uniquely combines the capabilities of Chrome DevTools with AI coding agents, providing a robust platform for automation and performance analysis, which is not as prominently featured in other trending repositories.",
+        "first_seen": "2026-04-17",
+        "days_trended": 22,
+        "weeks_trended": 10
+      },
+      {
+        "repo_name": "debpalash/VoiceStudio",
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "language": "Python",
+        "owner_name": "debpalash",
+        "owner_type": "individual",
+        "stars_in_period": 736,
+        "total_stars": 124231,
+        "forks": 13925,
+        "rank": 7,
+        "purpose": "Provides a fully local, open\u2011source alternative to ElevenLabs for voice cloning, text\u2011to\u2011speech, dubbing, transcription and audiobook creation across hundreds of languages.",
+        "category": "AI/ML",
+        "key_themes": [
+          "voice cloning",
+          "offline TTS/ASR",
+          "multilingual support",
+          "privacy\u2011first",
+          "cross\u2011platform"
+        ],
+        "notable_because": "Unlike the comparison repos, VoiceStudio offers a comprehensive, fully offline suite covering 16 TTS and 11 ASR engines with support for 646 languages, eliminating the need for any cloud API keys or usage meters, making it a unique all\u2011in\u2011one local voice AI platform.",
+        "first_seen": "2026-09-01",
+        "days_trended": 20,
+        "weeks_trended": 9
+      },
+      {
+        "repo_name": "RinDig/icm-architect",
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "language": "Python",
+        "owner_name": "RinDig",
+        "owner_type": "individual",
+        "stars_in_period": 2810,
+        "total_stars": 7012,
+        "forks": 594,
+        "rank": 8,
+        "purpose": "Provides an agent skill that designs or restructures folder-based workspaces using the Interpretable Context Methodology (ICM).",
+        "category": "Productivity",
+        "key_themes": [
+          "ICM",
+          "agent skill",
+          "workspace scaffolding",
+          "folder architecture",
+          "process automation"
+        ],
+        "notable_because": "Unlike the comparison repos, this tool focuses on structuring work via plain folders and markdown rather than providing a full application or service, offering a lightweight, model\u2011agnostic way to represent agent workflows.",
+        "first_seen": "2026-12-06",
+        "days_trended": 1,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "unslothai/unsloth",
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "owner_name": "unslothai",
+        "owner_type": "open_source_org",
+        "stars_in_period": 476,
+        "total_stars": 81566,
+        "forks": 7694,
+        "rank": 9,
+        "purpose": "Unified web UI for training and running open models like Qwen, DeepSeek, gpt-oss and Gemma locally.",
+        "category": "AI/ML",
+        "key_themes": [
+          "agent",
+          "deepseek",
+          "fine-tuning",
+          "self-hosted",
+          "text-to-speech",
+          "ui"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-03-19",
+        "days_trended": 8,
+        "weeks_trended": 4
+      },
+      {
+        "repo_name": "thesysdev/openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "owner_name": "thesysdev",
+        "owner_type": "individual",
+        "stars_in_period": 1055,
+        "total_stars": 19038,
+        "forks": 1377,
+        "rank": 10,
+        "purpose": "Provides a framework-agnostic, streaming-first language and runtime for generating UI with LLMs.",
+        "category": "Web Framework",
+        "key_themes": [
+          "generative UI",
+          "streaming",
+          "LLM integration",
+          "framework agnostic",
+          "component library"
+        ],
+        "notable_because": "OpenUI uniquely combines a compact streaming language (OpenUI Lang) with first\u2011party runtimes for major front\u2011end frameworks, offering token\u2011efficient UI generation that differentiates it from generic AI agent or secret\u2011management tools.",
+        "first_seen": "2026-12-04",
+        "days_trended": 3,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "ArnasDon/wacrm",
+        "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "language": "TypeScript",
+        "owner_name": "ArnasDon",
+        "owner_type": "individual",
+        "stars_in_period": 357,
+        "total_stars": 3510,
+        "forks": 7413,
+        "rank": 11,
+        "purpose": "Provides a self\u2011hosted, open\u2011source CRM for WhatsApp Business API with shared inbox, contacts, pipelines, broadcasts, and no\u2011code automations.",
+        "category": "Productivity",
+        "key_themes": [
+          "whatsapp",
+          "crm",
+          "self-hosted",
+          "supabase",
+          "no-code",
+          "nextjs"
+        ],
+        "notable_because": "Unlike many hosted WhatsApp CRM solutions, wacrm is MIT\u2011licensed, fully self\u2011hostable, and leverages Supabase for data/auth, eliminating vendor lock\u2011in and per\u2011seat costs while offering a comparable feature set.",
+        "first_seen": "2026-12-05",
+        "days_trended": 2,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "owner_name": "BitterSecurity",
+        "owner_type": "individual",
+        "stars_in_period": 73,
+        "total_stars": 7648,
+        "forks": 1524,
+        "rank": 12,
+        "purpose": "Decepticon is an autonomous AI-driven red\u2011team agent that can perform penetration testing tasks and generate reports via a CLI/TUI.",
+        "category": "Security",
+        "key_themes": [
+          "autonomous",
+          "AI",
+          "red\u2011team",
+          "penetration testing",
+          "LLM",
+          "agent"
+        ],
+        "notable_because": "Unlike the comparison projects, Decepticon specifically targets autonomous red\u2011team operations with a focus on AI\u2011generated exploit workflows and reporting, and it is transitioning to a Rust\u2011based desktop app while still offering a Docker\u2011compose CLI, giving it a unique blend of AI automation and cross\u2011platform deployment.",
+        "first_seen": "2026-12-06",
+        "days_trended": 1,
+        "weeks_trended": 1
+      }
+    ],
+    "weekly": [
+      {
+        "repo_name": "anthropics/formal-math",
+        "description": null,
+        "language": "Lean",
+        "owner_name": "anthropics",
+        "owner_type": "open_source_org",
+        "stars_in_period": 864,
+        "total_stars": 2102,
+        "forks": 270,
+        "rank": 1,
+        "purpose": "Provides a collection of machine\u2011checked formalizations of advanced mathematical results using Lean\u202f4, organized as independent Lake projects.",
+        "category": "Education",
+        "key_themes": [
+          "formal verification",
+          "Lean4",
+          "mathematical proofs",
+          "research",
+          "AI\u2011generated formalizations"
+        ],
+        "notable_because": "Unlike the comparison repos that focus on security, productivity, or general AI tooling, this repo showcases AI\u2011generated, machine\u2011checked formal proofs of cutting\u2011edge research results, offering a unique bridge between AI and formal mathematics.",
+        "first_seen": null,
+        "days_trended": null,
+        "weeks_trended": null
+      },
+      {
+        "repo_name": "VoltAgent/awesome-design-md",
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": null,
+        "owner_name": "VoltAgent",
+        "owner_type": "open_source_org",
+        "stars_in_period": 4625,
+        "total_stars": 135628,
+        "forks": 14890,
+        "rank": 2,
+        "purpose": "A collection of DESIGN.md files analysis by popular brand design systems that allows coding agents to generate matching UIs.",
+        "category": "AI/ML",
+        "key_themes": [
+          "design-system",
+          "UI-generation",
+          "markdown",
+          "AI",
+          "open-source"
+        ],
+        "notable_because": "This repository stands out by providing ready-to-use DESIGN.md files that facilitate high-quality UI generation without the need for complex tooling, unlike many other repositories that focus on specific frameworks or libraries.",
+        "first_seen": "2026-07-09",
+        "days_trended": 3,
+        "weeks_trended": 3
+      },
+      {
+        "repo_name": "p-e-w/heretic",
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "language": "Python",
+        "owner_name": "p-e-w",
+        "owner_type": "individual",
+        "stars_in_period": 2158,
+        "total_stars": 45926,
+        "forks": 8892,
+        "rank": 3,
+        "purpose": "Heretic is a tool that removes censorship from transformer-based language models without expensive post-training.",
+        "category": "AI/ML",
+        "key_themes": [
+          "censorship",
+          "language models",
+          "abliteration",
+          "transformer",
+          "automation"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-02-17",
+        "days_trended": 10,
+        "weeks_trended": 7
+      },
+      {
+        "repo_name": "mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "language": "Python",
+        "owner_name": "mvanhorn",
+        "owner_type": "individual",
+        "stars_in_period": 4425,
+        "total_stars": 81366,
+        "forks": 7566,
+        "rank": 4,
+        "purpose": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary.",
+        "category": "AI/ML",
+        "key_themes": [
+          "AI",
+          "research",
+          "social media",
+          "trends",
+          "summarization"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-03-25",
+        "days_trended": 33,
+        "weeks_trended": 9
+      },
+      {
+        "repo_name": "zhouxiaoka/autoclip",
+        "description": "AutoClip\uff5cThe open-source OpusClip alternative \u2014 local-first AI clipping & MCP server, zero subscriptions. \u4e00\u4e2a\u94fe\u63a5\uff0c\u4e00\u952e\u51fa\u7247\u3002\u5f00\u6e90 AI \u89c6\u9891\u526a\u8f91\u684c\u9762\u5de5\u5177\uff0c\u5c06\u64ad\u5ba2\u3001\u8bbf\u8c08\u3001\u8bfe\u7a0b\u7b49\u957f\u89c6\u9891\u81ea\u52a8\u526a\u6210\u77ed\u89c6\u9891\uff0c\u751f\u6210\u5b57\u5e55\u3001\u5c01\u9762\u548c\u53d1\u5e03\u6587\u6848\uff0c\u9002\u914d\u6296\u97f3\u3001\u5c0f\u7ea2\u4e66\u3001TikTok\u3001Reels \u4e0e YouTube Shorts\u3002",
+        "language": "Python",
+        "owner_name": "zhouxiaoka",
+        "owner_type": "individual",
+        "stars_in_period": 4478,
+        "total_stars": 22595,
+        "forks": 3127,
+        "rank": 5,
+        "purpose": "AutoClip uses AI to automatically detect highlights in long videos, generate titles and clips, and export them for sharing.",
+        "category": "AI/ML",
+        "key_themes": [
+          "video-highlighting",
+          "multilingual",
+          "AI-powered",
+          "desktop-app",
+          "CLI"
+        ],
+        "notable_because": "Unlike the comparison repos, AutoClip combines subtitle\u2011based AI summarization with optional multimodal visual analysis for gaming videos, offers a full desktop, Docker, and CLI workflow, and supports a wide range of LLM back\u2011ends, making it a versatile end\u2011to\u2011end highlight generation solution.",
+        "first_seen": "2026-09-21",
+        "days_trended": 15,
+        "weeks_trended": 4
+      },
+      {
+        "repo_name": "stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "owner_name": "stablyai",
+        "owner_type": "startup",
+        "stars_in_period": 14537,
+        "total_stars": 159869,
+        "forks": 10309,
+        "rank": 6,
+        "purpose": "Orca is the ADE for working with a fleet of parallel agents, allowing users to run coding agents with their own subscription on desktop and mobile.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "parallel agents",
+          "AI orchestration",
+          "mobile companion",
+          "development environment",
+          "productivity"
+        ],
+        "notable_because": "Orca stands out by allowing users to run multiple AI coding agents in parallel worktrees, enabling comparison and merging of results, which is not commonly offered by other tools.",
+        "first_seen": "2026-06-24",
+        "days_trended": 8,
+        "weeks_trended": 4
+      },
+      {
+        "repo_name": "thesysdev/openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "owner_name": "thesysdev",
+        "owner_type": "individual",
+        "stars_in_period": 2111,
+        "total_stars": 19038,
+        "forks": 1377,
+        "rank": 7,
+        "purpose": "Provides a framework-agnostic, streaming-first language and runtime for generating UI with LLMs.",
+        "category": "Web Framework",
+        "key_themes": [
+          "generative UI",
+          "streaming",
+          "LLM integration",
+          "framework agnostic",
+          "component library"
+        ],
+        "notable_because": "OpenUI uniquely combines a compact streaming language (OpenUI Lang) with first\u2011party runtimes for major front\u2011end frameworks, offering token\u2011efficient UI generation that differentiates it from generic AI agent or secret\u2011management tools.",
+        "first_seen": "2026-12-04",
+        "days_trended": 3,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "owner_name": "elementalsouls",
+        "owner_type": "individual",
+        "stars_in_period": 8163,
+        "total_stars": 35811,
+        "forks": 3542,
+        "rank": 8,
+        "purpose": "Provides a comprehensive Claude Code skill bundle that equips Claude with bug\u2011hunting and red\u2011team capabilities, including hundreds of vulnerability patterns and attack matrices.",
+        "category": "Security",
+        "key_themes": [
+          "bug hunting",
+          "red team",
+          "Claude skills",
+          "vulnerability patterns",
+          "attack matrices",
+          "automation"
+        ],
+        "notable_because": "Unlike the comparison repos, this bundle delivers a ready\u2011to\u2011use, large\u2011scale library of 83 Claude skills and 681 curated vulnerability patterns directly within Claude Code, turning the AI assistant into a specialized security analyst without needing custom code or external tooling.",
+        "first_seen": "2026-11-15",
+        "days_trended": 18,
+        "weeks_trended": 4
+      },
+      {
+        "repo_name": "kunkundi/crossdesk",
+        "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | \u4e00\u6b3e\u652f\u6301 Web \u5ba2\u6237\u7aef\u8bbf\u95ee\u7684\u8f7b\u91cf\u7ea7\u8de8\u5e73\u53f0\u8fdc\u7a0b\u684c\u9762\u8f6f\u4ef6\u3002",
+        "language": "C++",
+        "owner_name": "kunkundi",
+        "owner_type": "individual",
+        "stars_in_period": 2930,
+        "total_stars": 12034,
+        "forks": 1336,
+        "rank": 9,
+        "purpose": "CrossDesk provides a lightweight, cross\u2011platform remote desktop solution with desktop, mobile, web, and CLI clients for viewing and controlling multiple machines.",
+        "category": "Productivity",
+        "key_themes": [
+          "remote-desktop",
+          "cross\u2011platform",
+          "web-client",
+          "webrtc",
+          "cli"
+        ],
+        "notable_because": "Unlike many remote desktop tools, CrossDesk combines native desktop, mobile, and web clients with a WebRTC\u2011based streaming engine and a CLI, offering a unified, open\u2011source alternative that targets both end\u2011users and developers.",
+        "first_seen": null,
+        "days_trended": null,
+        "weeks_trended": null
+      },
+      {
+        "repo_name": "cathrynlavery/diagram-design",
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "language": "HTML",
+        "owner_name": "cathrynlavery",
+        "owner_type": "individual",
+        "stars_in_period": 4816,
+        "total_stars": 79837,
+        "forks": 5611,
+        "rank": 10,
+        "purpose": "Provides a collection of 39 editorial-quality, self-contained HTML+SVG diagram types for AI coding assistants like Claude Code, Codex, and Pi.",
+        "category": "Productivity",
+        "key_themes": [
+          "editorial diagrams",
+          "HTML SVG",
+          "AI code assistants",
+          "no\u2011build static output",
+          "brand consistency"
+        ],
+        "notable_because": "Unlike other diagram tools like draw.io or Mermaid, this repo offers ready\u2011to\u2011use, static HTML/SVG diagrams optimized for AI\u2011generated content with no JavaScript or external assets, emphasizing editorial quality and rapid brand matching.",
+        "first_seen": "2026-08-12",
+        "days_trended": 32,
+        "weeks_trended": 8
+      },
+      {
+        "repo_name": "obra/superpowers",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "owner_name": "obra",
+        "owner_type": "individual",
+        "stars_in_period": 5922,
+        "total_stars": 333771,
+        "forks": 29934,
+        "rank": 11,
+        "purpose": "Superpowers is a complete software development workflow for coding agents, utilizing a set of composable skills and instructions.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "software development",
+          "automation",
+          "TDD",
+          "composable skills",
+          "agentic framework"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-02-17",
+        "days_trended": 101,
+        "weeks_trended": 30
+      },
+      {
+        "repo_name": "yc-software/qm",
+        "description": "Multiplayer agent harness for teams",
+        "language": "TypeScript",
+        "owner_name": "yc-software",
+        "owner_type": "startup",
+        "stars_in_period": 530,
+        "total_stars": 16408,
+        "forks": 2033,
+        "rank": 12,
+        "purpose": "Provides a self\u2011hosted, always\u2011on multiplayer agent platform that lets teams collaborate with AI agents via Slack and a web UI, with isolated workspaces and customizable models.",
+        "category": "Productivity",
+        "key_themes": [
+          "multiplayer agents",
+          "team collaboration",
+          "self\u2011hosted",
+          "Slack integration",
+          "custom model support"
+        ],
+        "notable_because": "Unlike the comparison repos, QM emphasizes a multi\u2011user, always\u2011on agent experience with per\u2011user and per\u2011room isolation, and supports running on any cloud provider with any LLM, positioning it as a flexible, self\u2011hosted alternative to vendor\u2011locked always\u2011on agents.",
+        "first_seen": null,
+        "days_trended": null,
+        "weeks_trended": null
+      },
+      {
+        "repo_name": "cursor/plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "owner_name": "cursor",
+        "owner_type": "open_source_org",
+        "stars_in_period": 1728,
+        "total_stars": 22074,
+        "forks": 2776,
+        "rank": 13,
+        "purpose": "Cursor plugin specification and official plugins for popular developer tools.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "plugins",
+          "developer tools",
+          "automation",
+          "collaboration",
+          "open source"
+        ],
+        "notable_because": "Cursor's repository offers a comprehensive suite of plugins specifically designed for enhancing developer productivity, which sets it apart from other trending repositories that focus on singular functionalities or specific tools.",
+        "first_seen": "2026-05-29",
+        "days_trended": 32,
+        "weeks_trended": 9
+      },
+      {
+        "repo_name": "bitcoin/bitcoin",
+        "description": "Bitcoin Core integration/staging tree",
+        "language": "C++",
+        "owner_name": "bitcoin",
+        "owner_type": "open_source_org",
+        "stars_in_period": 496,
+        "total_stars": 91578,
+        "forks": 39688,
+        "rank": 14,
+        "purpose": "Implements the reference Bitcoin full node software, enabling peer-to-peer transaction validation, block verification, and wallet functionality.",
+        "category": "Security",
+        "key_themes": [
+          "cryptocurrency",
+          "peer-to-peer",
+          "consensus",
+          "wallet",
+          "C++"
+        ],
+        "notable_because": "Unlike the other trending repos, which focus on AI agents, container runtimes, or educational content, Bitcoin Core is the de\u2011facto reference implementation of a globally critical, security\u2011sensitive financial protocol, with a massive codebase, rigorous testing, and a long history of stability.",
+        "first_seen": "2026-12-04",
+        "days_trended": 3,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "google-labs-code/stitch-skills",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "language": "TypeScript",
+        "owner_name": "google-labs-code",
+        "owner_type": "open_source_org",
+        "stars_in_period": 2930,
+        "total_stars": 16936,
+        "forks": 1939,
+        "rank": 15,
+        "purpose": "A library of Agent Skills designed to work with the Stitch MCP server, following the Agent Skills open standard.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "Agent Skills",
+          "Stitch MCP",
+          "Plugin Architecture",
+          "Open Standard",
+          "Development Tools"
+        ],
+        "notable_because": "This repository provides a standardized approach to integrating various skills with the Stitch MCP server, which may enhance compatibility and ease of use compared to other tools that lack such standardization.",
+        "first_seen": "2026-07-10",
+        "days_trended": 21,
+        "weeks_trended": 5
+      }
+    ],
+    "monthly": [
+      {
+        "repo_name": "elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "owner_name": "elementalsouls",
+        "owner_type": "individual",
+        "stars_in_period": 30565,
+        "total_stars": 35811,
+        "forks": 3542,
+        "rank": 1,
+        "purpose": "Provides a comprehensive Claude Code skill bundle that equips Claude with bug\u2011hunting and red\u2011team capabilities, including hundreds of vulnerability patterns and attack matrices.",
+        "category": "Security",
+        "key_themes": [
+          "bug hunting",
+          "red team",
+          "Claude skills",
+          "vulnerability patterns",
+          "attack matrices",
+          "automation"
+        ],
+        "notable_because": "Unlike the comparison repos, this bundle delivers a ready\u2011to\u2011use, large\u2011scale library of 83 Claude skills and 681 curated vulnerability patterns directly within Claude Code, turning the AI assistant into a specialized security analyst without needing custom code or external tooling.",
+        "first_seen": "2026-11-15",
+        "days_trended": 18,
+        "weeks_trended": 4
+      },
+      {
+        "repo_name": "backnotprop/plannotator",
+        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+        "language": "TypeScript",
+        "owner_name": "backnotprop",
+        "owner_type": "individual",
+        "stars_in_period": 6788,
+        "total_stars": 16700,
+        "forks": 1434,
+        "rank": 2,
+        "purpose": "Provides a local, browser\u2011based interface to annotate, review, and give feedback on outputs from multiple AI coding agents.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "AI agent integration",
+          "code review UI",
+          "annotation workflow",
+          "multi\u2011agent support",
+          "browser based"
+        ],
+        "notable_because": "Unlike the comparison repos, Plannotator focuses on a unified, browser\u2011based annotation layer that works across many different coding agents (Claude, Codex, Copilot, Gemini, etc.) and personal assistants, offering a feedback loop directly back to the agents, which is a distinctive multi\u2011agent review surface.",
+        "first_seen": "2026-11-13",
+        "days_trended": 5,
+        "weeks_trended": 2
+      },
+      {
+        "repo_name": "google-labs-code/stitch-skills",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "language": "TypeScript",
+        "owner_name": "google-labs-code",
+        "owner_type": "open_source_org",
+        "stars_in_period": 8026,
+        "total_stars": 16936,
+        "forks": 1939,
+        "rank": 3,
+        "purpose": "A library of Agent Skills designed to work with the Stitch MCP server, following the Agent Skills open standard.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "Agent Skills",
+          "Stitch MCP",
+          "Plugin Architecture",
+          "Open Standard",
+          "Development Tools"
+        ],
+        "notable_because": "This repository provides a standardized approach to integrating various skills with the Stitch MCP server, which may enhance compatibility and ease of use compared to other tools that lack such standardization.",
+        "first_seen": "2026-07-10",
+        "days_trended": 21,
+        "weeks_trended": 5
+      },
+      {
+        "repo_name": "anthropics/skills",
+        "description": "Public repository for Agent Skills",
+        "language": "Python",
+        "owner_name": "anthropics",
+        "owner_type": "open_source_org",
+        "stars_in_period": 17641,
+        "total_stars": 205058,
+        "forks": 24042,
+        "rank": 4,
+        "purpose": "This repository contains Anthropic's implementation of skills for Claude, allowing for dynamic loading of instructions and resources to enhance performance on specialized tasks.",
+        "category": "AI/ML",
+        "key_themes": [
+          "agent skills",
+          "AI enhancement",
+          "dynamic instructions",
+          "open source",
+          "enterprise workflows"
+        ],
+        "notable_because": "This repository stands out for its comprehensive approach to demonstrating the capabilities of Claude's skills system, offering a range of applications from creative to technical tasks, unlike other trending repositories that focus on specific tools or frameworks.",
+        "first_seen": "2026-05-15",
+        "days_trended": 14,
+        "weeks_trended": 8
+      },
+      {
+        "repo_name": "mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "language": "Python",
+        "owner_name": "mvanhorn",
+        "owner_type": "individual",
+        "stars_in_period": 14560,
+        "total_stars": 81366,
+        "forks": 7566,
+        "rank": 5,
+        "purpose": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary.",
+        "category": "AI/ML",
+        "key_themes": [
+          "AI",
+          "research",
+          "social media",
+          "trends",
+          "summarization"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-03-25",
+        "days_trended": 33,
+        "weeks_trended": 9
+      },
+      {
+        "repo_name": "HKUDS/CLI-Anything",
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+        "language": "Python",
+        "owner_name": "HKUDS",
+        "owner_type": "open_source_org",
+        "stars_in_period": 13168,
+        "total_stars": 71438,
+        "forks": 6743,
+        "rank": 6,
+        "purpose": "CLI-Anything aims to make all software agent-native by bridging the gap between AI agents and existing software.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "AI agents",
+          "CLI",
+          "open source",
+          "software integration",
+          "community-driven"
+        ],
+        "notable_because": "CLI-Anything stands out by focusing on making all software compatible with AI agents, a unique proposition compared to other trending tools that focus on specific functionalities or analytics.",
+        "first_seen": "2026-05-18",
+        "days_trended": 27,
+        "weeks_trended": 8
+      },
+      {
+        "repo_name": "p-e-w/heretic",
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "language": "Python",
+        "owner_name": "p-e-w",
+        "owner_type": "individual",
+        "stars_in_period": 6332,
+        "total_stars": 45926,
+        "forks": 8892,
+        "rank": 7,
+        "purpose": "Heretic is a tool that removes censorship from transformer-based language models without expensive post-training.",
+        "category": "AI/ML",
+        "key_themes": [
+          "censorship",
+          "language models",
+          "abliteration",
+          "transformer",
+          "automation"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-02-17",
+        "days_trended": 10,
+        "weeks_trended": 7
+      },
+      {
+        "repo_name": "pingdotgg/t3code",
+        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "language": "TypeScript",
+        "owner_name": "pingdotgg",
+        "owner_type": "individual",
+        "stars_in_period": 43200,
+        "total_stars": 90956,
+        "forks": 15663,
+        "rank": 8,
+        "purpose": "T3 Code is a minimal web GUI for coding agents, currently supporting Codex and Claude.",
+        "category": "AI/ML",
+        "key_themes": [
+          "coding agents",
+          "web GUI",
+          "AI integration",
+          "minimalist design",
+          "early development"
+        ],
+        "notable_because": "T3 Code is unique in its focus on providing a minimalistic web interface for coding agents, which is less common among existing tools that often prioritize extensive features.",
+        "first_seen": "2026-04-17",
+        "days_trended": 11,
+        "weeks_trended": 6
+      },
+      {
+        "repo_name": "kajisho5/ffmpeg-skill",
+        "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+        "language": "Python",
+        "owner_name": "kajisho5",
+        "owner_type": "individual",
+        "stars_in_period": 9887,
+        "total_stars": 14694,
+        "forks": 1140,
+        "rank": 9,
+        "purpose": "Provides a local, Python\u2011based FFmpeg toolkit and MCP server that lets AI coding agents edit, process, and verify video/audio files without cloud services.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "ffmpeg",
+          "agent\u2011skill",
+          "local video editing",
+          "MCP server",
+          "Python"
+        ],
+        "notable_because": "Unlike the comparison repos, this project delivers a fully local, zero\u2011API\u2011key video editing skill set for AI agents, emphasizing privacy and self\u2011hosted operation while offering a rich set of 42 FFmpeg tools and a contract\u2011driven MCP interface.",
+        "first_seen": "2026-11-16",
+        "days_trended": 1,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "tradermonty/claude-trading-skills",
+        "description": "Claude Code skills for equity investors and traders \u2014 market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+        "language": "Python",
+        "owner_name": "tradermonty",
+        "owner_type": "individual",
+        "stars_in_period": 6238,
+        "total_stars": 10033,
+        "forks": 1553,
+        "rank": 10,
+        "purpose": "Provides a Claude AI Skills toolkit to structure market analysis, risk management, trade planning, and journaling for individual investors and traders.",
+        "category": "Productivity",
+        "key_themes": [
+          "AI\u2011assisted trading workflow",
+          "risk management",
+          "portfolio review",
+          "journal & improvement",
+          "Claude Skills integration"
+        ],
+        "notable_because": "Unlike the comparison repos which focus on infrastructure, AI coding agents, or general developer tools, this project uniquely combines Claude AI Skills with a complete, open\u2011source trading workflow, targeting personal finance rather than generic software development.",
+        "first_seen": "2026-11-13",
+        "days_trended": 4,
+        "weeks_trended": 2
+      },
+      {
+        "repo_name": "milind-soni/OpenMausBot",
+        "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+        "language": "TypeScript",
+        "owner_name": "milind-soni",
+        "owner_type": "individual",
+        "stars_in_period": 18546,
+        "total_stars": 30986,
+        "forks": 4406,
+        "rank": 11,
+        "purpose": "Provides a local\u2011first, open\u2011source chat application where each contact is an autonomous AI agent (Claude or Codex) running in its own VM.",
+        "category": "Productivity",
+        "key_themes": [
+          "local\u2011first",
+          "AI agents",
+          "desktop app",
+          "electron",
+          "typescript"
+        ],
+        "notable_because": "Unlike other frameworks that focus on APIs or browser\u2011based agents, OpenMausBot delivers a native desktop experience with per\u2011agent VMs, making it a ready\u2011to\u2011use, self\u2011hosted alternative to Grok Bot and Meta Muse.",
+        "first_seen": "2026-10-29",
+        "days_trended": 7,
+        "weeks_trended": 3
+      },
+      {
+        "repo_name": "ZhuLinsen/daily_stock_analysis",
+        "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+        "language": "Python",
+        "owner_name": "ZhuLinsen",
+        "owner_type": "individual",
+        "stars_in_period": 8847,
+        "total_stars": 76380,
+        "forks": 59623,
+        "rank": 12,
+        "purpose": "LLM-powered stock analysis system for A/H/US markets.",
+        "category": "AI/ML",
+        "key_themes": [
+          "agent",
+          "ai",
+          "quantitative-trading",
+          "stock",
+          "llm"
+        ],
+        "notable_because": "This repository uniquely combines multiple data sources for real-time stock analysis and decision-making, along with automated notifications across various platforms, distinguishing it from other tools that focus on single aspects of stock trading.",
+        "first_seen": "2026-04-29",
+        "days_trended": 9,
+        "weeks_trended": 5
+      },
+      {
+        "repo_name": "obra/superpowers",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "owner_name": "obra",
+        "owner_type": "individual",
+        "stars_in_period": 24523,
+        "total_stars": 333771,
+        "forks": 29934,
+        "rank": 13,
+        "purpose": "Superpowers is a complete software development workflow for coding agents, utilizing a set of composable skills and instructions.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "software development",
+          "automation",
+          "TDD",
+          "composable skills",
+          "agentic framework"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-02-17",
+        "days_trended": 101,
+        "weeks_trended": 30
+      },
+      {
+        "repo_name": "sherlock-project/sherlock",
+        "description": "Hunt down social media accounts by username across social networks",
+        "language": "Python",
+        "owner_name": "sherlock-project",
+        "owner_type": "open_source_org",
+        "stars_in_period": 25862,
+        "total_stars": 121566,
+        "forks": 13769,
+        "rank": 14,
+        "purpose": "Hunt down social media accounts by username across social networks.",
+        "category": "Security",
+        "key_themes": [
+          "cybersecurity",
+          "osint",
+          "information-gathering",
+          "pentesting",
+          "reconnaissance"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-03-30",
+        "days_trended": 9,
+        "weeks_trended": 3
+      },
+      {
+        "repo_name": "obsidianmd/obsidian-skills",
+        "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+        "language": "Shell",
+        "owner_name": "obsidianmd",
+        "owner_type": "open_source_org",
+        "stars_in_period": 5713,
+        "total_stars": 56705,
+        "forks": 3998,
+        "rank": 15,
+        "purpose": "Provides a collection of Agent Skills that enable AI agents to interact with Obsidian vaults and common open formats like Markdown and JSON Canvas.",
+        "category": "Productivity",
+        "key_themes": [
+          "agent integration",
+          "Obsidian",
+          "markdown",
+          "json canvas",
+          "skill marketplace"
+        ],
+        "notable_because": "Unlike the comparison repos that focus on standalone AI agents or productivity utilities, this repo uniquely bridges AI agents with the Obsidian ecosystem through a standardized skill spec, offering cross\u2011agent compatibility out of the box.",
+        "first_seen": null,
+        "days_trended": null,
+        "weeks_trended": null
+      },
+      {
+        "repo_name": "LadybirdBrowser/ladybird",
+        "description": "Truly independent web browser",
+        "language": "Rust",
+        "owner_name": "LadybirdBrowser",
+        "owner_type": "open_source_org",
+        "stars_in_period": 4018,
+        "total_stars": 70725,
+        "forks": 3416,
+        "rank": 16,
+        "purpose": "Ladybird is a truly independent web browser using a novel engine based on web standards.",
+        "category": "Productivity",
+        "key_themes": [
+          "web browser",
+          "independent",
+          "open source",
+          "multi-process architecture",
+          "development"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-02-25",
+        "days_trended": 5,
+        "weeks_trended": 4
+      },
+      {
+        "repo_name": "Nutlope/hallmark",
+        "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+        "language": "CSS",
+        "owner_name": "Nutlope",
+        "owner_type": "startup",
+        "stars_in_period": 18982,
+        "total_stars": 67697,
+        "forks": 3792,
+        "rank": 17,
+        "purpose": "Hallmark is a design skill for Claude Code, Cursor, and Codex that refuses to look AI-generated.",
+        "category": "AI/ML",
+        "key_themes": [
+          "design",
+          "AI",
+          "user_interface",
+          "creativity",
+          "innovation"
+        ],
+        "notable_because": "Hallmark distinguishes itself by generating unique designs tailored to specific briefs rather than relying on templates, which is a common approach in many design tools.",
+        "first_seen": "2026-07-13",
+        "days_trended": 11,
+        "weeks_trended": 3
+      }
+    ]
+  },
+  "digest": {
+    "week_start": "2026-11-30",
+    "week_end": "2026-12-06",
+    "headline": "Claude-BugHunter\u2019s 16\u2011day streak outpaces all new entrants, while VoltAgent\u2019s DESIGN.md collection shatters the all\u2011time stars\u2011per\u2011day record",
+    "digest": "The most eye\u2011catching anomaly this week is the sustained dominance of elementalsouls/Claude-BugHunter, which logged its 16th consecutive day in trending\u2014matching the platform\u2019s longest run ever\u2014yet its daily star count (1,587) is modest compared with the flash\u2011in\u2011the\u2011pan surge of VoltAgent/awesome-design-md, which set an all\u2011time high of 1,682 stars per day on its debut. The latter\u2019s rapid rise is driven by a viral tweet showcasing its automated analysis of DESIGN.md files across major brand systems, filling a niche that previously required manual audits.\n\nAnother counter\u2011intuitive pattern emerges among AI\u2011enabled productivity tools: RinDig/icm-architect, a brand\u2011new repo with 2,810 stars per day, offers a single\u2011agent skill that restructures folder\u2011based workspaces. Its explosive debut suggests developers are hunting for instant, AI\u2011driven project scaffolding, a demand not reflected in the broader AI/ML category count, which actually fell this week.\n\nSeveral repositories are competing to simplify LLM\u2011agent workflows. obra/superpowers, cursor/plugins, and google-labs-code/stitch-skills all provide complementary pieces\u2014Superpowers delivers an end\u2011to\u2011end coding\u2011agent pipeline, cursor/plugins defines a plugin spec for the Cursor editor, and stitch\u2011skills offers a library of reusable agent skills. Their overlapping scopes explain why each maintains a multi\u2011day presence despite modest star rates, indicating a fragmented but active ecosystem for agent tooling.\n\nSecurity saw an unexpected boost: Infisical/infisical entered trending for the first time with 702 stars per day, positioning itself as a self\u2011hosted secret\u2011management solution that directly addresses recent supply\u2011chain concerns. Its debut coincides with bitcoin/bitcoin\u2019s return to the list after a brief absence, suggesting heightened developer focus on both cryptographic security and open\u2011source financial infrastructure.",
+    "top_categories": [
+      "AI/ML",
+      "Developer Tools",
+      "Productivity",
+      "Security"
+    ],
+    "top_repos": [
+      "RinDig/icm-architect",
+      "VoltAgent/awesome-design-md",
+      "elementalsouls/Claude-BugHunter",
+      "Niko1221/Strata",
+      "mattpocock/skills"
+    ],
+    "data_quality_pct": 100,
+    "confidence_label": "high"
+  },
+  "history": [
+    {
+      "date": "2026-12-06",
+      "repo_count": 12,
+      "top_repos": [
+        "RinDig/icm-architect",
+        "Niko1221/Strata",
+        "thesysdev/openui",
+        "debpalash/VoiceStudio",
+        "Infisical/infisical"
+      ],
+      "category_counts": {
+        "AI/ML": 4,
+        "Security": 3,
+        "Productivity": 3,
+        "Developer Tools": 1,
+        "Web Framework": 1
+      },
+      "language_counts": {
+        "Python": 6,
+        "TypeScript": 4,
+        "C++": 2
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "repo_count": 14,
+      "top_repos": [
+        "VoltAgent/awesome-design-md",
+        "mattpocock/skills",
+        "thesysdev/openui",
+        "Niko1221/Strata",
+        "Infisical/infisical"
+      ],
+      "category_counts": {
+        "AI/ML": 5,
+        "Developer Tools": 5,
+        "Security": 2,
+        "Web Framework": 1,
+        "Productivity": 1
+      },
+      "language_counts": {
+        "TypeScript": 5,
+        "Python": 4,
+        "C++": 3,
+        "Shell": 1
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "repo_count": 10,
+      "top_repos": [
+        "mattpocock/skills",
+        "andrewyng/openworker",
+        "cursor/plugins",
+        "thesysdev/openui",
+        "TauricResearch/TradingAgents"
+      ],
+      "category_counts": {
+        "Developer Tools": 3,
+        "Security": 2,
+        "Web Framework": 1,
+        "Productivity": 1,
+        "Education": 1,
+        "Infrastructure": 1,
+        "AI/ML": 1
+      },
+      "language_counts": {
+        "TypeScript": 5,
+        "Shell": 1,
+        "C++": 1,
+        "Python": 1,
+        "Kotlin": 1
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "firecrawl/firecrawl",
+        "obra/superpowers",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "cathrynlavery/diagram-design"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "obra/superpowers",
+        "cathrynlavery/diagram-design",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "firecrawl/firecrawl"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "obra/superpowers",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "firecrawl/firecrawl",
+        "mvanhorn/last30days-skill"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "obra/superpowers",
+        "mjmirza/app-store-compliance",
+        "firecrawl/firecrawl",
+        "HKUDS/CLI-Anything"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "mjmirza/app-store-compliance",
+        "obra/superpowers",
+        "firecrawl/firecrawl",
+        "XiaoYouChR/Ghost-Downloader-3"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "obra/superpowers",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "firecrawl/firecrawl",
+        "zhouxiaoka/autoclip"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "firecrawl/firecrawl",
+        "cathrynlavery/diagram-design",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "obra/superpowers"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "cathrynlavery/diagram-design",
+        "firecrawl/firecrawl",
+        "HKUDS/CLI-Anything",
+        "mvanhorn/last30days-skill"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "HKUDS/CLI-Anything",
+        "obra/superpowers",
+        "firecrawl/firecrawl"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "firecrawl/firecrawl",
+        "zhouxiaoka/autoclip",
+        "obra/superpowers"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "firecrawl/firecrawl",
+        "obra/superpowers",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "HKUDS/CLI-Anything"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "firecrawl/firecrawl",
+        "obra/superpowers",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "HKUDS/CLI-Anything"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "repo_count": 16,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "firecrawl/firecrawl",
+        "XiaoYouChR/Ghost-Downloader-3",
+        "zhouxiaoka/autoclip",
+        "obra/superpowers"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "repo_count": 16,
+      "top_repos": [
+        "obra/superpowers",
+        "elementalsouls/Claude-BugHunter",
+        "mvanhorn/last30days-skill",
+        "HKUDS/CLI-Anything",
+        "firecrawl/firecrawl"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 5,
+        "Productivity": 4,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "Python": 7,
+        "TypeScript": 4,
+        "Shell": 2,
+        "C": 1,
+        "C++": 1,
+        "HTML": 1
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "repo_count": 20,
+      "top_repos": [
+        "elementalsouls/Claude-BugHunter",
+        "google-research/paper-orchestra",
+        "affaan-m/ECC",
+        "mvanhorn/last30days-skill",
+        "obra/superpowers"
+      ],
+      "category_counts": {
+        "Developer Tools": 8,
+        "AI/ML": 4,
+        "Web Framework": 3,
+        "Infrastructure": 2,
+        "Security": 1,
+        "Education": 1,
+        "Game/Creative": 1
+      },
+      "language_counts": {
+        "Python": 5,
+        "TypeScript": 5,
+        "JavaScript": 4,
+        "Shell": 2,
+        "Go": 1,
+        "Rust": 1,
+        "C++": 1
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "repo_count": 15,
+      "top_repos": [
+        "dream-num/univer",
+        "ag-ui-protocol/ag-ui",
+        "google-research/paper-orchestra",
+        "elementalsouls/Claude-BugHunter",
+        "affaan-m/ECC"
+      ],
+      "category_counts": {
+        "Developer Tools": 7,
+        "AI/ML": 3,
+        "Web Framework": 2,
+        "Security": 1,
+        "Productivity": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "TypeScript": 5,
+        "Python": 4,
+        "Go": 3,
+        "JavaScript": 2,
+        "Shell": 1
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "repo_count": 15,
+      "top_repos": [
+        "dream-num/univer",
+        "elementalsouls/Claude-BugHunter",
+        "NVIDIA/SkillEvaluator",
+        "alibaba/open-code-review",
+        "tradermonty/claude-trading-skills"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 3,
+        "Web Framework": 2,
+        "Productivity": 2,
+        "Security": 1,
+        "Infrastructure": 1,
+        "Education": 1
+      },
+      "language_counts": {
+        "Python": 6,
+        "TypeScript": 5,
+        "Go": 2,
+        "JavaScript": 2
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "repo_count": 12,
+      "top_repos": [
+        "GoogleChrome/modern-web-guidance-src",
+        "dream-num/univer",
+        "backnotprop/plannotator",
+        "ChromeDevTools/chrome-devtools-mcp",
+        "tradermonty/claude-trading-skills"
+      ],
+      "category_counts": {
+        "Developer Tools": 6,
+        "Productivity": 2,
+        "AI/ML": 2,
+        "Web Framework": 1,
+        "Security": 1
+      },
+      "language_counts": {
+        "TypeScript": 6,
+        "Python": 3,
+        "Go": 2,
+        "C++": 1
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "repo_count": 15,
+      "top_repos": [
+        "GoogleChrome/modern-web-guidance-src",
+        "alibaba/open-code-review",
+        "ChromeDevTools/chrome-devtools-mcp",
+        "we-promise/sure",
+        "tradermonty/claude-trading-skills"
+      ],
+      "category_counts": {
+        "Developer Tools": 6,
+        "Productivity": 3,
+        "AI/ML": 2,
+        "Web Framework": 1,
+        "Infrastructure": 1,
+        "Game/Creative": 1,
+        "Security": 1
+      },
+      "language_counts": {
+        "TypeScript": 6,
+        "Go": 3,
+        "Python": 1,
+        "Zig": 1,
+        "JavaScript": 1,
+        "Ruby": 1,
+        "C++": 1,
+        "Rust": 1
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "repo_count": 12,
+      "top_repos": [
+        "GoogleChrome/modern-web-guidance-src",
+        "we-promise/sure",
+        "openai/codex-security",
+        "tailscale/tailcat",
+        "ZhuLinsen/daily_stock_analysis"
+      ],
+      "category_counts": {
+        "Developer Tools": 6,
+        "Productivity": 2,
+        "Security": 1,
+        "AI/ML": 1,
+        "Infrastructure": 1,
+        "Game/Creative": 1
+      },
+      "language_counts": {
+        "TypeScript": 4,
+        "Go": 2,
+        "Python": 2,
+        "Ruby": 1,
+        "JavaScript": 1,
+        "Rust": 1,
+        "C++": 1
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "repo_count": 13,
+      "top_repos": [
+        "meta/astryx",
+        "we-promise/sure",
+        "addyosmani/agent-skills",
+        "GoogleChrome/modern-web-guidance-src",
+        "openai/codex-security"
+      ],
+      "category_counts": {
+        "Developer Tools": 6,
+        "AI/ML": 3,
+        "Productivity": 2,
+        "Security": 1,
+        "Infrastructure": 1
+      },
+      "language_counts": {
+        "TypeScript": 5,
+        "JavaScript": 2,
+        "Shell": 1,
+        "Objective-C": 1,
+        "Ruby": 1,
+        "Zig": 1,
+        "Python": 1,
+        "C++": 1
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "repo_count": 10,
+      "top_repos": [
+        "meta/astryx",
+        "we-promise/sure",
+        "addyosmani/agent-skills",
+        "vercel-labs/agent-browser",
+        "homeassistant-ai/ha-mcp"
+      ],
+      "category_counts": {
+        "Developer Tools": 4,
+        "AI/ML": 3,
+        "Productivity": 1,
+        "Security": 1,
+        "Education": 1
+      },
+      "language_counts": {
+        "TypeScript": 3,
+        "Python": 2,
+        "JavaScript": 1,
+        "Rust": 1,
+        "Ruby": 1,
+        "Java": 1
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "repo_count": 12,
+      "top_repos": [
+        "meta/astryx",
+        "sherlock-project/sherlock",
+        "anthropics/skills",
+        "mattpocock/skills",
+        "homeassistant-ai/ha-mcp"
+      ],
+      "category_counts": {
+        "Developer Tools": 5,
+        "AI/ML": 3,
+        "Game/Creative": 1,
+        "Productivity": 1,
+        "Security": 1,
+        "Web Framework": 1
+      },
+      "language_counts": {
+        "Python": 4,
+        "TypeScript": 2,
+        "Rust": 2,
+        "JavaScript": 1,
+        "C++": 1,
+        "Ruby": 1,
+        "Shell": 1
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "repo_count": 11,
+      "top_repos": [
+        "sherlock-project/sherlock",
+        "meta/astryx",
+        "milind-soni/OpenMausBot",
+        "anthropics/skills",
+        "vercel-labs/agent-browser"
+      ],
+      "category_counts": {
+        "AI/ML": 4,
+        "Developer Tools": 3,
+        "Productivity": 2,
+        "Security": 1,
+        "Game/Creative": 1
+      },
+      "language_counts": {
+        "Python": 5,
+        "TypeScript": 3,
+        "Rust": 2,
+        "C++": 1
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "repo_count": 9,
+      "top_repos": [
+        "sherlock-project/sherlock",
+        "milind-soni/OpenMausBot",
+        "meta/astryx",
+        "vercel-labs/agent-browser",
+        "anthropics/skills"
+      ],
+      "category_counts": {
+        "Developer Tools": 4,
+        "Security": 1,
+        "Infrastructure": 1,
+        "Productivity": 1,
+        "AI/ML": 1,
+        "Game/Creative": 1
+      },
+      "language_counts": {
+        "Python": 3,
+        "TypeScript": 3,
+        "Go": 1,
+        "Rust": 1,
+        "C++": 1
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "repo_count": 15,
+      "top_repos": [
+        "cloudflare/security-audit-skill",
+        "milind-soni/OpenMausBot",
+        "sherlock-project/sherlock",
+        "zed-industries/zed",
+        "mattpocock/skills"
+      ],
+      "category_counts": {
+        "Developer Tools": 8,
+        "Infrastructure": 3,
+        "Security": 2,
+        "AI/ML": 1,
+        "Productivity": 1
+      },
+      "language_counts": {
+        "Python": 4,
+        "TypeScript": 4,
+        "Rust": 3,
+        "Go": 2,
+        "JavaScript": 1,
+        "Shell": 1
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "repo_count": 18,
+      "top_repos": [
+        "cloudflare/security-audit-skill",
+        "mattpocock/skills",
+        "NVIDIA/auto-ontology",
+        "google/skills",
+        "lz4/lz4"
+      ],
+      "category_counts": {
+        "Developer Tools": 7,
+        "Web Framework": 4,
+        "Productivity": 2,
+        "Infrastructure": 2,
+        "Security": 2,
+        "AI/ML": 1
+      },
+      "language_counts": {
+        "Rust": 4,
+        "C": 3,
+        "Python": 2,
+        "JavaScript": 2,
+        "TypeScript": 2,
+        "Go": 2,
+        "Ruby": 1,
+        "PHP": 1
+      }
+    }
+  ],
+  "clusters": {
+    "run_date": "2026-12-06",
+    "clusters": [
+      {
+        "id": 1640,
+        "label": "C++ Tools Suite",
+        "description": "A collection of C++ libraries, testing frameworks, and related utilities for development, testing, and system introspection.",
+        "size": 29,
+        "repos": [
+          "PostHog/posthog",
+          "fastfetch-cli/fastfetch",
+          "paperless-ngx/paperless-ngx",
+          "pranshuparmar/witr",
+          "facebook/pyrefly",
+          "janestreet/magic-trace",
+          "pytest-dev/pytest",
+          "cypress-io/cypress",
+          "abseil/abseil-cpp",
+          "jbeder/yaml-cpp",
+          "catchorg/Catch2",
+          "chriskohlhoff/asio",
+          "malisper/pgrust",
+          "gabime/spdlog",
+          "Automattic/harper",
+          "TryGhost/Ghost",
+          "google/googletest",
+          "checkstyle/checkstyle",
+          "LadybirdBrowser/ladybird",
+          "fmtlib/fmt",
+          "CoreBunch/Instatic",
+          "llvm/llvm-project",
+          "caddyserver/caddy",
+          "rakyll/hey",
+          "getsentry/sentry",
+          "rust-lang/rust",
+          "fastapi/fastapi",
+          "astral-sh/ruff",
+          "astral-sh/uv"
+        ]
+      },
+      {
+        "id": 1641,
+        "label": "JS/TS Tooling",
+        "description": "A collection of libraries and runtimes focused on JavaScript/TypeScript development, compilation, and execution.",
+        "size": 29,
+        "repos": [
+          "vercel/next.js",
+          "eslint/eslint",
+          "Effect-TS/effect-smol",
+          "blackboardsh/electrobun",
+          "servo/servo",
+          "vercel-labs/scriptc",
+          "axios/axios",
+          "microsoft/typescript-go",
+          "oven-sh/bun",
+          "withastro/flue",
+          "sveltejs/svelte",
+          "nginx/nginx",
+          "swc-project/swc",
+          "dotnet/aspnetcore",
+          "microsoft/TypeScript",
+          "nasa/fprime",
+          "denoland/deno",
+          "angular/angular",
+          "webpack/webpack",
+          "cordiverse/cordis",
+          "colinhacks/zod",
+          "ryanmcdermott/clean-code-javascript",
+          "nvm-sh/nvm",
+          "Effect-TS/effect",
+          "nodejs/node",
+          "php/php-src",
+          "react/react",
+          "solidjs/solid",
+          "jquery/jquery"
+        ]
+      },
+      {
+        "id": 1611,
+        "label": "AI Content Processing",
+        "description": "Tools for extracting, converting, and searching diverse file formats using AI-powered OCR, detection, and vector databases.",
+        "size": 28,
+        "repos": [
+          "alibaba/zvec",
+          "ruvnet/ruvector",
+          "VectifyAI/PageIndex",
+          "microsoft/markitdown",
+          "asciimoo/hister",
+          "PaddlePaddle/PaddleOCR",
+          "dmtrKovalenko/fff.nvim",
+          "google/magika",
+          "iamgio/quarkdown",
+          "refactoringhq/tolaria",
+          "joeseesun/qiaomu-anything-to-notebooklm",
+          "wechat-article/wechat-article-exporter",
+          "run-llama/liteparse",
+          "dmtrKovalenko/fff",
+          "lfnovo/open-notebook",
+          "RyanCodrai/turbovec",
+          "Stirling-Tools/Stirling-PDF",
+          "opendatalab/MinerU",
+          "allenai/olmocr",
+          "karakeep-app/karakeep",
+          "dottxt-ai/outlines",
+          "firecrawl/pdf-inspector",
+          "Tencent/WeKnora",
+          "nashsu/llm_wiki",
+          "jordan-gibbs/hyperresearch",
+          "docling-project/docling",
+          "julyx10/lap",
+          "xerj-org/xerj"
+        ]
+      },
+      {
+        "id": 1609,
+        "label": "AI Trading Finance",
+        "description": "Repositories focused on AI-driven trading systems, financial market modeling, and related data services.",
+        "size": 24,
+        "repos": [
+          "hummingbot/hummingbot",
+          "nautechsystems/nautilus_trader",
+          "google-research/timesfm",
+          "virattt/ai-hedge-fund",
+          "shiyu-coder/Kronos",
+          "warproxxx/poly_data",
+          "ZhuLinsen/daily_stock_analysis",
+          "anthropics/financial-services",
+          "HKUDS/AI-Trader",
+          "stefan-jansen/machine-learning-for-trading",
+          "HKUDS/Vibe-Trading",
+          "xbtlin/ai-berkshire",
+          "tradesdontlie/tradingview-mcp",
+          "paperswithbacktest/awesome-systematic-trading",
+          "Fincept-Corporation/FinceptTerminal",
+          "securo-finance/securo",
+          "sngyai/Sequoia-X",
+          "The-Swarm-Corporation/AutoHedge",
+          "alsk1992/CloddsBot",
+          "Open-Dev-Society/OpenStock",
+          "TNT-Likely/PanWatch",
+          "shy3130/tick-stock-panel",
+          "we-promise/sure",
+          "tradermonty/claude-trading-skills"
+        ]
+      },
+      {
+        "id": 1636,
+        "label": "AI Video Generation",
+        "description": "Repositories focused on AI-driven video creation, rendering, and related computer vision tools.",
+        "size": 22,
+        "repos": [
+          "AIDC-AI/Pixelle-Video",
+          "Anil-matcha/Open-Generative-AI",
+          "playcanvas/supersplat",
+          "NVIDIA-AI-Blueprints/video-search-and-summarization",
+          "heygen-com/hyperframes",
+          "NVlabs/Sana",
+          "HKUDS/ViMax",
+          "NVlabs/LongLive",
+          "Lightricks/LTX-2",
+          "Robbyant/lingbot-map",
+          "bradautomates/claude-video",
+          "microsoft/TRELLIS.2",
+          "freestylefly/awesome-gpt-image-2",
+          "ArthurBrussee/brush",
+          "multimodal-art-projection/YuE",
+          "zhouxiaoka/autoclip",
+          "harry7557558/spirula-studio",
+          "meituan-longcat/LongCat-Video",
+          "Kruk2/jasna",
+          "Likely7/Veyra-NRVideo",
+          "Vincentwei1021/video-shotcraft",
+          "JiaFeiMiao-K-Cat/DiscImageStudio"
+        ]
+      },
+      {
+        "id": 1658,
+        "label": "Speech AI Toolkit",
+        "description": "A collection of open-source projects for speech recognition, voice synthesis, and conversational speech AI.",
+        "size": 22,
+        "repos": [
+          "moonshine-ai/moonshine",
+          "fishaudio/fish-speech",
+          "NVIDIA/personaplex",
+          "OpenBMB/VoxCPM",
+          "jamiepine/voicebox",
+          "supertone-inc/supertonic",
+          "dograh-hq/dograh",
+          "OpenMOSS/MOSS-TTS",
+          "modelscope/FunASR",
+          "Open-LLM-VTuber/Open-LLM-VTuber",
+          "openai/whisper",
+          "altic-dev/FluidVoice",
+          "Zackriya-Solutions/meetily",
+          "Starmel/OpenSuperWhisper",
+          "huggingface/speech-to-speech",
+          "kyutai-labs/pocket-tts",
+          "abus-aikorea/voice-pro",
+          "debpalash/VoiceStudio",
+          "OpenWhispr/openwhispr",
+          "togatoga/karukan",
+          "anomalyco/hex",
+          "cjpais/Handy"
+        ]
+      },
+      {
+        "id": 1649,
+        "label": "Media Download Suite",
+        "description": "Open\u2011source tools for downloading, managing, and streaming video and audio content across platforms.",
+        "size": 19,
+        "repos": [
+          "XiaoYouChR/Ghost-Downloader-3",
+          "iv-org/invidious",
+          "qbittorrent/qBittorrent",
+          "jellyfin/jellyfin",
+          "seerr-team/seerr",
+          "agalwood/Motrix",
+          "mahlernim/google-timeline-visualizer",
+          "dayanch96/YTLite",
+          "averygan/reclip",
+          "truelockmc/streambert",
+          "yt-dlp/yt-dlp",
+          "MoonTechLab/LunaTV",
+          "Sonarr/Sonarr",
+          "yuliskov/SmartTube",
+          "jiji262/douyin-downloader",
+          "tonhowtf/omniget",
+          "InfinityLoop1308/PipePipe",
+          "pablostanley/yoinks",
+          "hmjz100/LinkSwift"
+        ]
+      },
+      {
+        "id": 1637,
+        "label": "OSINT Investigation Tools",
+        "description": "A collection of open-source utilities for gathering, analyzing, and visualizing open-source intelligence on individuals, accounts, and digital evidence.",
+        "size": 16,
+        "repos": [
+          "HunxByts/GhostTrack",
+          "sepinf-inc/IPED",
+          "sherlock-project/sherlock",
+          "Z4nzu/hackingtool",
+          "soxoj/maigret",
+          "reconurge/flowsint",
+          "smicallef/spiderfoot",
+          "Mebus/cupp",
+          "geo-tp/ESP32-Bit-Pirate",
+          "K2SOsint/Legendary_OSINT",
+          "megadose/holehe",
+          "BigBodyCobain/Shadowbroker",
+          "kaifcodec/user-scanner",
+          "mvt-project/mvt",
+          "derv82/wifit3",
+          "martin-olivier/airgorah"
+        ]
+      },
+      {
+        "id": 1638,
+        "label": "AI Security Suite",
+        "description": "Repositories centered on AI-driven security testing, vulnerability scanning, and assessment of AI agent skills and infrastructure.",
+        "size": 16,
+        "repos": [
+          "Ed1s0nZ/CyberStrikeAI",
+          "KeygraphHQ/shannon",
+          "google/osv-scanner",
+          "mukul975/Anthropic-Cybersecurity-Skills",
+          "microsoft/agent-governance-toolkit",
+          "NVIDIA/SkillSpector",
+          "Unclecheng-li/VulnClaw",
+          "Tencent/AI-Infra-Guard",
+          "zhaoxuya520/reverse-skill",
+          "uber/ADR",
+          "cloudflare/security-audit-skill",
+          "ifixai-ai/iFixAi",
+          "beenuar/AiSOC",
+          "YuJunZhiXue/dsh-purge",
+          "togg53192-cmd/jailbreaks",
+          "BitterSecurity/Decepticon"
+        ]
+      },
+      {
+        "id": 1651,
+        "label": "Censorship Bypass Suite",
+        "description": "Repositories offering tools and services to circumvent internet censorship and block unwanted content.",
+        "size": 16,
+        "repos": [
+          "hiddify/hiddify-app",
+          "XTLS/Xray-core",
+          "pi-hole/pi-hole",
+          "masterking32/MasterDnsVPN",
+          "apernet/hysteria",
+          "kunkundi/crossdesk",
+          "tailscale/tailscale",
+          "amnezia-vpn/amnezia-client",
+          "tailscale/tailcat",
+          "GyulyVGC/sniffnet",
+          "gorhill/uBlock",
+          "Flowseal/zapret-discord-youtube",
+          "chen08209/FlClash",
+          "bannedbook/fanqiang",
+          "simplex-chat/simplex-chat",
+          "p1neappleXpress/OpenFlux"
+        ]
+      },
+      {
+        "id": 1645,
+        "label": "Generative AI Resources",
+        "description": "A collection of repositories offering guides, tutorials, tools, and code samples for building and understanding generative AI applications.",
+        "size": 15,
+        "repos": [
+          "x1xhlol/system-prompts-and-models-of-ai-tools",
+          "anthropics/prompt-eng-interactive-tutorial",
+          "GoogleCloudPlatform/generative-ai",
+          "f/prompts.chat",
+          "asgeirtj/system_prompts_leaks",
+          "google-ai-edge/gallery",
+          "ollama/ollama",
+          "google-deepmind/weathernext",
+          "oracle-devrel/oracle-ai-developer-hub",
+          "galilai-group/stable-worldmodel",
+          "andrewyng/aisuite",
+          "aishwaryanr/awesome-generative-ai-guide",
+          "bojieli/ai-agent-book",
+          "microsoft/generative-ai-for-beginners",
+          "Renhuai123/ziwei-doushu"
+        ]
+      },
+      {
+        "id": 1648,
+        "label": "Apple Ecosystem Utilities",
+        "description": "A collection of macOS/iOS tools and utilities for containerization, device management, app handling, and system enhancements.",
+        "size": 12,
+        "repos": [
+          "apple/container",
+          "opa334/Dopamine",
+          "Lakr233/vphone-cli",
+          "majd/ipatool",
+          "vorssaint/vorssaint-utils",
+          "nab138/iloader",
+          "peetzweg/opendisplay",
+          "Homebrew/BrewUI",
+          "abue-ammar/tinycast",
+          "willfaust/Madeira",
+          "firebase/firebase-ios-sdk",
+          "xtool-org/xtool"
+        ]
+      },
+      {
+        "id": 1643,
+        "label": "Gaming Tools & Emulators",
+        "description": "A collection of projects focused on game emulation, launchers, server hosting, and modding utilities.",
+        "size": 11,
+        "repos": [
+          "opentoonz/opentoonz",
+          "yairm210/Unciv",
+          "rommapp/romm",
+          "SmartlyDressedGames/U3-SDK",
+          "par274/sharpemu",
+          "Pumpkin-MC/Pumpkin",
+          "openrocket/openrocket",
+          "Augani/openreel-video",
+          "OpenCut-app/OpenCut",
+          "boykopovar/AnyPS5",
+          "Meloong-Git/PCL"
+        ]
+      },
+      {
+        "id": 1617,
+        "label": "AI Browser Automation",
+        "description": "Tools and frameworks enabling AI agents to control, automate, and interact with web browsers for tasks like navigation, scraping, and UI manipulation.",
+        "size": 10,
+        "repos": [
+          "alibaba/page-agent",
+          "jo-inc/camofox-browser",
+          "ChromeDevTools/chrome-devtools-mcp",
+          "browserbase/skills",
+          "puppeteer/puppeteer",
+          "microsoft/Webwright",
+          "agegr/pi-web",
+          "citrolabs/ego-lite",
+          "Tencent/BrowserSkill",
+          "vercel-labs/agent-browser"
+        ]
+      },
+      {
+        "id": 1644,
+        "label": "AI Education Resources",
+        "description": "A collection of open-source courses, textbooks, and tutorials covering AI fundamentals, machine learning systems, neural networks, robotics, and algorithmic foundations.",
+        "size": 10,
+        "repos": [
+          "liyupi/ai-guide",
+          "microsoft/ai-agents-for-beginners",
+          "chiphuyen/aie-book",
+          "rohitg00/ai-engineering-from-scratch",
+          "karpathy/nn-zero-to-hero",
+          "Introduction-to-Autonomous-Robots/Introduction-to-Autonomous-Robots",
+          "owainlewis/awesome-artificial-intelligence",
+          "microsoft/AI-For-Beginners",
+          "harvard-edge/cs249r_book",
+          "HenryNdubuaku/maths-cs-ai-compendium"
+        ]
+      },
+      {
+        "id": 1657,
+        "label": "AI Agent CLI Tools",
+        "description": "Command-line interfaces that enable AI agents to assist with coding, automation, and workflow integration.",
+        "size": 10,
+        "repos": [
+          "vercel-labs/skills",
+          "cline/cline",
+          "HKUDS/CLI-Anything",
+          "google/agents-cli",
+          "MoonshotAI/kimi-cli",
+          "MoonshotAI/kimi-code",
+          "jdx/mise",
+          "Tencent/teamai-cli",
+          "google-gemini/gemini-cli",
+          "openai/codex-security"
+        ]
+      },
+      {
+        "id": 1610,
+        "label": "Knowledge Management Platforms",
+        "description": "Open-source tools for organizing, discovering, and governing data, metadata, and collaborative knowledge across analytics and project workflows.",
+        "size": 9,
+        "repos": [
+          "toeverything/AFFiNE",
+          "tobi/qmd",
+          "apache/ossie",
+          "microsoft/Ontology-Playground",
+          "semantica-agi/semantica",
+          "open-metadata/OpenMetadata",
+          "makeplane/plane",
+          "GoogleCloudPlatform/knowledge-catalog",
+          "NVIDIA/auto-ontology"
+        ]
+      },
+      {
+        "id": 1612,
+        "label": "WhatsApp Business Suite",
+        "description": "Open-source tools and platforms for WhatsApp integration, CRM, and business management.",
+        "size": 9,
+        "repos": [
+          "steipete/wacli",
+          "rmyndharis/OpenWA",
+          "every-app/open-seo",
+          "WhiskeySockets/Baileys",
+          "frappe/erpnext",
+          "melgarafael/DeskcommCRM",
+          "ever-co/ever-gauzy",
+          "strelov1/freehire",
+          "ArnasDon/wacrm"
+        ]
+      },
+      {
+        "id": 1621,
+        "label": "Free CS Learning",
+        "description": "Curated open-source resources for self\u2011guided computer science education and coursework.",
+        "size": 9,
+        "repos": [
+          "freeCodeCamp/freeCodeCamp",
+          "EbookFoundation/free-programming-books",
+          "ForrestKnight/open-source-cs",
+          "datawhalechina/easy-vibe",
+          "ossu/computer-science",
+          "mihail911/modern-software-dev-assignments",
+          "cs341-illinois/coursebook",
+          "xiaolai/the-craft-of-selfteaching",
+          "Universidade-Livre/ciencia-da-computacao"
+        ]
+      },
+      {
+        "id": 1653,
+        "label": "Open-Source AI Assistants",
+        "description": "A collection of open-source projects that provide AI-powered personal or domain-specific assistants for vehicles, finance, healthcare, research, and productivity.",
+        "size": 9,
+        "repos": [
+          "openclaw/openclaw",
+          "rowboatlabs/rowboat",
+          "OpenBB-finance/OpenBB",
+          "tinyhumansai/openhuman",
+          "openclaw/openclaw-windows-node",
+          "maziyarpanahi/openmed",
+          "calesthio/OpenMontage",
+          "commaai/openpilot",
+          "openemr/openemr"
+        ]
+      },
+      {
+        "id": 1628,
+        "label": "Database Development Platforms",
+        "description": "Tools and platforms for building, managing, and interacting with databases and data pipelines.",
+        "size": 8,
+        "repos": [
+          "clockworklabs/SpacetimeDB",
+          "cursor/plugins",
+          "dbt-labs/dbt-core",
+          "t8y2/dbx",
+          "prisma/prisma",
+          "drawdb-io/drawdb",
+          "tursodatabase/turso",
+          "rails/rails"
+        ]
+      },
+      {
+        "id": 1639,
+        "label": "Identity & Security Tools",
+        "description": "Open-source solutions for authentication, identity management, and data protection.",
+        "size": 8,
+        "repos": [
+          "dani-garcia/vaultwarden",
+          "imthenachoman/How-To-Secure-A-Linux-Server",
+          "logto-io/logto",
+          "veracrypt/VeraCrypt",
+          "goauthentik/authentik",
+          "keycloak/keycloak",
+          "openbao/openbao",
+          "Infisical/infisical"
+        ]
+      },
+      {
+        "id": 1656,
+        "label": "Self\u2011Hosting & Free Domains",
+        "description": "Repositories centered on self\u2011hosted platforms, personal cloud services, and free domain/email solutions for developers.",
+        "size": 8,
+        "repos": [
+          "restic/restic",
+          "meshery/meshery",
+          "oblien/openship",
+          "cloudflare/computer",
+          "denoland/celld",
+          "mikeroyal/Self-Hosting-Guide",
+          "IceWhaleTech/CasaOS",
+          "coollabsio/coolify"
+        ]
+      },
+      {
+        "id": 1624,
+        "label": "AI Opinion & Trend Monitoring",
+        "description": "Platforms that leverage AI to aggregate, analyze, rank and monitor public sentiment, news, and social media trends for insight and decision\u2011making.",
+        "size": 7,
+        "repos": [
+          "666ghj/BettaFish",
+          "sansan0/TrendRadar",
+          "yikart/AiToEarn",
+          "aiming-lab/AutoResearchClaw",
+          "koala73/worldmonitor",
+          "xai-org/x-algorithm",
+          "Thysrael/Horizon"
+        ]
+      },
+      {
+        "id": 1631,
+        "label": "Rust Network Protocols",
+        "description": "Projects focused on networking, transport protocols, RPC frameworks, and data serialization primarily implemented in Rust.",
+        "size": 7,
+        "repos": [
+          "byJoey/cfnew",
+          "n0-computer/iroh",
+          "grpc/grpc",
+          "amadeusprotocol/node",
+          "protocolbuffers/protobuf",
+          "cloudflare/quiche",
+          "bitcoin/bitcoin"
+        ]
+      },
+      {
+        "id": 1633,
+        "label": "Mesh Processing",
+        "description": "Tools for generating, optimizing, and remeshing 3D meshes for graphics and game applications.",
+        "size": 7,
+        "repos": [
+          "HailToDodongo/pyrite64",
+          "godotengine/godot",
+          "huxingyi/autoremesher",
+          "lightningpixel/modly",
+          "3b1b/manim",
+          "clshortfuse/renodx",
+          "storytold/artcraft"
+        ]
+      },
+      {
+        "id": 1635,
+        "label": "AI Video Editing",
+        "description": "A set of open\u2011source tools and libraries that enable AI\u2011assisted video creation, editing, and processing.",
+        "size": 7,
+        "repos": [
+          "kajisho5/ffmpeg-skill",
+          "Free-TV/IPTV",
+          "palmier-io/palmier-pro",
+          "browser-use/video-use",
+          "AIEraDev/Clypra",
+          "elebumm/RedditVideoMakerBot",
+          "mpv-player/mpv"
+        ]
+      },
+      {
+        "id": 1618,
+        "label": "AI Browser Agents",
+        "description": "Frameworks and web UIs that let AI agents control, browse, and interact with browsers for automation and coding tasks.",
+        "size": 6,
+        "repos": [
+          "D4Vinci/Scrapling",
+          "CloakHQ/CloakBrowser",
+          "unclecode/crawl4ai",
+          "firecrawl/firecrawl",
+          "NanmiCoder/MediaCrawler",
+          "KnockOutEZ/wigolo"
+        ]
+      },
+      {
+        "id": 1622,
+        "label": "Free CS Learning Resources",
+        "description": "A collection of open-source repositories offering free curricula, courses, and books for learning computer science and data engineering.",
+        "size": 6,
+        "repos": [
+          "TapXWorld/ChinaTextbook",
+          "alchaincyf/zhangxuefeng-skill",
+          "ruanyf/weekly",
+          "1c7/chinese-independent-developer",
+          "jbiaojerry/ebook-treasure-chest",
+          "DeanChensj/jiangshan-map"
+        ]
+      },
+      {
+        "id": 1623,
+        "label": "Developer Tooling",
+        "description": "Tools that enhance code editing, review, and build workflows for developers.",
+        "size": 6,
+        "repos": [
+          "neovim/neovim",
+          "nvim-treesitter/nvim-treesitter",
+          "zed-industries/zed",
+          "vitejs/vite",
+          "biomejs/biome",
+          "microsoft/vscode"
+        ]
+      },
+      {
+        "id": 1630,
+        "label": "AI Sandbox Platforms",
+        "description": "A collection of open\u2011source projects providing sandboxed, secure execution environments for AI agents and untrusted code across cloud and edge infrastructures.",
+        "size": 6,
+        "repos": [
+          "alibaba/OpenSandbox",
+          "microsoft/mxc",
+          "TencentCloud/CubeSandbox",
+          "superradcompany/microsandbox",
+          "cilium/cilium",
+          "google/ax"
+        ]
+      },
+      {
+        "id": 1632,
+        "label": "DeepSeek Coding Agents",
+        "description": "A set of tools and middleware that integrate DeepSeek models for API gateways, terminal coding agents, and developer assistance.",
+        "size": 6,
+        "repos": [
+          "CJackHwang/ds2api",
+          "Hmbown/DeepSeek-TUI",
+          "Hmbown/CodeWhale",
+          "esengine/DeepSeek-Reasonix",
+          "deepseek-ai/awesome-deepseek-agent",
+          "chenyme/grok2api"
+        ]
+      },
+      {
+        "id": 1652,
+        "label": "Vision-Language Frameworks",
+        "description": "Tools and libraries for building, fine-tuning, and deploying vision-language models and related machine learning runtimes.",
+        "size": 6,
+        "repos": [
+          "Blaizzy/mlx-vlm",
+          "microsoft/onnxruntime",
+          "NVIDIA/cosmos",
+          "ml-explore/mlx",
+          "NVlabs/Eagle",
+          "huggingface/transformers"
+        ]
+      },
+      {
+        "id": 1654,
+        "label": "Vision & Diffusion",
+        "description": "A collection of tools and libraries for computer vision, image generation, and deep learning-based visual manipulation.",
+        "size": 6,
+        "repos": [
+          "roboflow/trackers",
+          "roboflow/supervision",
+          "opencv/opencv",
+          "deepfakes/faceswap",
+          "roboflow/rf-detr",
+          "kornia/kornia"
+        ]
+      },
+      {
+        "id": 1613,
+        "label": "Windows Optimization Tools",
+        "description": "A collection of utilities and scripts for enhancing performance, privacy, and customization of Windows systems.",
+        "size": 5,
+        "repos": [
+          "Raphire/Win11Debloat",
+          "microsoft/PowerToys",
+          "Greedeks/GTweak",
+          "itsfatduck/optimizerDuck",
+          "ntdevlabs/tiny11builder"
+        ]
+      },
+      {
+        "id": 1625,
+        "label": "Model Context Protocol",
+        "description": "Repositories focused on the Model Context Protocol (MCP) for AI integration, server frameworks, and related tooling.",
+        "size": 5,
+        "repos": [
+          "datagouv/datagouv-mcp",
+          "PrefectHQ/fastmcp",
+          "Universal-Commerce-Protocol/ucp",
+          "modelcontextprotocol/servers",
+          "appwrite/appwrite"
+        ]
+      },
+      {
+        "id": 1655,
+        "label": "Self\u2011hosted web utilities",
+        "description": "Repositories providing self\u2011hosted services for personal content management, domain provisioning, and media embedding.",
+        "size": 5,
+        "repos": [
+          "is-a-dev/register",
+          "bookorbit/bookorbit",
+          "DigitalPlatDev/FreeDomain",
+          "mauriceboe/TREK",
+          "FxEmbed/FxEmbed"
+        ]
+      },
+      {
+        "id": 1614,
+        "label": "LLM Context Compression",
+        "description": "Tools and plugins that compress prompts, logs, and RAG data to drastically reduce token usage for large language models.",
+        "size": 4,
+        "repos": [
+          "rtk-ai/rtk",
+          "chopratejas/headroom",
+          "ranxianglei/billion-context",
+          "headroomlabs-ai/headroom"
+        ]
+      },
+      {
+        "id": 1615,
+        "label": "AI Agent Integration",
+        "description": "Platforms that enable AI agents to access external APIs, services, and desktop interfaces through unified interfaces.",
+        "size": 4,
+        "repos": [
+          "public-apis/public-apis",
+          "Panniantong/Agent-Reach",
+          "superdesigndev/treg",
+          "vercel-labs/agent-desktop"
+        ]
+      },
+      {
+        "id": 1616,
+        "label": "AI Coding Assistants",
+        "description": "Open-source tools offering CLI or desktop interfaces for LLM-powered coding assistance and workflow automation.",
+        "size": 4,
+        "repos": [
+          "promptfoo/promptfoo",
+          "Yeachan-Heo/oh-my-codex",
+          "Gitlawb/openclaude",
+          "yynxxxxx/Codex-X"
+        ]
+      },
+      {
+        "id": 1619,
+        "label": "English Learning Tools",
+        "description": "Resources and applications focused on practicing and improving English language skills.",
+        "size": 4,
+        "repos": [
+          "byoungd/English-level-up-tips",
+          "ZuodaoTech/everyone-can-use-english",
+          "zyronon/TypeWords",
+          "byoungd/up"
+        ]
+      },
+      {
+        "id": 1620,
+        "label": "Cloud DevOps Tools",
+        "description": "Open-source projects for cloud-based development environments, infrastructure provisioning, and CI/CD automation.",
+        "size": 4,
+        "repos": [
+          "siteboon/claudecodeui",
+          "hashicorp/terraform",
+          "coder/coder",
+          "actions/runner-images"
+        ]
+      },
+      {
+        "id": 1626,
+        "label": "Awesome Lists",
+        "description": "Curated collections of resources, tools, and references across various topics.",
+        "size": 4,
+        "repos": [
+          "ashishps1/awesome-system-design-resources",
+          "donnemartin/system-design-primer",
+          "ByteByteGoHq/system-design-101",
+          "liquidslr/system-design-notes"
+        ]
+      },
+      {
+        "id": 1627,
+        "label": "DevOps Interview & Learning",
+        "description": "Repositories offering curated DevOps interview questions, study guides, and structured learning roadmaps.",
+        "size": 4,
+        "repos": [
+          "litu54/DevOps-Interview-Guide",
+          "trimstray/the-book-of-secret-knowledge",
+          "bregman-arie/devops-exercises",
+          "MichaelCade/90DaysOfDevOps"
+        ]
+      },
+      {
+        "id": 1629,
+        "label": "Automation and DevOps Tools",
+        "description": "Open-source platforms for automating IT, development, and workflow tasks.",
+        "size": 4,
+        "repos": [
+          "PowerShell/PowerShell",
+          "github/copilot-sdk",
+          "jenkinsci/jenkins",
+          "ansible/ansible"
+        ]
+      },
+      {
+        "id": 1634,
+        "label": "UI Design Systems",
+        "description": "Open-source libraries and frameworks for building customizable, component\u2011based user interfaces with Tailwind CSS and design system tooling.",
+        "size": 4,
+        "repos": [
+          "tailwindlabs/tailwindcss",
+          "facebook/astryx",
+          "saadeghi/daisyui",
+          "vercel-labs/json-render"
+        ]
+      },
+      {
+        "id": 1642,
+        "label": "Robotics RL Frameworks",
+        "description": "Open-source libraries and training pipelines for reinforcement learning applied to robotic agents and environments.",
+        "size": 4,
+        "repos": [
+          "inclusionAI/AReaL",
+          "huggingface/OpenEnv",
+          "pollen-robotics/microduck_rl",
+          "pollen-robotics/microduck"
+        ]
+      },
+      {
+        "id": 1646,
+        "label": "Monitoring and Analytics",
+        "description": "Tools for collecting, storing, visualizing, and alerting on time-series metrics and telemetry data.",
+        "size": 4,
+        "repos": [
+          "influxdata/telegraf",
+          "grafana/grafana",
+          "teslamate-org/teslamate",
+          "prometheus/prometheus"
+        ]
+      },
+      {
+        "id": 1647,
+        "label": "Cross\u2011Platform App Frameworks",
+        "description": "Repositories focused on tools and distributions for building and running applications across desktop, mobile, web, and Linux environments.",
+        "size": 3,
+        "repos": [
+          "basecamp/omarchy",
+          "omacom/omarchy",
+          "openwrt/openwrt"
+        ]
+      },
+      {
+        "id": 1650,
+        "label": "Android Device Interaction",
+        "description": "Tools for controlling, streaming, and recording Android devices from other hardware or software.",
+        "size": 3,
+        "repos": [
+          "anonfaded/FadCam",
+          "Genymobile/scrcpy",
+          "andreknieriem/headunit-revived"
+        ]
+      }
+    ],
+    "scatter": [
+      {
+        "repo_name": "hummingbot/hummingbot",
+        "cluster_id": 1609,
+        "x": 0.758637070655823,
+        "y": 16.9415340423584,
+        "total_stars": 16866
+      },
+      {
+        "repo_name": "nautechsystems/nautilus_trader",
+        "cluster_id": 1609,
+        "x": 0.786009430885315,
+        "y": 16.9535388946533,
+        "total_stars": 26623
+      },
+      {
+        "repo_name": "google-research/timesfm",
+        "cluster_id": 1609,
+        "x": 0.815459489822388,
+        "y": 16.8026332855225,
+        "total_stars": 33919
+      },
+      {
+        "repo_name": "virattt/ai-hedge-fund",
+        "cluster_id": 1609,
+        "x": 0.841591894626617,
+        "y": 16.8937797546387,
+        "total_stars": 62081
+      },
+      {
+        "repo_name": "shiyu-coder/Kronos",
+        "cluster_id": 1609,
+        "x": 0.867181241512299,
+        "y": 16.8954486846924,
+        "total_stars": 47175
+      },
+      {
+        "repo_name": "warproxxx/poly_data",
+        "cluster_id": 1609,
+        "x": 0.808748781681061,
+        "y": 16.9789905548096,
+        "total_stars": 1394
+      },
+      {
+        "repo_name": "ZhuLinsen/daily_stock_analysis",
+        "cluster_id": 1609,
+        "x": 0.894420027732849,
+        "y": 16.8805904388428,
+        "total_stars": 76380
+      },
+      {
+        "repo_name": "anthropics/financial-services",
+        "cluster_id": 1609,
+        "x": 0.85814368724823,
+        "y": 16.7517395019531,
+        "total_stars": 40609
+      },
+      {
+        "repo_name": "HKUDS/AI-Trader",
+        "cluster_id": 1609,
+        "x": 0.799425065517426,
+        "y": 16.9415664672852,
+        "total_stars": 19313
+      },
+      {
+        "repo_name": "stefan-jansen/machine-learning-for-trading",
+        "cluster_id": 1609,
+        "x": 0.845010638237,
+        "y": 16.9538497924805,
+        "total_stars": 18832
+      },
+      {
+        "repo_name": "HKUDS/Vibe-Trading",
+        "cluster_id": 1609,
+        "x": 0.818898856639862,
+        "y": 16.9142436981201,
+        "total_stars": 30296
+      },
+      {
+        "repo_name": "xbtlin/ai-berkshire",
+        "cluster_id": 1609,
+        "x": 0.856700897216797,
+        "y": 16.868257522583,
+        "total_stars": 14541
+      },
+      {
+        "repo_name": "tradesdontlie/tradingview-mcp",
+        "cluster_id": 1609,
+        "x": 0.755886495113373,
+        "y": 16.9285278320312,
+        "total_stars": 6361
+      },
+      {
+        "repo_name": "paperswithbacktest/awesome-systematic-trading",
+        "cluster_id": 1609,
+        "x": 0.825678408145905,
+        "y": 16.9294281005859,
+        "total_stars": 13008
+      },
+      {
+        "repo_name": "Fincept-Corporation/FinceptTerminal",
+        "cluster_id": 1609,
+        "x": 0.846197068691254,
+        "y": 16.8513507843018,
+        "total_stars": 23624
+      },
+      {
+        "repo_name": "securo-finance/securo",
+        "cluster_id": 1609,
+        "x": 0.89657998085022,
+        "y": 16.5150623321533,
+        "total_stars": 3487
+      },
+      {
+        "repo_name": "sngyai/Sequoia-X",
+        "cluster_id": 1609,
+        "x": 0.852423071861267,
+        "y": 16.9862613677979,
+        "total_stars": 6010
+      },
+      {
+        "repo_name": "The-Swarm-Corporation/AutoHedge",
+        "cluster_id": 1609,
+        "x": 0.851474463939667,
+        "y": 16.9688358306885,
+        "total_stars": 5523
+      },
+      {
+        "repo_name": "alsk1992/CloddsBot",
+        "cluster_id": 1609,
+        "x": 0.745052099227905,
+        "y": 16.9500885009766,
+        "total_stars": 2323
+      },
+      {
+        "repo_name": "Open-Dev-Society/OpenStock",
+        "cluster_id": 1609,
+        "x": 0.819249629974365,
+        "y": 16.9392547607422,
+        "total_stars": 18612
+      },
+      {
+        "repo_name": "TNT-Likely/PanWatch",
+        "cluster_id": 1609,
+        "x": 0.851967453956604,
+        "y": 16.9439888000488,
+        "total_stars": 1417
+      },
+      {
+        "repo_name": "shy3130/tick-stock-panel",
+        "cluster_id": 1609,
+        "x": 0.819720447063446,
+        "y": 16.9300098419189,
+        "total_stars": 5066
+      },
+      {
+        "repo_name": "we-promise/sure",
+        "cluster_id": 1609,
+        "x": 0.898027420043945,
+        "y": 16.5317668914795,
+        "total_stars": 18910
+      },
+      {
+        "repo_name": "tradermonty/claude-trading-skills",
+        "cluster_id": 1609,
+        "x": 0.752568960189819,
+        "y": 16.8941974639893,
+        "total_stars": 10033
+      },
+      {
+        "repo_name": "toeverything/AFFiNE",
+        "cluster_id": 1610,
+        "x": 1.63507509231567,
+        "y": 14.0323371887207,
+        "total_stars": 82362
+      },
+      {
+        "repo_name": "tobi/qmd",
+        "cluster_id": 1610,
+        "x": 1.03880035877228,
+        "y": 14.4906330108643,
+        "total_stars": 19136
+      },
+      {
+        "repo_name": "apache/ossie",
+        "cluster_id": 1610,
+        "x": 1.62791574001312,
+        "y": 14.5099382400513,
+        "total_stars": 1624
+      },
+      {
+        "repo_name": "microsoft/Ontology-Playground",
+        "cluster_id": 1610,
+        "x": 1.8415207862854,
+        "y": 14.6937465667725,
+        "total_stars": 2111
+      },
+      {
+        "repo_name": "semantica-agi/semantica",
+        "cluster_id": 1610,
+        "x": 1.52781736850739,
+        "y": 14.5683479309082,
+        "total_stars": 12731
+      },
+      {
+        "repo_name": "open-metadata/OpenMetadata",
+        "cluster_id": 1610,
+        "x": 1.94748961925507,
+        "y": 13.8986330032349,
+        "total_stars": 13500
+      },
+      {
+        "repo_name": "makeplane/plane",
+        "cluster_id": 1610,
+        "x": 1.66919255256653,
+        "y": 13.9503421783447,
+        "total_stars": 58182
+      },
+      {
+        "repo_name": "GoogleCloudPlatform/knowledge-catalog",
+        "cluster_id": 1610,
+        "x": 1.49798798561096,
+        "y": 14.6060380935669,
+        "total_stars": 7306
+      },
+      {
+        "repo_name": "NVIDIA/auto-ontology",
+        "cluster_id": 1610,
+        "x": 1.58025813102722,
+        "y": 14.5589466094971,
+        "total_stars": 19336
+      },
+      {
+        "repo_name": "alibaba/zvec",
+        "cluster_id": 1611,
+        "x": -0.0636114254593849,
+        "y": 12.3033714294434,
+        "total_stars": 14923
+      },
+      {
+        "repo_name": "ruvnet/ruvector",
+        "cluster_id": 1611,
+        "x": -0.00076365505810827,
+        "y": 12.4157581329346,
+        "total_stars": 1685
+      },
+      {
+        "repo_name": "VectifyAI/PageIndex",
+        "cluster_id": 1611,
+        "x": 0.474926501512527,
+        "y": 12.6877698898315,
+        "total_stars": 39769
+      },
+      {
+        "repo_name": "microsoft/markitdown",
+        "cluster_id": 1611,
+        "x": 0.289860844612122,
+        "y": 12.4181718826294,
+        "total_stars": 185852
+      },
+      {
+        "repo_name": "asciimoo/hister",
+        "cluster_id": 1611,
+        "x": 0.762991607189178,
+        "y": 12.3936824798584,
+        "total_stars": 5110
+      },
+      {
+        "repo_name": "PaddlePaddle/PaddleOCR",
+        "cluster_id": 1611,
+        "x": 0.440820425748825,
+        "y": 12.632905960083,
+        "total_stars": 81147
+      },
+      {
+        "repo_name": "dmtrKovalenko/fff.nvim",
+        "cluster_id": 1611,
+        "x": 0.128050670027733,
+        "y": 12.4534320831299,
+        "total_stars": 3640
+      },
+      {
+        "repo_name": "google/magika",
+        "cluster_id": 1611,
+        "x": 0.268908023834229,
+        "y": 12.688136100769,
+        "total_stars": 15691
+      },
+      {
+        "repo_name": "iamgio/quarkdown",
+        "cluster_id": 1611,
+        "x": 0.253240555524826,
+        "y": 12.3969984054565,
+        "total_stars": 13571
+      },
+      {
+        "repo_name": "refactoringhq/tolaria",
+        "cluster_id": 1611,
+        "x": 0.580846011638641,
+        "y": 12.3562631607056,
+        "total_stars": 17894
+      },
+      {
+        "repo_name": "joeseesun/qiaomu-anything-to-notebooklm",
+        "cluster_id": 1611,
+        "x": 0.780374109745026,
+        "y": 12.8246240615845,
+        "total_stars": 2392
+      },
+      {
+        "repo_name": "wechat-article/wechat-article-exporter",
+        "cluster_id": 1611,
+        "x": 0.96585339307785,
+        "y": 12.5192670822144,
+        "total_stars": 10790
+      },
+      {
+        "repo_name": "run-llama/liteparse",
+        "cluster_id": 1611,
+        "x": 0.3946792781353,
+        "y": 12.5680227279663,
+        "total_stars": 11123
+      },
+      {
+        "repo_name": "dmtrKovalenko/fff",
+        "cluster_id": 1611,
+        "x": 0.146650463342667,
+        "y": 12.6047163009644,
+        "total_stars": 7378
+      },
+      {
+        "repo_name": "lfnovo/open-notebook",
+        "cluster_id": 1611,
+        "x": 0.756213009357452,
+        "y": 12.7408723831177,
+        "total_stars": 34872
+      },
+      {
+        "repo_name": "RyanCodrai/turbovec",
+        "cluster_id": 1611,
+        "x": -0.107959233224392,
+        "y": 12.1985902786255,
+        "total_stars": 16084
+      },
+      {
+        "repo_name": "Stirling-Tools/Stirling-PDF",
+        "cluster_id": 1611,
+        "x": 0.352895826101303,
+        "y": 12.5198411941528,
+        "total_stars": 85094
+      },
+      {
+        "repo_name": "opendatalab/MinerU",
+        "cluster_id": 1611,
+        "x": 0.407526731491089,
+        "y": 12.7781658172607,
+        "total_stars": 70804
+      },
+      {
+        "repo_name": "allenai/olmocr",
+        "cluster_id": 1611,
+        "x": 0.472480177879333,
+        "y": 12.7449312210083,
+        "total_stars": 18981
+      },
+      {
+        "repo_name": "karakeep-app/karakeep",
+        "cluster_id": 1611,
+        "x": 0.787022948265076,
+        "y": 12.5047817230225,
+        "total_stars": 27099
+      },
+      {
+        "repo_name": "dottxt-ai/outlines",
+        "cluster_id": 1611,
+        "x": -0.284567147493362,
+        "y": 12.7707853317261,
+        "total_stars": 15246
+      },
+      {
+        "repo_name": "firecrawl/pdf-inspector",
+        "cluster_id": 1611,
+        "x": 0.0643495693802834,
+        "y": 12.2384071350098,
+        "total_stars": 18427
+      },
+      {
+        "repo_name": "Tencent/WeKnora",
+        "cluster_id": 1611,
+        "x": 0.630849838256836,
+        "y": 12.7093238830566,
+        "total_stars": 34471
+      },
+      {
+        "repo_name": "nashsu/llm_wiki",
+        "cluster_id": 1611,
+        "x": 0.694265365600586,
+        "y": 12.5069332122803,
+        "total_stars": 18495
+      },
+      {
+        "repo_name": "jordan-gibbs/hyperresearch",
+        "cluster_id": 1611,
+        "x": 0.538423538208008,
+        "y": 12.7331047058105,
+        "total_stars": 2288
+      },
+      {
+        "repo_name": "docling-project/docling",
+        "cluster_id": 1611,
+        "x": 0.416942298412323,
+        "y": 12.681245803833,
+        "total_stars": 66778
+      },
+      {
+        "repo_name": "julyx10/lap",
+        "cluster_id": 1611,
+        "x": 1.42065119743347,
+        "y": 11.2442779541016,
+        "total_stars": 2729
+      },
+      {
+        "repo_name": "xerj-org/xerj",
+        "cluster_id": 1611,
+        "x": 0.52753072977066,
+        "y": 12.6850843429565,
+        "total_stars": 7405
+      },
+      {
+        "repo_name": "steipete/wacli",
+        "cluster_id": 1612,
+        "x": 1.3090136051178,
+        "y": 12.6209993362427,
+        "total_stars": 2026
+      },
+      {
+        "repo_name": "rmyndharis/OpenWA",
+        "cluster_id": 1612,
+        "x": 1.37303197383881,
+        "y": 12.6106748580933,
+        "total_stars": 9520
+      },
+      {
+        "repo_name": "every-app/open-seo",
+        "cluster_id": 1612,
+        "x": 0.934511542320251,
+        "y": 12.570258140564,
+        "total_stars": 21702
+      },
+      {
+        "repo_name": "WhiskeySockets/Baileys",
+        "cluster_id": 1612,
+        "x": 1.30228614807129,
+        "y": 12.6357383728027,
+        "total_stars": 10523
+      },
+      {
+        "repo_name": "frappe/erpnext",
+        "cluster_id": 1612,
+        "x": 1.06031656265259,
+        "y": 12.349289894104,
+        "total_stars": 34026
+      },
+      {
+        "repo_name": "melgarafael/DeskcommCRM",
+        "cluster_id": 1612,
+        "x": 1.456791639328,
+        "y": 12.7517642974854,
+        "total_stars": 3967
+      },
+      {
+        "repo_name": "ever-co/ever-gauzy",
+        "cluster_id": 1612,
+        "x": 1.21469259262085,
+        "y": 12.5714340209961,
+        "total_stars": 8050
+      },
+      {
+        "repo_name": "strelov1/freehire",
+        "cluster_id": 1612,
+        "x": 0.984062314033508,
+        "y": 12.4280138015747,
+        "total_stars": 2088
+      },
+      {
+        "repo_name": "ArnasDon/wacrm",
+        "cluster_id": 1612,
+        "x": 1.36064386367798,
+        "y": 12.6167793273926,
+        "total_stars": 3510
+      },
+      {
+        "repo_name": "Raphire/Win11Debloat",
+        "cluster_id": 1613,
+        "x": 0.0979864224791527,
+        "y": 11.9865341186523,
+        "total_stars": 52099
+      },
+      {
+        "repo_name": "microsoft/PowerToys",
+        "cluster_id": 1613,
+        "x": 0.197526559233665,
+        "y": 12.0338287353516,
+        "total_stars": 137300
+      },
+      {
+        "repo_name": "Greedeks/GTweak",
+        "cluster_id": 1613,
+        "x": 0.107743717730045,
+        "y": 11.9609460830688,
+        "total_stars": 741
+      },
+      {
+        "repo_name": "itsfatduck/optimizerDuck",
+        "cluster_id": 1613,
+        "x": 0.1650600284338,
+        "y": 12.0139408111572,
+        "total_stars": 3488
+      },
+      {
+        "repo_name": "ntdevlabs/tiny11builder",
+        "cluster_id": 1613,
+        "x": 0.0650667771697044,
+        "y": 11.9355602264404,
+        "total_stars": 20072
+      },
+      {
+        "repo_name": "rtk-ai/rtk",
+        "cluster_id": 1614,
+        "x": 0.240349546074867,
+        "y": 13.1863632202148,
+        "total_stars": 50318
+      },
+      {
+        "repo_name": "chopratejas/headroom",
+        "cluster_id": 1614,
+        "x": 0.644599258899689,
+        "y": 13.1431579589844,
+        "total_stars": 42764
+      },
+      {
+        "repo_name": "ranxianglei/billion-context",
+        "cluster_id": 1614,
+        "x": 0.688973903656006,
+        "y": 13.211745262146,
+        "total_stars": 6126
+      },
+      {
+        "repo_name": "headroomlabs-ai/headroom",
+        "cluster_id": 1614,
+        "x": 0.663730263710022,
+        "y": 13.1632480621338,
+        "total_stars": 77052
+      },
+      {
+        "repo_name": "public-apis/public-apis",
+        "cluster_id": 1615,
+        "x": -0.936839818954468,
+        "y": 13.4525480270386,
+        "total_stars": 494239
+      },
+      {
+        "repo_name": "Panniantong/Agent-Reach",
+        "cluster_id": 1615,
+        "x": -1.09716808795929,
+        "y": 13.4618988037109,
+        "total_stars": 106686
+      },
+      {
+        "repo_name": "superdesigndev/treg",
+        "cluster_id": 1615,
+        "x": -0.498538106679916,
+        "y": 13.0777854919434,
+        "total_stars": 4174
+      },
+      {
+        "repo_name": "vercel-labs/agent-desktop",
+        "cluster_id": 1615,
+        "x": -1.09241008758545,
+        "y": 13.4143161773682,
+        "total_stars": 23190
+      },
+      {
+        "repo_name": "promptfoo/promptfoo",
+        "cluster_id": 1616,
+        "x": -0.0126834688708186,
+        "y": 13.3634567260742,
+        "total_stars": 19677
+      },
+      {
+        "repo_name": "Yeachan-Heo/oh-my-codex",
+        "cluster_id": 1616,
+        "x": 0.325244724750519,
+        "y": 13.4028873443604,
+        "total_stars": 26534
+      },
+      {
+        "repo_name": "Gitlawb/openclaude",
+        "cluster_id": 1616,
+        "x": -0.0586841031908989,
+        "y": 13.4352836608887,
+        "total_stars": 32901
+      },
+      {
+        "repo_name": "yynxxxxx/Codex-X",
+        "cluster_id": 1616,
+        "x": 0.184108793735504,
+        "y": 13.3953351974487,
+        "total_stars": 3630
+      },
+      {
+        "repo_name": "alibaba/page-agent",
+        "cluster_id": 1617,
+        "x": -1.35803365707397,
+        "y": 12.7495145797729,
+        "total_stars": 28303
+      },
+      {
+        "repo_name": "jo-inc/camofox-browser",
+        "cluster_id": 1617,
+        "x": -1.43487095832825,
+        "y": 12.9536933898926,
+        "total_stars": 10237
+      },
+      {
+        "repo_name": "ChromeDevTools/chrome-devtools-mcp",
+        "cluster_id": 1617,
+        "x": -1.47536993026733,
+        "y": 12.8951778411865,
+        "total_stars": 61264
+      },
+      {
+        "repo_name": "browserbase/skills",
+        "cluster_id": 1617,
+        "x": -1.46667742729187,
+        "y": 12.9266786575317,
+        "total_stars": 3032
+      },
+      {
+        "repo_name": "puppeteer/puppeteer",
+        "cluster_id": 1617,
+        "x": -1.49850237369537,
+        "y": 12.8984966278076,
+        "total_stars": 95142
+      },
+      {
+        "repo_name": "microsoft/Webwright",
+        "cluster_id": 1617,
+        "x": -1.40924572944641,
+        "y": 12.8164701461792,
+        "total_stars": 5551
+      },
+      {
+        "repo_name": "agegr/pi-web",
+        "cluster_id": 1617,
+        "x": -1.18851840496063,
+        "y": 12.8477506637573,
+        "total_stars": 4696
+      },
+      {
+        "repo_name": "citrolabs/ego-lite",
+        "cluster_id": 1617,
+        "x": -1.48400294780731,
+        "y": 12.8789625167847,
+        "total_stars": 14276
+      },
+      {
+        "repo_name": "Tencent/BrowserSkill",
+        "cluster_id": 1617,
+        "x": -1.46286630630493,
+        "y": 12.9353685379028,
+        "total_stars": 7710
+      },
+      {
+        "repo_name": "vercel-labs/agent-browser",
+        "cluster_id": 1617,
+        "x": -1.45074164867401,
+        "y": 12.9194374084473,
+        "total_stars": 55621
+      },
+      {
+        "repo_name": "D4Vinci/Scrapling",
+        "cluster_id": 1618,
+        "x": -1.4779759645462,
+        "y": 13.0431280136108,
+        "total_stars": 102040
+      },
+      {
+        "repo_name": "CloakHQ/CloakBrowser",
+        "cluster_id": 1618,
+        "x": -1.56281387805939,
+        "y": 12.9380578994751,
+        "total_stars": 26155
+      },
+      {
+        "repo_name": "unclecode/crawl4ai",
+        "cluster_id": 1618,
+        "x": -1.40627646446228,
+        "y": 13.1733112335205,
+        "total_stars": 80716
+      },
+      {
+        "repo_name": "firecrawl/firecrawl",
+        "cluster_id": 1618,
+        "x": -1.4079784154892,
+        "y": 13.1925315856934,
+        "total_stars": 215851
+      },
+      {
+        "repo_name": "NanmiCoder/MediaCrawler",
+        "cluster_id": 1618,
+        "x": -1.51185643672943,
+        "y": 13.0577163696289,
+        "total_stars": 62280
+      },
+      {
+        "repo_name": "KnockOutEZ/wigolo",
+        "cluster_id": 1618,
+        "x": -1.4017231464386,
+        "y": 13.1725273132324,
+        "total_stars": 3668
+      },
+      {
+        "repo_name": "byoungd/English-level-up-tips",
+        "cluster_id": 1619,
+        "x": 2.31222128868103,
+        "y": 15.2314882278442,
+        "total_stars": 54382
+      },
+      {
+        "repo_name": "ZuodaoTech/everyone-can-use-english",
+        "cluster_id": 1619,
+        "x": 2.10932374000549,
+        "y": 15.0015916824341,
+        "total_stars": 37685
+      },
+      {
+        "repo_name": "zyronon/TypeWords",
+        "cluster_id": 1619,
+        "x": 2.15306353569031,
+        "y": 15.1341314315796,
+        "total_stars": 9275
+      },
+      {
+        "repo_name": "byoungd/up",
+        "cluster_id": 1619,
+        "x": 2.27456378936768,
+        "y": 15.1383895874023,
+        "total_stars": 67483
+      },
+      {
+        "repo_name": "siteboon/claudecodeui",
+        "cluster_id": 1620,
+        "x": 0.382624417543411,
+        "y": 13.20530128479,
+        "total_stars": 7105
+      },
+      {
+        "repo_name": "hashicorp/terraform",
+        "cluster_id": 1620,
+        "x": 1.19148147106171,
+        "y": 12.0634145736694,
+        "total_stars": 49430
+      },
+      {
+        "repo_name": "coder/coder",
+        "cluster_id": 1620,
+        "x": 0.642441391944885,
+        "y": 13.2917261123657,
+        "total_stars": 16318
+      },
+      {
+        "repo_name": "actions/runner-images",
+        "cluster_id": 1620,
+        "x": 0.495432287454605,
+        "y": 13.0878229141235,
+        "total_stars": 13226
+      },
+      {
+        "repo_name": "freeCodeCamp/freeCodeCamp",
+        "cluster_id": 1621,
+        "x": 2.86843824386597,
+        "y": 15.5271816253662,
+        "total_stars": 450160
+      },
+      {
+        "repo_name": "EbookFoundation/free-programming-books",
+        "cluster_id": 1621,
+        "x": 2.85309743881226,
+        "y": 15.5678606033325,
+        "total_stars": 386932
+      },
+      {
+        "repo_name": "ForrestKnight/open-source-cs",
+        "cluster_id": 1621,
+        "x": 2.86870265007019,
+        "y": 15.5513782501221,
+        "total_stars": 22206
+      },
+      {
+        "repo_name": "datawhalechina/easy-vibe",
+        "cluster_id": 1621,
+        "x": 2.77419996261597,
+        "y": 15.5248193740845,
+        "total_stars": 16445
+      },
+      {
+        "repo_name": "ossu/computer-science",
+        "cluster_id": 1621,
+        "x": 2.83561778068542,
+        "y": 15.5316171646118,
+        "total_stars": 206794
+      },
+      {
+        "repo_name": "mihail911/modern-software-dev-assignments",
+        "cluster_id": 1621,
+        "x": 2.85942792892456,
+        "y": 15.5729570388794,
+        "total_stars": 4438
+      },
+      {
+        "repo_name": "cs341-illinois/coursebook",
+        "cluster_id": 1621,
+        "x": 2.81503248214722,
+        "y": 15.6258869171143,
+        "total_stars": 3660
+      },
+      {
+        "repo_name": "xiaolai/the-craft-of-selfteaching",
+        "cluster_id": 1621,
+        "x": 2.73101282119751,
+        "y": 15.4814643859863,
+        "total_stars": 18386
+      },
+      {
+        "repo_name": "Universidade-Livre/ciencia-da-computacao",
+        "cluster_id": 1621,
+        "x": 2.86780619621277,
+        "y": 15.5604486465454,
+        "total_stars": 21264
+      },
+      {
+        "repo_name": "TapXWorld/ChinaTextbook",
+        "cluster_id": 1622,
+        "x": 2.5504047870636,
+        "y": 15.4839944839478,
+        "total_stars": 79706
+      },
+      {
+        "repo_name": "alchaincyf/zhangxuefeng-skill",
+        "cluster_id": 1622,
+        "x": 2.49062204360962,
+        "y": 15.5712747573853,
+        "total_stars": 9389
+      },
+      {
+        "repo_name": "ruanyf/weekly",
+        "cluster_id": 1622,
+        "x": 2.42775130271912,
+        "y": 15.4992780685425,
+        "total_stars": 103848
+      },
+      {
+        "repo_name": "1c7/chinese-independent-developer",
+        "cluster_id": 1622,
+        "x": 2.39257645606995,
+        "y": 15.5395011901855,
+        "total_stars": 55614
+      },
+      {
+        "repo_name": "jbiaojerry/ebook-treasure-chest",
+        "cluster_id": 1622,
+        "x": 2.50768184661865,
+        "y": 15.503758430481,
+        "total_stars": 22350
+      },
+      {
+        "repo_name": "DeanChensj/jiangshan-map",
+        "cluster_id": 1622,
+        "x": 2.48970651626587,
+        "y": 15.4949426651001,
+        "total_stars": 7890
+      },
+      {
+        "repo_name": "neovim/neovim",
+        "cluster_id": 1623,
+        "x": -0.842767536640167,
+        "y": 12.9257650375366,
+        "total_stars": 97733
+      },
+      {
+        "repo_name": "nvim-treesitter/nvim-treesitter",
+        "cluster_id": 1623,
+        "x": -0.834461987018585,
+        "y": 12.8705043792725,
+        "total_stars": 13577
+      },
+      {
+        "repo_name": "zed-industries/zed",
+        "cluster_id": 1623,
+        "x": -0.847153186798096,
+        "y": 13.1816997528076,
+        "total_stars": 94933
+      },
+      {
+        "repo_name": "vitejs/vite",
+        "cluster_id": 1623,
+        "x": -0.915377140045166,
+        "y": 12.8360118865967,
+        "total_stars": 81265
+      },
+      {
+        "repo_name": "biomejs/biome",
+        "cluster_id": 1623,
+        "x": -0.816144227981567,
+        "y": 12.9418849945068,
+        "total_stars": 25148
+      },
+      {
+        "repo_name": "microsoft/vscode",
+        "cluster_id": 1623,
+        "x": -0.847647666931152,
+        "y": 13.0856990814209,
+        "total_stars": 194890
+      },
+      {
+        "repo_name": "666ghj/BettaFish",
+        "cluster_id": 1624,
+        "x": 1.98447000980377,
+        "y": 14.14817237854,
+        "total_stars": 37583
+      },
+      {
+        "repo_name": "sansan0/TrendRadar",
+        "cluster_id": 1624,
+        "x": 2.13539433479309,
+        "y": 14.0584869384766,
+        "total_stars": 54143
+      },
+      {
+        "repo_name": "yikart/AiToEarn",
+        "cluster_id": 1624,
+        "x": 1.8345183134079,
+        "y": 14.8365964889526,
+        "total_stars": 22315
+      },
+      {
+        "repo_name": "aiming-lab/AutoResearchClaw",
+        "cluster_id": 1624,
+        "x": 1.18563723564148,
+        "y": 15.0822515487671,
+        "total_stars": 12771
+      },
+      {
+        "repo_name": "koala73/worldmonitor",
+        "cluster_id": 1624,
+        "x": 2.20356965065002,
+        "y": 13.9564847946167,
+        "total_stars": 83596
+      },
+      {
+        "repo_name": "xai-org/x-algorithm",
+        "cluster_id": 1624,
+        "x": 2.11429977416992,
+        "y": 14.0406618118286,
+        "total_stars": 33109
+      },
+      {
+        "repo_name": "Thysrael/Horizon",
+        "cluster_id": 1624,
+        "x": 2.17570543289185,
+        "y": 13.8692846298218,
+        "total_stars": 12393
+      },
+      {
+        "repo_name": "datagouv/datagouv-mcp",
+        "cluster_id": 1625,
+        "x": 1.68230617046356,
+        "y": 12.2130422592163,
+        "total_stars": 699
+      },
+      {
+        "repo_name": "PrefectHQ/fastmcp",
+        "cluster_id": 1625,
+        "x": 1.74202346801758,
+        "y": 12.1006412506104,
+        "total_stars": 26687
+      },
+      {
+        "repo_name": "Universal-Commerce-Protocol/ucp",
+        "cluster_id": 1625,
+        "x": 1.71788895130157,
+        "y": 12.1767625808716,
+        "total_stars": 2868
+      },
+      {
+        "repo_name": "modelcontextprotocol/servers",
+        "cluster_id": 1625,
+        "x": 1.74902045726776,
+        "y": 12.2053565979004,
+        "total_stars": 90746
+      },
+      {
+        "repo_name": "appwrite/appwrite",
+        "cluster_id": 1625,
+        "x": 1.45311391353607,
+        "y": 11.9703645706177,
+        "total_stars": 58177
+      },
+      {
+        "repo_name": "ashishps1/awesome-system-design-resources",
+        "cluster_id": 1626,
+        "x": 2.56605911254883,
+        "y": 15.8648090362549,
+        "total_stars": 32682
+      },
+      {
+        "repo_name": "donnemartin/system-design-primer",
+        "cluster_id": 1626,
+        "x": 2.572909116745,
+        "y": 15.8699321746826,
+        "total_stars": 367753
+      },
+      {
+        "repo_name": "ByteByteGoHq/system-design-101",
+        "cluster_id": 1626,
+        "x": 2.55728507041931,
+        "y": 15.8957061767578,
+        "total_stars": 88144
+      },
+      {
+        "repo_name": "liquidslr/system-design-notes",
+        "cluster_id": 1626,
+        "x": 2.53789782524109,
+        "y": 15.891056060791,
+        "total_stars": 24387
+      },
+      {
+        "repo_name": "litu54/DevOps-Interview-Guide",
+        "cluster_id": 1627,
+        "x": 2.47684669494629,
+        "y": 15.8280773162842,
+        "total_stars": 785
+      },
+      {
+        "repo_name": "trimstray/the-book-of-secret-knowledge",
+        "cluster_id": 1627,
+        "x": 2.28584933280945,
+        "y": 15.6343479156494,
+        "total_stars": 224085
+      },
+      {
+        "repo_name": "bregman-arie/devops-exercises",
+        "cluster_id": 1627,
+        "x": 2.47877645492554,
+        "y": 15.8157949447632,
+        "total_stars": 85676
+      },
+      {
+        "repo_name": "MichaelCade/90DaysOfDevOps",
+        "cluster_id": 1627,
+        "x": 2.47879695892334,
+        "y": 15.807957649231,
+        "total_stars": 30272
+      },
+      {
+        "repo_name": "clockworklabs/SpacetimeDB",
+        "cluster_id": 1628,
+        "x": -0.29028794169426,
+        "y": 12.3056888580322,
+        "total_stars": 21043
+      },
+      {
+        "repo_name": "cursor/plugins",
+        "cluster_id": 1628,
+        "x": -0.462344259023666,
+        "y": 12.5184288024902,
+        "total_stars": 22074
+      },
+      {
+        "repo_name": "dbt-labs/dbt-core",
+        "cluster_id": 1628,
+        "x": -0.42707946896553,
+        "y": 12.4243011474609,
+        "total_stars": 13288
+      },
+      {
+        "repo_name": "t8y2/dbx",
+        "cluster_id": 1628,
+        "x": -0.480834573507309,
+        "y": 12.3199300765991,
+        "total_stars": 22951
+      },
+      {
+        "repo_name": "prisma/prisma",
+        "cluster_id": 1628,
+        "x": -0.836679816246033,
+        "y": 12.2340078353882,
+        "total_stars": 47322
+      },
+      {
+        "repo_name": "drawdb-io/drawdb",
+        "cluster_id": 1628,
+        "x": -0.61162805557251,
+        "y": 12.39377784729,
+        "total_stars": 39081
+      },
+      {
+        "repo_name": "tursodatabase/turso",
+        "cluster_id": 1628,
+        "x": -0.365342140197754,
+        "y": 12.4391956329346,
+        "total_stars": 21081
+      },
+      {
+        "repo_name": "rails/rails",
+        "cluster_id": 1628,
+        "x": -0.741237640380859,
+        "y": 12.2855377197266,
+        "total_stars": 58935
+      },
+      {
+        "repo_name": "PowerShell/PowerShell",
+        "cluster_id": 1629,
+        "x": -0.00252075726166368,
+        "y": 13.1293525695801,
+        "total_stars": 53153
+      },
+      {
+        "repo_name": "github/copilot-sdk",
+        "cluster_id": 1629,
+        "x": 0.191615492105484,
+        "y": 12.9876661300659,
+        "total_stars": 10325
+      },
+      {
+        "repo_name": "jenkinsci/jenkins",
+        "cluster_id": 1629,
+        "x": 0.213538900017738,
+        "y": 13.4998378753662,
+        "total_stars": 26371
+      },
+      {
+        "repo_name": "ansible/ansible",
+        "cluster_id": 1629,
+        "x": 0.202490836381912,
+        "y": 13.4672298431396,
+        "total_stars": 70165
+      },
+      {
+        "repo_name": "alibaba/OpenSandbox",
+        "cluster_id": 1630,
+        "x": 1.04312312602997,
+        "y": 13.1844997406006,
+        "total_stars": 5571
+      },
+      {
+        "repo_name": "microsoft/mxc",
+        "cluster_id": 1630,
+        "x": 1.88654029369354,
+        "y": 11.3012228012085,
+        "total_stars": 664
+      },
+      {
+        "repo_name": "TencentCloud/CubeSandbox",
+        "cluster_id": 1630,
+        "x": 1.01789224147797,
+        "y": 13.2827968597412,
+        "total_stars": 10348
+      },
+      {
+        "repo_name": "superradcompany/microsandbox",
+        "cluster_id": 1630,
+        "x": 1.800124168396,
+        "y": 11.3304643630981,
+        "total_stars": 7815
+      },
+      {
+        "repo_name": "cilium/cilium",
+        "cluster_id": 1630,
+        "x": 1.22463726997375,
+        "y": 12.0762481689453,
+        "total_stars": 25522
+      },
+      {
+        "repo_name": "google/ax",
+        "cluster_id": 1630,
+        "x": 1.19928085803986,
+        "y": 12.2124099731445,
+        "total_stars": 11177
+      },
+      {
+        "repo_name": "byJoey/cfnew",
+        "cluster_id": 1631,
+        "x": -0.12691456079483,
+        "y": 11.3330392837524,
+        "total_stars": 13387
+      },
+      {
+        "repo_name": "n0-computer/iroh",
+        "cluster_id": 1631,
+        "x": -0.147212237119675,
+        "y": 11.4442338943481,
+        "total_stars": 11774
+      },
+      {
+        "repo_name": "grpc/grpc",
+        "cluster_id": 1631,
+        "x": 0.967624664306641,
+        "y": 11.7598838806152,
+        "total_stars": 45193
+      },
+      {
+        "repo_name": "amadeusprotocol/node",
+        "cluster_id": 1631,
+        "x": 0.716560244560242,
+        "y": 11.9485893249512,
+        "total_stars": 4930
+      },
+      {
+        "repo_name": "protocolbuffers/protobuf",
+        "cluster_id": 1631,
+        "x": -0.0432228818535805,
+        "y": 11.3075141906738,
+        "total_stars": 71916
+      },
+      {
+        "repo_name": "cloudflare/quiche",
+        "cluster_id": 1631,
+        "x": -0.124263405799866,
+        "y": 11.318302154541,
+        "total_stars": 12686
+      },
+      {
+        "repo_name": "bitcoin/bitcoin",
+        "cluster_id": 1631,
+        "x": 0.00293597904965281,
+        "y": 11.3405694961548,
+        "total_stars": 91578
+      },
+      {
+        "repo_name": "CJackHwang/ds2api",
+        "cluster_id": 1632,
+        "x": 0.463911175727844,
+        "y": 13.3901424407959,
+        "total_stars": 3444
+      },
+      {
+        "repo_name": "Hmbown/DeepSeek-TUI",
+        "cluster_id": 1632,
+        "x": 0.106499291956425,
+        "y": 13.5351972579956,
+        "total_stars": 30885
+      },
+      {
+        "repo_name": "Hmbown/CodeWhale",
+        "cluster_id": 1632,
+        "x": 0.082046739757061,
+        "y": 13.6379308700562,
+        "total_stars": 37392
+      },
+      {
+        "repo_name": "esengine/DeepSeek-Reasonix",
+        "cluster_id": 1632,
+        "x": 0.0758146718144417,
+        "y": 13.6703987121582,
+        "total_stars": 34564
+      },
+      {
+        "repo_name": "deepseek-ai/awesome-deepseek-agent",
+        "cluster_id": 1632,
+        "x": 0.371595859527588,
+        "y": 13.8742189407349,
+        "total_stars": 5844
+      },
+      {
+        "repo_name": "chenyme/grok2api",
+        "cluster_id": 1632,
+        "x": 0.561080813407898,
+        "y": 13.2318649291992,
+        "total_stars": 7189
+      },
+      {
+        "repo_name": "HailToDodongo/pyrite64",
+        "cluster_id": 1633,
+        "x": 2.36335802078247,
+        "y": 12.3678312301636,
+        "total_stars": 2210
+      },
+      {
+        "repo_name": "godotengine/godot",
+        "cluster_id": 1633,
+        "x": 2.41379952430725,
+        "y": 12.4106101989746,
+        "total_stars": 111867
+      },
+      {
+        "repo_name": "huxingyi/autoremesher",
+        "cluster_id": 1633,
+        "x": 2.22098755836487,
+        "y": 12.4073333740234,
+        "total_stars": 2183
+      },
+      {
+        "repo_name": "lightningpixel/modly",
+        "cluster_id": 1633,
+        "x": 2.35920524597168,
+        "y": 12.4731769561768,
+        "total_stars": 7082
+      },
+      {
+        "repo_name": "3b1b/manim",
+        "cluster_id": 1633,
+        "x": 2.48068761825562,
+        "y": 12.4415435791016,
+        "total_stars": 93598
+      },
+      {
+        "repo_name": "clshortfuse/renodx",
+        "cluster_id": 1633,
+        "x": 2.21808958053589,
+        "y": 12.3423080444336,
+        "total_stars": 3428
+      },
+      {
+        "repo_name": "storytold/artcraft",
+        "cluster_id": 1633,
+        "x": 2.48369693756104,
+        "y": 12.4523782730103,
+        "total_stars": 40214
+      },
+      {
+        "repo_name": "tailwindlabs/tailwindcss",
+        "cluster_id": 1634,
+        "x": -0.942555785179138,
+        "y": 12.3791694641113,
+        "total_stars": 98282
+      },
+      {
+        "repo_name": "facebook/astryx",
+        "cluster_id": 1634,
+        "x": -0.725146949291229,
+        "y": 12.5049467086792,
+        "total_stars": 11659
+      },
+      {
+        "repo_name": "saadeghi/daisyui",
+        "cluster_id": 1634,
+        "x": -0.913759768009186,
+        "y": 12.3959970474243,
+        "total_stars": 41460
+      },
+      {
+        "repo_name": "vercel-labs/json-render",
+        "cluster_id": 1634,
+        "x": -0.816996037960052,
+        "y": 12.3653898239136,
+        "total_stars": 17034
+      },
+      {
+        "repo_name": "kajisho5/ffmpeg-skill",
+        "cluster_id": 1635,
+        "x": 2.71971440315247,
+        "y": 12.0879383087158,
+        "total_stars": 14694
+      },
+      {
+        "repo_name": "Free-TV/IPTV",
+        "cluster_id": 1635,
+        "x": 2.78678059577942,
+        "y": 12.0254392623901,
+        "total_stars": 18379
+      },
+      {
+        "repo_name": "palmier-io/palmier-pro",
+        "cluster_id": 1635,
+        "x": 2.99059462547302,
+        "y": 12.3074798583984,
+        "total_stars": 12371
+      },
+      {
+        "repo_name": "browser-use/video-use",
+        "cluster_id": 1635,
+        "x": 2.75734877586365,
+        "y": 12.1394882202148,
+        "total_stars": 26307
+      },
+      {
+        "repo_name": "AIEraDev/Clypra",
+        "cluster_id": 1635,
+        "x": 2.70037126541138,
+        "y": 12.068244934082,
+        "total_stars": 2809
+      },
+      {
+        "repo_name": "elebumm/RedditVideoMakerBot",
+        "cluster_id": 1635,
+        "x": 2.84386968612671,
+        "y": 12.086784362793,
+        "total_stars": 10251
+      },
+      {
+        "repo_name": "mpv-player/mpv",
+        "cluster_id": 1635,
+        "x": 2.76850867271423,
+        "y": 12.0291576385498,
+        "total_stars": 37810
+      },
+      {
+        "repo_name": "AIDC-AI/Pixelle-Video",
+        "cluster_id": 1636,
+        "x": 3.10501027107239,
+        "y": 12.6259231567383,
+        "total_stars": 21190
+      },
+      {
+        "repo_name": "Anil-matcha/Open-Generative-AI",
+        "cluster_id": 1636,
+        "x": 3.09301590919495,
+        "y": 12.7214727401733,
+        "total_stars": 21566
+      },
+      {
+        "repo_name": "playcanvas/supersplat",
+        "cluster_id": 1636,
+        "x": 2.89160943031311,
+        "y": 12.8002262115479,
+        "total_stars": 8214
+      },
+      {
+        "repo_name": "NVIDIA-AI-Blueprints/video-search-and-summarization",
+        "cluster_id": 1636,
+        "x": 3.1769003868103,
+        "y": 12.9598484039307,
+        "total_stars": 992
+      },
+      {
+        "repo_name": "heygen-com/hyperframes",
+        "cluster_id": 1636,
+        "x": 2.97557139396667,
+        "y": 12.498969078064,
+        "total_stars": 95108
+      },
+      {
+        "repo_name": "NVlabs/Sana",
+        "cluster_id": 1636,
+        "x": 3.14741230010986,
+        "y": 12.6363468170166,
+        "total_stars": 6285
+      },
+      {
+        "repo_name": "HKUDS/ViMax",
+        "cluster_id": 1636,
+        "x": 3.09031438827515,
+        "y": 12.4896535873413,
+        "total_stars": 10393
+      },
+      {
+        "repo_name": "NVlabs/LongLive",
+        "cluster_id": 1636,
+        "x": 3.14604139328003,
+        "y": 12.504340171814,
+        "total_stars": 1931
+      },
+      {
+        "repo_name": "Lightricks/LTX-2",
+        "cluster_id": 1636,
+        "x": 3.20522928237915,
+        "y": 12.7317934036255,
+        "total_stars": 9155
+      },
+      {
+        "repo_name": "Robbyant/lingbot-map",
+        "cluster_id": 1636,
+        "x": 3.08380770683289,
+        "y": 12.725323677063,
+        "total_stars": 17604
+      },
+      {
+        "repo_name": "bradautomates/claude-video",
+        "cluster_id": 1636,
+        "x": 2.99494194984436,
+        "y": 12.4931659698486,
+        "total_stars": 15253
+      },
+      {
+        "repo_name": "microsoft/TRELLIS.2",
+        "cluster_id": 1636,
+        "x": 3.11880946159363,
+        "y": 12.7163877487183,
+        "total_stars": 10357
+      },
+      {
+        "repo_name": "freestylefly/awesome-gpt-image-2",
+        "cluster_id": 1636,
+        "x": 3.10235381126404,
+        "y": 12.7138681411743,
+        "total_stars": 33372
+      },
+      {
+        "repo_name": "ArthurBrussee/brush",
+        "cluster_id": 1636,
+        "x": 2.88285732269287,
+        "y": 12.8162183761597,
+        "total_stars": 4240
+      },
+      {
+        "repo_name": "multimodal-art-projection/YuE",
+        "cluster_id": 1636,
+        "x": 3.23101568222046,
+        "y": 12.4178113937378,
+        "total_stars": 9208
+      },
+      {
+        "repo_name": "zhouxiaoka/autoclip",
+        "cluster_id": 1636,
+        "x": 3.05793452262878,
+        "y": 12.416051864624,
+        "total_stars": 22595
+      },
+      {
+        "repo_name": "harry7557558/spirula-studio",
+        "cluster_id": 1636,
+        "x": 2.98049855232239,
+        "y": 12.8677549362183,
+        "total_stars": 658
+      },
+      {
+        "repo_name": "meituan-longcat/LongCat-Video",
+        "cluster_id": 1636,
+        "x": 3.12998032569885,
+        "y": 12.5771484375,
+        "total_stars": 8631
+      },
+      {
+        "repo_name": "Kruk2/jasna",
+        "cluster_id": 1636,
+        "x": 3.07968044281006,
+        "y": 12.6001863479614,
+        "total_stars": 2800
+      },
+      {
+        "repo_name": "Likely7/Veyra-NRVideo",
+        "cluster_id": 1636,
+        "x": 3.01241731643677,
+        "y": 12.5894336700439,
+        "total_stars": 1926
+      },
+      {
+        "repo_name": "Vincentwei1021/video-shotcraft",
+        "cluster_id": 1636,
+        "x": 2.97310519218445,
+        "y": 12.4794807434082,
+        "total_stars": 21231
+      },
+      {
+        "repo_name": "JiaFeiMiao-K-Cat/DiscImageStudio",
+        "cluster_id": 1636,
+        "x": 2.89998817443848,
+        "y": 12.5472383499146,
+        "total_stars": 7134
+      },
+      {
+        "repo_name": "HunxByts/GhostTrack",
+        "cluster_id": 1637,
+        "x": 2.07752585411072,
+        "y": 10.1246280670166,
+        "total_stars": 17334
+      },
+      {
+        "repo_name": "sepinf-inc/IPED",
+        "cluster_id": 1637,
+        "x": 2.18593645095825,
+        "y": 10.2126998901367,
+        "total_stars": 2298
+      },
+      {
+        "repo_name": "sherlock-project/sherlock",
+        "cluster_id": 1637,
+        "x": 2.04859900474548,
+        "y": 10.1236162185669,
+        "total_stars": 121566
+      },
+      {
+        "repo_name": "Z4nzu/hackingtool",
+        "cluster_id": 1637,
+        "x": 2.16517329216003,
+        "y": 10.4259099960327,
+        "total_stars": 76385
+      },
+      {
+        "repo_name": "soxoj/maigret",
+        "cluster_id": 1637,
+        "x": 2.1255407333374,
+        "y": 10.1235933303833,
+        "total_stars": 34095
+      },
+      {
+        "repo_name": "reconurge/flowsint",
+        "cluster_id": 1637,
+        "x": 2.27454972267151,
+        "y": 10.2114114761353,
+        "total_stars": 8231
+      },
+      {
+        "repo_name": "smicallef/spiderfoot",
+        "cluster_id": 1637,
+        "x": 2.15587997436523,
+        "y": 10.1218795776367,
+        "total_stars": 21038
+      },
+      {
+        "repo_name": "Mebus/cupp",
+        "cluster_id": 1637,
+        "x": 2.05697751045227,
+        "y": 10.2790145874023,
+        "total_stars": 6188
+      },
+      {
+        "repo_name": "geo-tp/ESP32-Bit-Pirate",
+        "cluster_id": 1637,
+        "x": 2.04130482673645,
+        "y": 10.6161279678345,
+        "total_stars": 5212
+      },
+      {
+        "repo_name": "K2SOsint/Legendary_OSINT",
+        "cluster_id": 1637,
+        "x": 2.11670565605164,
+        "y": 10.1088066101074,
+        "total_stars": 1607
+      },
+      {
+        "repo_name": "megadose/holehe",
+        "cluster_id": 1637,
+        "x": 2.04939532279968,
+        "y": 10.182957649231,
+        "total_stars": 14811
+      },
+      {
+        "repo_name": "BigBodyCobain/Shadowbroker",
+        "cluster_id": 1637,
+        "x": 2.05120205879211,
+        "y": 10.1044158935547,
+        "total_stars": 8022
+      },
+      {
+        "repo_name": "kaifcodec/user-scanner",
+        "cluster_id": 1637,
+        "x": 2.02260518074036,
+        "y": 10.0939111709595,
+        "total_stars": 4076
+      },
+      {
+        "repo_name": "mvt-project/mvt",
+        "cluster_id": 1637,
+        "x": 2.00136709213257,
+        "y": 10.6332502365112,
+        "total_stars": 14626
+      },
+      {
+        "repo_name": "derv82/wifit3",
+        "cluster_id": 1637,
+        "x": 2.01991009712219,
+        "y": 10.2145528793335,
+        "total_stars": 743
+      },
+      {
+        "repo_name": "martin-olivier/airgorah",
+        "cluster_id": 1637,
+        "x": 2.05414986610413,
+        "y": 10.1003675460815,
+        "total_stars": 5602
+      },
+      {
+        "repo_name": "Ed1s0nZ/CyberStrikeAI",
+        "cluster_id": 1638,
+        "x": 2.63300800323486,
+        "y": 10.4962272644043,
+        "total_stars": 2385
+      },
+      {
+        "repo_name": "KeygraphHQ/shannon",
+        "cluster_id": 1638,
+        "x": 2.60067749023438,
+        "y": 10.4970731735229,
+        "total_stars": 39212
+      },
+      {
+        "repo_name": "google/osv-scanner",
+        "cluster_id": 1638,
+        "x": 2.36826348304749,
+        "y": 10.4133415222168,
+        "total_stars": 9688
+      },
+      {
+        "repo_name": "mukul975/Anthropic-Cybersecurity-Skills",
+        "cluster_id": 1638,
+        "x": 2.56353163719177,
+        "y": 10.5510129928589,
+        "total_stars": 30170
+      },
+      {
+        "repo_name": "microsoft/agent-governance-toolkit",
+        "cluster_id": 1638,
+        "x": 2.57459115982056,
+        "y": 10.697340965271,
+        "total_stars": 4952
+      },
+      {
+        "repo_name": "NVIDIA/SkillSpector",
+        "cluster_id": 1638,
+        "x": 2.60375547409058,
+        "y": 10.5200529098511,
+        "total_stars": 21891
+      },
+      {
+        "repo_name": "Unclecheng-li/VulnClaw",
+        "cluster_id": 1638,
+        "x": 2.63317775726318,
+        "y": 10.4648151397705,
+        "total_stars": 1483
+      },
+      {
+        "repo_name": "Tencent/AI-Infra-Guard",
+        "cluster_id": 1638,
+        "x": 2.58956122398376,
+        "y": 10.5437498092651,
+        "total_stars": 5960
+      },
+      {
+        "repo_name": "zhaoxuya520/reverse-skill",
+        "cluster_id": 1638,
+        "x": 2.59735536575317,
+        "y": 10.5270719528198,
+        "total_stars": 37777
+      },
+      {
+        "repo_name": "uber/ADR",
+        "cluster_id": 1638,
+        "x": 2.63364768028259,
+        "y": 10.5352334976196,
+        "total_stars": 848
+      },
+      {
+        "repo_name": "cloudflare/security-audit-skill",
+        "cluster_id": 1638,
+        "x": 2.65267252922058,
+        "y": 10.5644598007202,
+        "total_stars": 81832
+      },
+      {
+        "repo_name": "ifixai-ai/iFixAi",
+        "cluster_id": 1638,
+        "x": 2.64734578132629,
+        "y": 10.6127662658691,
+        "total_stars": 26768
+      },
+      {
+        "repo_name": "beenuar/AiSOC",
+        "cluster_id": 1638,
+        "x": 2.64239001274109,
+        "y": 10.5231733322144,
+        "total_stars": 5991
+      },
+      {
+        "repo_name": "YuJunZhiXue/dsh-purge",
+        "cluster_id": 1638,
+        "x": 2.58729791641235,
+        "y": 10.7569971084595,
+        "total_stars": 15231
+      },
+      {
+        "repo_name": "togg53192-cmd/jailbreaks",
+        "cluster_id": 1638,
+        "x": 2.55284857749939,
+        "y": 10.7663154602051,
+        "total_stars": 12714
+      },
+      {
+        "repo_name": "BitterSecurity/Decepticon",
+        "cluster_id": 1638,
+        "x": 2.63292050361633,
+        "y": 10.4848651885986,
+        "total_stars": 7648
+      },
+      {
+        "repo_name": "dani-garcia/vaultwarden",
+        "cluster_id": 1639,
+        "x": 1.58113586902618,
+        "y": 10.3695955276489,
+        "total_stars": 67451
+      },
+      {
+        "repo_name": "imthenachoman/How-To-Secure-A-Linux-Server",
+        "cluster_id": 1639,
+        "x": 1.54863667488098,
+        "y": 10.3757801055908,
+        "total_stars": 28792
+      },
+      {
+        "repo_name": "logto-io/logto",
+        "cluster_id": 1639,
+        "x": 1.60944044589996,
+        "y": 10.4087696075439,
+        "total_stars": 13772
+      },
+      {
+        "repo_name": "veracrypt/VeraCrypt",
+        "cluster_id": 1639,
+        "x": 1.51518952846527,
+        "y": 10.3546581268311,
+        "total_stars": 10318
+      },
+      {
+        "repo_name": "goauthentik/authentik",
+        "cluster_id": 1639,
+        "x": 1.6195662021637,
+        "y": 10.399073600769,
+        "total_stars": 24753
+      },
+      {
+        "repo_name": "keycloak/keycloak",
+        "cluster_id": 1639,
+        "x": 1.60913741588593,
+        "y": 10.3915367126465,
+        "total_stars": 35392
+      },
+      {
+        "repo_name": "openbao/openbao",
+        "cluster_id": 1639,
+        "x": 1.58065557479858,
+        "y": 10.3857803344727,
+        "total_stars": 7899
+      },
+      {
+        "repo_name": "Infisical/infisical",
+        "cluster_id": 1639,
+        "x": 1.63230764865875,
+        "y": 10.3835020065308,
+        "total_stars": 32450
+      },
+      {
+        "repo_name": "PostHog/posthog",
+        "cluster_id": 1640,
+        "x": -0.381338685750961,
+        "y": 12.0258827209473,
+        "total_stars": 39454
+      },
+      {
+        "repo_name": "fastfetch-cli/fastfetch",
+        "cluster_id": 1640,
+        "x": -0.576741099357605,
+        "y": 11.6239595413208,
+        "total_stars": 21278
+      },
+      {
+        "repo_name": "paperless-ngx/paperless-ngx",
+        "cluster_id": 1640,
+        "x": 0.281257063150406,
+        "y": 12.2511806488037,
+        "total_stars": 45388
+      },
+      {
+        "repo_name": "pranshuparmar/witr",
+        "cluster_id": 1640,
+        "x": -0.605208694934845,
+        "y": 11.8086423873901,
+        "total_stars": 19996
+      },
+      {
+        "repo_name": "facebook/pyrefly",
+        "cluster_id": 1640,
+        "x": -0.809048175811768,
+        "y": 11.7983903884888,
+        "total_stars": 6462
+      },
+      {
+        "repo_name": "janestreet/magic-trace",
+        "cluster_id": 1640,
+        "x": -0.600573658943176,
+        "y": 11.7860841751099,
+        "total_stars": 6004
+      },
+      {
+        "repo_name": "pytest-dev/pytest",
+        "cluster_id": 1640,
+        "x": -0.825275242328644,
+        "y": 11.7431716918945,
+        "total_stars": 14233
+      },
+      {
+        "repo_name": "cypress-io/cypress",
+        "cluster_id": 1640,
+        "x": -0.890400648117065,
+        "y": 11.8010520935059,
+        "total_stars": 50909
+      },
+      {
+        "repo_name": "abseil/abseil-cpp",
+        "cluster_id": 1640,
+        "x": -0.642948150634766,
+        "y": 11.5131855010986,
+        "total_stars": 17984
+      },
+      {
+        "repo_name": "jbeder/yaml-cpp",
+        "cluster_id": 1640,
+        "x": -0.61664617061615,
+        "y": 11.4895553588867,
+        "total_stars": 6114
+      },
+      {
+        "repo_name": "catchorg/Catch2",
+        "cluster_id": 1640,
+        "x": -0.815532803535461,
+        "y": 11.6047706604004,
+        "total_stars": 21395
+      },
+      {
+        "repo_name": "chriskohlhoff/asio",
+        "cluster_id": 1640,
+        "x": -0.44090461730957,
+        "y": 11.4027481079102,
+        "total_stars": 6100
+      },
+      {
+        "repo_name": "malisper/pgrust",
+        "cluster_id": 1640,
+        "x": -0.259816825389862,
+        "y": 11.7869100570679,
+        "total_stars": 2231
+      },
+      {
+        "repo_name": "gabime/spdlog",
+        "cluster_id": 1640,
+        "x": -0.591723203659058,
+        "y": 11.5259761810303,
+        "total_stars": 29424
+      },
+      {
+        "repo_name": "Automattic/harper",
+        "cluster_id": 1640,
+        "x": -0.735129773616791,
+        "y": 11.8620309829712,
+        "total_stars": 14037
+      },
+      {
+        "repo_name": "TryGhost/Ghost",
+        "cluster_id": 1640,
+        "x": -0.366050273180008,
+        "y": 12.2790279388428,
+        "total_stars": 55001
+      },
+      {
+        "repo_name": "google/googletest",
+        "cluster_id": 1640,
+        "x": -0.82137131690979,
+        "y": 11.6109533309937,
+        "total_stars": 39469
+      },
+      {
+        "repo_name": "checkstyle/checkstyle",
+        "cluster_id": 1640,
+        "x": -0.859086096286774,
+        "y": 11.8068828582764,
+        "total_stars": 9551
+      },
+      {
+        "repo_name": "LadybirdBrowser/ladybird",
+        "cluster_id": 1640,
+        "x": -1.02365064620972,
+        "y": 11.8421907424927,
+        "total_stars": 70725
+      },
+      {
+        "repo_name": "fmtlib/fmt",
+        "cluster_id": 1640,
+        "x": -0.635076701641083,
+        "y": 11.517840385437,
+        "total_stars": 25852
+      },
+      {
+        "repo_name": "CoreBunch/Instatic",
+        "cluster_id": 1640,
+        "x": -0.518582761287689,
+        "y": 12.2473230361938,
+        "total_stars": 7207
+      },
+      {
+        "repo_name": "llvm/llvm-project",
+        "cluster_id": 1640,
+        "x": -0.592246234416962,
+        "y": 12.0946273803711,
+        "total_stars": 40696
+      },
+      {
+        "repo_name": "caddyserver/caddy",
+        "cluster_id": 1640,
+        "x": -1.09507513046265,
+        "y": 11.7351398468018,
+        "total_stars": 76996
+      },
+      {
+        "repo_name": "rakyll/hey",
+        "cluster_id": 1640,
+        "x": -1.07966327667236,
+        "y": 11.7722024917603,
+        "total_stars": 20418
+      },
+      {
+        "repo_name": "getsentry/sentry",
+        "cluster_id": 1640,
+        "x": -0.547746419906616,
+        "y": 11.8099632263184,
+        "total_stars": 45298
+      },
+      {
+        "repo_name": "rust-lang/rust",
+        "cluster_id": 1640,
+        "x": -0.342539221048355,
+        "y": 11.8311500549316,
+        "total_stars": 121282
+      },
+      {
+        "repo_name": "fastapi/fastapi",
+        "cluster_id": 1640,
+        "x": -0.795094966888428,
+        "y": 11.798451423645,
+        "total_stars": 104269
+      },
+      {
+        "repo_name": "astral-sh/ruff",
+        "cluster_id": 1640,
+        "x": -0.307676553726196,
+        "y": 11.787899017334,
+        "total_stars": 50867
+      },
+      {
+        "repo_name": "astral-sh/uv",
+        "cluster_id": 1640,
+        "x": -0.279622346162796,
+        "y": 11.7788667678833,
+        "total_stars": 92174
+      },
+      {
+        "repo_name": "vercel/next.js",
+        "cluster_id": 1641,
+        "x": -1.46390807628632,
+        "y": 12.3850831985474,
+        "total_stars": 143142
+      },
+      {
+        "repo_name": "eslint/eslint",
+        "cluster_id": 1641,
+        "x": -1.76328420639038,
+        "y": 11.9370679855347,
+        "total_stars": 27086
+      },
+      {
+        "repo_name": "Effect-TS/effect-smol",
+        "cluster_id": 1641,
+        "x": -1.72013878822327,
+        "y": 11.9517660140991,
+        "total_stars": 391
+      },
+      {
+        "repo_name": "blackboardsh/electrobun",
+        "cluster_id": 1641,
+        "x": -1.68986117839813,
+        "y": 11.9750127792358,
+        "total_stars": 6236
+      },
+      {
+        "repo_name": "servo/servo",
+        "cluster_id": 1641,
+        "x": -1.54563319683075,
+        "y": 12.3136653900146,
+        "total_stars": 35811
+      },
+      {
+        "repo_name": "vercel-labs/scriptc",
+        "cluster_id": 1641,
+        "x": -1.75839293003082,
+        "y": 11.9461154937744,
+        "total_stars": 5261
+      },
+      {
+        "repo_name": "axios/axios",
+        "cluster_id": 1641,
+        "x": -1.38781893253326,
+        "y": 11.9355554580688,
+        "total_stars": 108949
+      },
+      {
+        "repo_name": "microsoft/typescript-go",
+        "cluster_id": 1641,
+        "x": -1.7704793214798,
+        "y": 11.9244661331177,
+        "total_stars": 25081
+      },
+      {
+        "repo_name": "oven-sh/bun",
+        "cluster_id": 1641,
+        "x": -1.74363338947296,
+        "y": 11.9735488891602,
+        "total_stars": 94820
+      },
+      {
+        "repo_name": "withastro/flue",
+        "cluster_id": 1641,
+        "x": -1.7632132768631,
+        "y": 11.9160165786743,
+        "total_stars": 6766
+      },
+      {
+        "repo_name": "sveltejs/svelte",
+        "cluster_id": 1641,
+        "x": -1.57414579391479,
+        "y": 12.1475477218628,
+        "total_stars": 89697
+      },
+      {
+        "repo_name": "nginx/nginx",
+        "cluster_id": 1641,
+        "x": -1.33210170269012,
+        "y": 11.8718671798706,
+        "total_stars": 34304
+      },
+      {
+        "repo_name": "swc-project/swc",
+        "cluster_id": 1641,
+        "x": -1.64507102966309,
+        "y": 11.9820375442505,
+        "total_stars": 34093
+      },
+      {
+        "repo_name": "dotnet/aspnetcore",
+        "cluster_id": 1641,
+        "x": -1.46626329421997,
+        "y": 12.1608600616455,
+        "total_stars": 38334
+      },
+      {
+        "repo_name": "microsoft/TypeScript",
+        "cluster_id": 1641,
+        "x": -1.76509630680084,
+        "y": 11.9416074752808,
+        "total_stars": 110600
+      },
+      {
+        "repo_name": "nasa/fprime",
+        "cluster_id": 1641,
+        "x": -1.53663742542267,
+        "y": 11.8438005447388,
+        "total_stars": 11540
+      },
+      {
+        "repo_name": "denoland/deno",
+        "cluster_id": 1641,
+        "x": -1.61243629455566,
+        "y": 12.1152391433716,
+        "total_stars": 108123
+      },
+      {
+        "repo_name": "angular/angular",
+        "cluster_id": 1641,
+        "x": -1.51107263565063,
+        "y": 11.9918632507324,
+        "total_stars": 101210
+      },
+      {
+        "repo_name": "webpack/webpack",
+        "cluster_id": 1641,
+        "x": -1.53748762607574,
+        "y": 12.1250162124634,
+        "total_stars": 65984
+      },
+      {
+        "repo_name": "cordiverse/cordis",
+        "cluster_id": 1641,
+        "x": -1.60137963294983,
+        "y": 12.066032409668,
+        "total_stars": 8433
+      },
+      {
+        "repo_name": "colinhacks/zod",
+        "cluster_id": 1641,
+        "x": -1.78527057170868,
+        "y": 11.9047031402588,
+        "total_stars": 43879
+      },
+      {
+        "repo_name": "ryanmcdermott/clean-code-javascript",
+        "cluster_id": 1641,
+        "x": -1.71396052837372,
+        "y": 12.0820379257202,
+        "total_stars": 94453
+      },
+      {
+        "repo_name": "nvm-sh/nvm",
+        "cluster_id": 1641,
+        "x": -1.59731149673462,
+        "y": 12.1306743621826,
+        "total_stars": 96126
+      },
+      {
+        "repo_name": "Effect-TS/effect",
+        "cluster_id": 1641,
+        "x": -1.78255081176758,
+        "y": 11.9096651077271,
+        "total_stars": 17032
+      },
+      {
+        "repo_name": "nodejs/node",
+        "cluster_id": 1641,
+        "x": -1.55586051940918,
+        "y": 12.1179971694946,
+        "total_stars": 123545
+      },
+      {
+        "repo_name": "php/php-src",
+        "cluster_id": 1641,
+        "x": -1.07859873771667,
+        "y": 12.1975269317627,
+        "total_stars": 41806
+      },
+      {
+        "repo_name": "react/react",
+        "cluster_id": 1641,
+        "x": -1.52658426761627,
+        "y": 12.2722988128662,
+        "total_stars": 252132
+      },
+      {
+        "repo_name": "solidjs/solid",
+        "cluster_id": 1641,
+        "x": -1.63241910934448,
+        "y": 12.1823205947876,
+        "total_stars": 36487
+      },
+      {
+        "repo_name": "jquery/jquery",
+        "cluster_id": 1641,
+        "x": -1.52174639701843,
+        "y": 12.3109483718872,
+        "total_stars": 59988
+      },
+      {
+        "repo_name": "inclusionAI/AReaL",
+        "cluster_id": 1642,
+        "x": 2.80255103111267,
+        "y": 14.5830821990967,
+        "total_stars": 4461
+      },
+      {
+        "repo_name": "huggingface/OpenEnv",
+        "cluster_id": 1642,
+        "x": 2.79033088684082,
+        "y": 14.6488952636719,
+        "total_stars": 2245
+      },
+      {
+        "repo_name": "pollen-robotics/microduck_rl",
+        "cluster_id": 1642,
+        "x": 2.81540298461914,
+        "y": 14.5153064727783,
+        "total_stars": 2319
+      },
+      {
+        "repo_name": "pollen-robotics/microduck",
+        "cluster_id": 1642,
+        "x": 2.81043791770935,
+        "y": 14.5659132003784,
+        "total_stars": 12242
+      },
+      {
+        "repo_name": "opentoonz/opentoonz",
+        "cluster_id": 1643,
+        "x": 2.24522829055786,
+        "y": 11.8798933029175,
+        "total_stars": 6092
+      },
+      {
+        "repo_name": "yairm210/Unciv",
+        "cluster_id": 1643,
+        "x": 2.08338975906372,
+        "y": 11.9302635192871,
+        "total_stars": 10770
+      },
+      {
+        "repo_name": "rommapp/romm",
+        "cluster_id": 1643,
+        "x": 1.8555371761322,
+        "y": 11.8175029754639,
+        "total_stars": 10342
+      },
+      {
+        "repo_name": "SmartlyDressedGames/U3-SDK",
+        "cluster_id": 1643,
+        "x": 2.10060024261475,
+        "y": 11.9278602600098,
+        "total_stars": 1720
+      },
+      {
+        "repo_name": "par274/sharpemu",
+        "cluster_id": 1643,
+        "x": 1.84702789783478,
+        "y": 11.7376289367676,
+        "total_stars": 2361
+      },
+      {
+        "repo_name": "Pumpkin-MC/Pumpkin",
+        "cluster_id": 1643,
+        "x": 1.69523012638092,
+        "y": 11.8590326309204,
+        "total_stars": 10458
+      },
+      {
+        "repo_name": "openrocket/openrocket",
+        "cluster_id": 1643,
+        "x": 2.23814344406128,
+        "y": 11.9100952148438,
+        "total_stars": 2309
+      },
+      {
+        "repo_name": "Augani/openreel-video",
+        "cluster_id": 1643,
+        "x": 2.29904794692993,
+        "y": 11.8126306533813,
+        "total_stars": 1900
+      },
+      {
+        "repo_name": "OpenCut-app/OpenCut",
+        "cluster_id": 1643,
+        "x": 2.34878635406494,
+        "y": 11.7638502120972,
+        "total_stars": 91909
+      },
+      {
+        "repo_name": "boykopovar/AnyPS5",
+        "cluster_id": 1643,
+        "x": 1.90999972820282,
+        "y": 11.7813882827759,
+        "total_stars": 52582
+      },
+      {
+        "repo_name": "Meloong-Git/PCL",
+        "cluster_id": 1643,
+        "x": 1.72832536697388,
+        "y": 11.8793277740479,
+        "total_stars": 8599
+      },
+      {
+        "repo_name": "liyupi/ai-guide",
+        "cluster_id": 1644,
+        "x": 2.43936276435852,
+        "y": 14.7098989486694,
+        "total_stars": 7888
+      },
+      {
+        "repo_name": "microsoft/ai-agents-for-beginners",
+        "cluster_id": 1644,
+        "x": 2.4813506603241,
+        "y": 14.9281272888184,
+        "total_stars": 63862
+      },
+      {
+        "repo_name": "chiphuyen/aie-book",
+        "cluster_id": 1644,
+        "x": 2.43803215026855,
+        "y": 14.7925205230713,
+        "total_stars": 15010
+      },
+      {
+        "repo_name": "rohitg00/ai-engineering-from-scratch",
+        "cluster_id": 1644,
+        "x": 2.51816368103027,
+        "y": 14.9778289794922,
+        "total_stars": 74234
+      },
+      {
+        "repo_name": "karpathy/nn-zero-to-hero",
+        "cluster_id": 1644,
+        "x": 2.58618521690369,
+        "y": 15.0078268051147,
+        "total_stars": 22577
+      },
+      {
+        "repo_name": "Introduction-to-Autonomous-Robots/Introduction-to-Autonomous-Robots",
+        "cluster_id": 1644,
+        "x": 2.59818816184998,
+        "y": 14.9421377182007,
+        "total_stars": 2944
+      },
+      {
+        "repo_name": "owainlewis/awesome-artificial-intelligence",
+        "cluster_id": 1644,
+        "x": 2.59189939498901,
+        "y": 14.9788980484009,
+        "total_stars": 14574
+      },
+      {
+        "repo_name": "microsoft/AI-For-Beginners",
+        "cluster_id": 1644,
+        "x": 2.59602117538452,
+        "y": 15.0122404098511,
+        "total_stars": 67643
+      },
+      {
+        "repo_name": "harvard-edge/cs249r_book",
+        "cluster_id": 1644,
+        "x": 2.5652277469635,
+        "y": 14.9535388946533,
+        "total_stars": 27166
+      },
+      {
+        "repo_name": "HenryNdubuaku/maths-cs-ai-compendium",
+        "cluster_id": 1644,
+        "x": 2.56893038749695,
+        "y": 14.9869565963745,
+        "total_stars": 6829
+      },
+      {
+        "repo_name": "x1xhlol/system-prompts-and-models-of-ai-tools",
+        "cluster_id": 1645,
+        "x": 2.28613305091858,
+        "y": 14.592812538147,
+        "total_stars": 140633
+      },
+      {
+        "repo_name": "anthropics/prompt-eng-interactive-tutorial",
+        "cluster_id": 1645,
+        "x": 2.34503650665283,
+        "y": 14.7040519714355,
+        "total_stars": 31810
+      },
+      {
+        "repo_name": "GoogleCloudPlatform/generative-ai",
+        "cluster_id": 1645,
+        "x": 2.58744025230408,
+        "y": 14.2415313720703,
+        "total_stars": 15898
+      },
+      {
+        "repo_name": "f/prompts.chat",
+        "cluster_id": 1645,
+        "x": 2.48393654823303,
+        "y": 14.4589185714722,
+        "total_stars": 168755
+      },
+      {
+        "repo_name": "asgeirtj/system_prompts_leaks",
+        "cluster_id": 1645,
+        "x": 2.38658738136292,
+        "y": 14.5895824432373,
+        "total_stars": 66581
+      },
+      {
+        "repo_name": "google-ai-edge/gallery",
+        "cluster_id": 1645,
+        "x": 2.72166061401367,
+        "y": 14.0663957595825,
+        "total_stars": 22574
+      },
+      {
+        "repo_name": "ollama/ollama",
+        "cluster_id": 1645,
+        "x": 2.5292432308197,
+        "y": 14.2059507369995,
+        "total_stars": 167963
+      },
+      {
+        "repo_name": "google-deepmind/weathernext",
+        "cluster_id": 1645,
+        "x": 2.70347356796265,
+        "y": 14.1370725631714,
+        "total_stars": 7531
+      },
+      {
+        "repo_name": "oracle-devrel/oracle-ai-developer-hub",
+        "cluster_id": 1645,
+        "x": 2.29500508308411,
+        "y": 14.6489400863647,
+        "total_stars": 633
+      },
+      {
+        "repo_name": "galilai-group/stable-worldmodel",
+        "cluster_id": 1645,
+        "x": 2.66662621498108,
+        "y": 14.2617835998535,
+        "total_stars": 1525
+      },
+      {
+        "repo_name": "andrewyng/aisuite",
+        "cluster_id": 1645,
+        "x": 2.53225517272949,
+        "y": 14.2451410293579,
+        "total_stars": 16006
+      },
+      {
+        "repo_name": "aishwaryanr/awesome-generative-ai-guide",
+        "cluster_id": 1645,
+        "x": 2.54686212539673,
+        "y": 14.409761428833,
+        "total_stars": 27762
+      },
+      {
+        "repo_name": "bojieli/ai-agent-book",
+        "cluster_id": 1645,
+        "x": 2.47854781150818,
+        "y": 14.593056678772,
+        "total_stars": 50946
+      },
+      {
+        "repo_name": "microsoft/generative-ai-for-beginners",
+        "cluster_id": 1645,
+        "x": 2.59173202514648,
+        "y": 14.3199996948242,
+        "total_stars": 116566
+      },
+      {
+        "repo_name": "Renhuai123/ziwei-doushu",
+        "cluster_id": 1645,
+        "x": 2.75497603416443,
+        "y": 14.0899076461792,
+        "total_stars": 16895
+      },
+      {
+        "repo_name": "influxdata/telegraf",
+        "cluster_id": 1646,
+        "x": 0.81764155626297,
+        "y": 11.8790521621704,
+        "total_stars": 17309
+      },
+      {
+        "repo_name": "grafana/grafana",
+        "cluster_id": 1646,
+        "x": 0.844604730606079,
+        "y": 11.9116840362549,
+        "total_stars": 75051
+      },
+      {
+        "repo_name": "teslamate-org/teslamate",
+        "cluster_id": 1646,
+        "x": 0.844661712646484,
+        "y": 11.8783712387085,
+        "total_stars": 8556
+      },
+      {
+        "repo_name": "prometheus/prometheus",
+        "cluster_id": 1646,
+        "x": 0.826432704925537,
+        "y": 11.9051961898804,
+        "total_stars": 67345
+      },
+      {
+        "repo_name": "basecamp/omarchy",
+        "cluster_id": 1647,
+        "x": 0.750124514102936,
+        "y": 11.1878232955933,
+        "total_stars": 33123
+      },
+      {
+        "repo_name": "omacom/omarchy",
+        "cluster_id": 1647,
+        "x": 0.756844103336334,
+        "y": 11.1938943862915,
+        "total_stars": 42970
+      },
+      {
+        "repo_name": "openwrt/openwrt",
+        "cluster_id": 1647,
+        "x": 0.7469841837883,
+        "y": 11.1950273513794,
+        "total_stars": 26489
+      },
+      {
+        "repo_name": "apple/container",
+        "cluster_id": 1648,
+        "x": 0.578070223331451,
+        "y": 11.3350925445557,
+        "total_stars": 47616
+      },
+      {
+        "repo_name": "opa334/Dopamine",
+        "cluster_id": 1648,
+        "x": 0.927223801612854,
+        "y": 11.1904811859131,
+        "total_stars": 6151
+      },
+      {
+        "repo_name": "Lakr233/vphone-cli",
+        "cluster_id": 1648,
+        "x": 0.426145225763321,
+        "y": 11.2479295730591,
+        "total_stars": 14455
+      },
+      {
+        "repo_name": "majd/ipatool",
+        "cluster_id": 1648,
+        "x": 0.378662467002869,
+        "y": 11.2573080062866,
+        "total_stars": 10939
+      },
+      {
+        "repo_name": "vorssaint/vorssaint-utils",
+        "cluster_id": 1648,
+        "x": 0.298051953315735,
+        "y": 11.326642036438,
+        "total_stars": 31641
+      },
+      {
+        "repo_name": "nab138/iloader",
+        "cluster_id": 1648,
+        "x": 0.420909970998764,
+        "y": 11.1927137374878,
+        "total_stars": 3000
+      },
+      {
+        "repo_name": "peetzweg/opendisplay",
+        "cluster_id": 1648,
+        "x": 0.372996538877487,
+        "y": 11.2959938049316,
+        "total_stars": 3427
+      },
+      {
+        "repo_name": "Homebrew/BrewUI",
+        "cluster_id": 1648,
+        "x": 0.319121390581131,
+        "y": 11.3109493255615,
+        "total_stars": 1117
+      },
+      {
+        "repo_name": "abue-ammar/tinycast",
+        "cluster_id": 1648,
+        "x": 0.227338135242462,
+        "y": 11.3784675598145,
+        "total_stars": 7516
+      },
+      {
+        "repo_name": "willfaust/Madeira",
+        "cluster_id": 1648,
+        "x": 1.72453010082245,
+        "y": 11.7593441009521,
+        "total_stars": 1051
+      },
+      {
+        "repo_name": "firebase/firebase-ios-sdk",
+        "cluster_id": 1648,
+        "x": 0.31698939204216,
+        "y": 11.2896633148193,
+        "total_stars": 6833
+      },
+      {
+        "repo_name": "xtool-org/xtool",
+        "cluster_id": 1648,
+        "x": 0.354182124137878,
+        "y": 11.2545709609985,
+        "total_stars": 10222
+      },
+      {
+        "repo_name": "XiaoYouChR/Ghost-Downloader-3",
+        "cluster_id": 1649,
+        "x": 0.774554312229156,
+        "y": 10.7114181518555,
+        "total_stars": 23990
+      },
+      {
+        "repo_name": "iv-org/invidious",
+        "cluster_id": 1649,
+        "x": 1.12774443626404,
+        "y": 10.8492317199707,
+        "total_stars": 23663
+      },
+      {
+        "repo_name": "qbittorrent/qBittorrent",
+        "cluster_id": 1649,
+        "x": 0.733047425746918,
+        "y": 10.7029151916504,
+        "total_stars": 36901
+      },
+      {
+        "repo_name": "jellyfin/jellyfin",
+        "cluster_id": 1649,
+        "x": 1.2088338136673,
+        "y": 10.9055490493774,
+        "total_stars": 54876
+      },
+      {
+        "repo_name": "seerr-team/seerr",
+        "cluster_id": 1649,
+        "x": 1.06771981716156,
+        "y": 10.83704662323,
+        "total_stars": 9212
+      },
+      {
+        "repo_name": "agalwood/Motrix",
+        "cluster_id": 1649,
+        "x": 0.687572479248047,
+        "y": 10.6989736557007,
+        "total_stars": 53934
+      },
+      {
+        "repo_name": "mahlernim/google-timeline-visualizer",
+        "cluster_id": 1649,
+        "x": 1.78872573375702,
+        "y": 11.2018585205078,
+        "total_stars": 2640
+      },
+      {
+        "repo_name": "dayanch96/YTLite",
+        "cluster_id": 1649,
+        "x": 1.17282235622406,
+        "y": 10.8658246994019,
+        "total_stars": 4683
+      },
+      {
+        "repo_name": "averygan/reclip",
+        "cluster_id": 1649,
+        "x": 0.88166069984436,
+        "y": 10.7254314422607,
+        "total_stars": 9912
+      },
+      {
+        "repo_name": "truelockmc/streambert",
+        "cluster_id": 1649,
+        "x": 0.978006064891815,
+        "y": 10.8099060058594,
+        "total_stars": 3492
+      },
+      {
+        "repo_name": "yt-dlp/yt-dlp",
+        "cluster_id": 1649,
+        "x": 0.884608268737793,
+        "y": 10.7128286361694,
+        "total_stars": 165191
+      },
+      {
+        "repo_name": "MoonTechLab/LunaTV",
+        "cluster_id": 1649,
+        "x": 1.15274751186371,
+        "y": 10.893346786499,
+        "total_stars": 10097
+      },
+      {
+        "repo_name": "Sonarr/Sonarr",
+        "cluster_id": 1649,
+        "x": 1.09406852722168,
+        "y": 10.8566932678223,
+        "total_stars": 15837
+      },
+      {
+        "repo_name": "yuliskov/SmartTube",
+        "cluster_id": 1649,
+        "x": 1.27836465835571,
+        "y": 10.8612747192383,
+        "total_stars": 33326
+      },
+      {
+        "repo_name": "jiji262/douyin-downloader",
+        "cluster_id": 1649,
+        "x": 0.77418452501297,
+        "y": 10.6947145462036,
+        "total_stars": 11249
+      },
+      {
+        "repo_name": "tonhowtf/omniget",
+        "cluster_id": 1649,
+        "x": 0.805310368537903,
+        "y": 10.7376356124878,
+        "total_stars": 12554
+      },
+      {
+        "repo_name": "InfinityLoop1308/PipePipe",
+        "cluster_id": 1649,
+        "x": 1.20701396465302,
+        "y": 10.8447380065918,
+        "total_stars": 6432
+      },
+      {
+        "repo_name": "pablostanley/yoinks",
+        "cluster_id": 1649,
+        "x": 0.934023141860962,
+        "y": 10.7345895767212,
+        "total_stars": 5317
+      },
+      {
+        "repo_name": "hmjz100/LinkSwift",
+        "cluster_id": 1649,
+        "x": 0.768623232841492,
+        "y": 10.7648096084595,
+        "total_stars": 34061
+      },
+      {
+        "repo_name": "anonfaded/FadCam",
+        "cluster_id": 1650,
+        "x": 1.7191596031189,
+        "y": 11.1011915206909,
+        "total_stars": 2052
+      },
+      {
+        "repo_name": "Genymobile/scrcpy",
+        "cluster_id": 1650,
+        "x": 1.57217681407928,
+        "y": 11.0103712081909,
+        "total_stars": 140997
+      },
+      {
+        "repo_name": "andreknieriem/headunit-revived",
+        "cluster_id": 1650,
+        "x": 1.62554800510406,
+        "y": 10.9624042510986,
+        "total_stars": 1346
+      },
+      {
+        "repo_name": "hiddify/hiddify-app",
+        "cluster_id": 1651,
+        "x": 0.49090775847435,
+        "y": 10.336669921875,
+        "total_stars": 26196
+      },
+      {
+        "repo_name": "XTLS/Xray-core",
+        "cluster_id": 1651,
+        "x": 0.493543326854706,
+        "y": 10.4189119338989,
+        "total_stars": 37285
+      },
+      {
+        "repo_name": "pi-hole/pi-hole",
+        "cluster_id": 1651,
+        "x": 0.528532862663269,
+        "y": 10.2237815856934,
+        "total_stars": 56759
+      },
+      {
+        "repo_name": "masterking32/MasterDnsVPN",
+        "cluster_id": 1651,
+        "x": 0.526103615760803,
+        "y": 10.2241287231445,
+        "total_stars": 6149
+      },
+      {
+        "repo_name": "apernet/hysteria",
+        "cluster_id": 1651,
+        "x": 0.500816822052002,
+        "y": 10.2523727416992,
+        "total_stars": 21303
+      },
+      {
+        "repo_name": "kunkundi/crossdesk",
+        "cluster_id": 1651,
+        "x": 0.468938052654266,
+        "y": 10.6819849014282,
+        "total_stars": 12034
+      },
+      {
+        "repo_name": "tailscale/tailscale",
+        "cluster_id": 1651,
+        "x": 0.585230946540833,
+        "y": 10.300217628479,
+        "total_stars": 33798
+      },
+      {
+        "repo_name": "amnezia-vpn/amnezia-client",
+        "cluster_id": 1651,
+        "x": 0.55266135931015,
+        "y": 10.360987663269,
+        "total_stars": 13546
+      },
+      {
+        "repo_name": "tailscale/tailcat",
+        "cluster_id": 1651,
+        "x": 0.643511593341827,
+        "y": 10.3760681152344,
+        "total_stars": 9322
+      },
+      {
+        "repo_name": "GyulyVGC/sniffnet",
+        "cluster_id": 1651,
+        "x": 0.749311864376068,
+        "y": 10.5014419555664,
+        "total_stars": 36665
+      },
+      {
+        "repo_name": "gorhill/uBlock",
+        "cluster_id": 1651,
+        "x": 0.493314504623413,
+        "y": 10.254298210144,
+        "total_stars": 63869
+      },
+      {
+        "repo_name": "Flowseal/zapret-discord-youtube",
+        "cluster_id": 1651,
+        "x": 0.49548014998436,
+        "y": 10.26682472229,
+        "total_stars": 33167
+      },
+      {
+        "repo_name": "chen08209/FlClash",
+        "cluster_id": 1651,
+        "x": 0.493030309677124,
+        "y": 10.3881397247314,
+        "total_stars": 40483
+      },
+      {
+        "repo_name": "bannedbook/fanqiang",
+        "cluster_id": 1651,
+        "x": 0.548659145832062,
+        "y": 10.1567392349243,
+        "total_stars": 52632
+      },
+      {
+        "repo_name": "simplex-chat/simplex-chat",
+        "cluster_id": 1651,
+        "x": 0.582781970500946,
+        "y": 10.4196910858154,
+        "total_stars": 19070
+      },
+      {
+        "repo_name": "p1neappleXpress/OpenFlux",
+        "cluster_id": 1651,
+        "x": 0.529637575149536,
+        "y": 10.2493114471436,
+        "total_stars": 1303
+      },
+      {
+        "repo_name": "Blaizzy/mlx-vlm",
+        "cluster_id": 1652,
+        "x": 3.2252197265625,
+        "y": 13.9281024932861,
+        "total_stars": 3875
+      },
+      {
+        "repo_name": "microsoft/onnxruntime",
+        "cluster_id": 1652,
+        "x": 3.2798056602478,
+        "y": 14.022759437561,
+        "total_stars": 21558
+      },
+      {
+        "repo_name": "NVIDIA/cosmos",
+        "cluster_id": 1652,
+        "x": 3.26987719535828,
+        "y": 13.8041296005249,
+        "total_stars": 10776
+      },
+      {
+        "repo_name": "ml-explore/mlx",
+        "cluster_id": 1652,
+        "x": 3.20238947868347,
+        "y": 13.9289054870605,
+        "total_stars": 27042
+      },
+      {
+        "repo_name": "NVlabs/Eagle",
+        "cluster_id": 1652,
+        "x": 3.35383200645447,
+        "y": 13.8305702209473,
+        "total_stars": 2836
+      },
+      {
+        "repo_name": "huggingface/transformers",
+        "cluster_id": 1652,
+        "x": 3.41515326499939,
+        "y": 13.4776620864868,
+        "total_stars": 167066
+      },
+      {
+        "repo_name": "openclaw/openclaw",
+        "cluster_id": 1653,
+        "x": 1.88943266868591,
+        "y": 13.7076616287231,
+        "total_stars": 390879
+      },
+      {
+        "repo_name": "rowboatlabs/rowboat",
+        "cluster_id": 1653,
+        "x": 1.81945204734802,
+        "y": 13.883768081665,
+        "total_stars": 13525
+      },
+      {
+        "repo_name": "OpenBB-finance/OpenBB",
+        "cluster_id": 1653,
+        "x": 1.95096611976624,
+        "y": 13.7430276870728,
+        "total_stars": 64249
+      },
+      {
+        "repo_name": "tinyhumansai/openhuman",
+        "cluster_id": 1653,
+        "x": 2.04225063323975,
+        "y": 13.6464233398438,
+        "total_stars": 39172
+      },
+      {
+        "repo_name": "openclaw/openclaw-windows-node",
+        "cluster_id": 1653,
+        "x": 1.2656170129776,
+        "y": 13.4512519836426,
+        "total_stars": 1662
+      },
+      {
+        "repo_name": "maziyarpanahi/openmed",
+        "cluster_id": 1653,
+        "x": 2.02678060531616,
+        "y": 13.7827854156494,
+        "total_stars": 3315
+      },
+      {
+        "repo_name": "calesthio/OpenMontage",
+        "cluster_id": 1653,
+        "x": 1.76501047611237,
+        "y": 13.5622587203979,
+        "total_stars": 78085
+      },
+      {
+        "repo_name": "commaai/openpilot",
+        "cluster_id": 1653,
+        "x": 2.08304238319397,
+        "y": 13.6069421768188,
+        "total_stars": 62649
+      },
+      {
+        "repo_name": "openemr/openemr",
+        "cluster_id": 1653,
+        "x": 1.96623826026917,
+        "y": 13.8121118545532,
+        "total_stars": 4914
+      },
+      {
+        "repo_name": "roboflow/trackers",
+        "cluster_id": 1654,
+        "x": 3.19901657104492,
+        "y": 13.499849319458,
+        "total_stars": 2780
+      },
+      {
+        "repo_name": "roboflow/supervision",
+        "cluster_id": 1654,
+        "x": 3.25009942054749,
+        "y": 13.5234861373901,
+        "total_stars": 50763
+      },
+      {
+        "repo_name": "opencv/opencv",
+        "cluster_id": 1654,
+        "x": 3.2908935546875,
+        "y": 13.461766242981,
+        "total_stars": 89095
+      },
+      {
+        "repo_name": "deepfakes/faceswap",
+        "cluster_id": 1654,
+        "x": 3.33198928833008,
+        "y": 13.4694499969482,
+        "total_stars": 57377
+      },
+      {
+        "repo_name": "roboflow/rf-detr",
+        "cluster_id": 1654,
+        "x": 3.39669156074524,
+        "y": 13.4750375747681,
+        "total_stars": 9345
+      },
+      {
+        "repo_name": "kornia/kornia",
+        "cluster_id": 1654,
+        "x": 3.41812419891357,
+        "y": 13.5238523483276,
+        "total_stars": 12076
+      },
+      {
+        "repo_name": "is-a-dev/register",
+        "cluster_id": 1655,
+        "x": 0.941467463970184,
+        "y": 11.4135646820068,
+        "total_stars": 9865
+      },
+      {
+        "repo_name": "bookorbit/bookorbit",
+        "cluster_id": 1655,
+        "x": 1.13185524940491,
+        "y": 11.4110078811646,
+        "total_stars": 3588
+      },
+      {
+        "repo_name": "DigitalPlatDev/FreeDomain",
+        "cluster_id": 1655,
+        "x": 0.849840879440308,
+        "y": 11.1419048309326,
+        "total_stars": 172187
+      },
+      {
+        "repo_name": "mauriceboe/TREK",
+        "cluster_id": 1655,
+        "x": 1.3838472366333,
+        "y": 11.6274785995483,
+        "total_stars": 10056
+      },
+      {
+        "repo_name": "FxEmbed/FxEmbed",
+        "cluster_id": 1655,
+        "x": 0.806721985340118,
+        "y": 11.4077701568604,
+        "total_stars": 5626
+      },
+      {
+        "repo_name": "restic/restic",
+        "cluster_id": 1656,
+        "x": 0.815087735652924,
+        "y": 11.6758480072021,
+        "total_stars": 34592
+      },
+      {
+        "repo_name": "meshery/meshery",
+        "cluster_id": 1656,
+        "x": 1.17819821834564,
+        "y": 11.8434553146362,
+        "total_stars": 11192
+      },
+      {
+        "repo_name": "oblien/openship",
+        "cluster_id": 1656,
+        "x": 1.18659627437592,
+        "y": 11.5664300918579,
+        "total_stars": 13671
+      },
+      {
+        "repo_name": "cloudflare/computer",
+        "cluster_id": 1656,
+        "x": 0.876080513000488,
+        "y": 11.614727973938,
+        "total_stars": 8952
+      },
+      {
+        "repo_name": "denoland/celld",
+        "cluster_id": 1656,
+        "x": 0.931757628917694,
+        "y": 11.5865669250488,
+        "total_stars": 4468
+      },
+      {
+        "repo_name": "mikeroyal/Self-Hosting-Guide",
+        "cluster_id": 1656,
+        "x": 1.0453165769577,
+        "y": 11.3860902786255,
+        "total_stars": 20576
+      },
+      {
+        "repo_name": "IceWhaleTech/CasaOS",
+        "cluster_id": 1656,
+        "x": 1.12590181827545,
+        "y": 11.4688520431519,
+        "total_stars": 35944
+      },
+      {
+        "repo_name": "coollabsio/coolify",
+        "cluster_id": 1656,
+        "x": 1.14933812618256,
+        "y": 11.5283069610596,
+        "total_stars": 63932
+      },
+      {
+        "repo_name": "vercel-labs/skills",
+        "cluster_id": 1657,
+        "x": -0.732274413108826,
+        "y": 13.9149446487427,
+        "total_stars": 37534
+      },
+      {
+        "repo_name": "cline/cline",
+        "cluster_id": 1657,
+        "x": -0.905734896659851,
+        "y": 13.9054927825928,
+        "total_stars": 69288
+      },
+      {
+        "repo_name": "HKUDS/CLI-Anything",
+        "cluster_id": 1657,
+        "x": -0.910675048828125,
+        "y": 13.8682270050049,
+        "total_stars": 71438
+      },
+      {
+        "repo_name": "google/agents-cli",
+        "cluster_id": 1657,
+        "x": -0.875230431556702,
+        "y": 13.9709644317627,
+        "total_stars": 3765
+      },
+      {
+        "repo_name": "MoonshotAI/kimi-cli",
+        "cluster_id": 1657,
+        "x": -0.80519312620163,
+        "y": 13.9869928359985,
+        "total_stars": 10849
+      },
+      {
+        "repo_name": "MoonshotAI/kimi-code",
+        "cluster_id": 1657,
+        "x": -0.832871675491333,
+        "y": 13.9639177322388,
+        "total_stars": 6801
+      },
+      {
+        "repo_name": "jdx/mise",
+        "cluster_id": 1657,
+        "x": -0.863507449626923,
+        "y": 13.8140325546265,
+        "total_stars": 32137
+      },
+      {
+        "repo_name": "Tencent/teamai-cli",
+        "cluster_id": 1657,
+        "x": -0.795346081256866,
+        "y": 13.9779872894287,
+        "total_stars": 2730
+      },
+      {
+        "repo_name": "google-gemini/gemini-cli",
+        "cluster_id": 1657,
+        "x": -0.47984853386879,
+        "y": 13.9369783401489,
+        "total_stars": 107661
+      },
+      {
+        "repo_name": "openai/codex-security",
+        "cluster_id": 1657,
+        "x": -0.956329703330994,
+        "y": 13.8488636016846,
+        "total_stars": 14072
+      },
+      {
+        "repo_name": "moonshine-ai/moonshine",
+        "cluster_id": 1658,
+        "x": 3.98283720016479,
+        "y": 12.3241758346558,
+        "total_stars": 10159
+      },
+      {
+        "repo_name": "fishaudio/fish-speech",
+        "cluster_id": 1658,
+        "x": 4.08921718597412,
+        "y": 12.2363204956055,
+        "total_stars": 25964
+      },
+      {
+        "repo_name": "NVIDIA/personaplex",
+        "cluster_id": 1658,
+        "x": 3.83024406433105,
+        "y": 12.4233369827271,
+        "total_stars": 9261
+      },
+      {
+        "repo_name": "OpenBMB/VoxCPM",
+        "cluster_id": 1658,
+        "x": 4.02647352218628,
+        "y": 12.2962579727173,
+        "total_stars": 40069
+      },
+      {
+        "repo_name": "jamiepine/voicebox",
+        "cluster_id": 1658,
+        "x": 3.96573495864868,
+        "y": 12.329794883728,
+        "total_stars": 54775
+      },
+      {
+        "repo_name": "supertone-inc/supertonic",
+        "cluster_id": 1658,
+        "x": 4.13964605331421,
+        "y": 12.205267906189,
+        "total_stars": 11986
+      },
+      {
+        "repo_name": "dograh-hq/dograh",
+        "cluster_id": 1658,
+        "x": 3.92513513565063,
+        "y": 12.3533935546875,
+        "total_stars": 3915
+      },
+      {
+        "repo_name": "OpenMOSS/MOSS-TTS",
+        "cluster_id": 1658,
+        "x": 4.03731536865234,
+        "y": 12.274432182312,
+        "total_stars": 3122
+      },
+      {
+        "repo_name": "modelscope/FunASR",
+        "cluster_id": 1658,
+        "x": 3.93930578231812,
+        "y": 12.3583517074585,
+        "total_stars": 17014
+      },
+      {
+        "repo_name": "Open-LLM-VTuber/Open-LLM-VTuber",
+        "cluster_id": 1658,
+        "x": 3.67710185050964,
+        "y": 12.4829425811768,
+        "total_stars": 12092
+      },
+      {
+        "repo_name": "openai/whisper",
+        "cluster_id": 1658,
+        "x": 3.92336344718933,
+        "y": 12.3636198043823,
+        "total_stars": 101989
+      },
+      {
+        "repo_name": "altic-dev/FluidVoice",
+        "cluster_id": 1658,
+        "x": 4.07841491699219,
+        "y": 12.2260103225708,
+        "total_stars": 10430
+      },
+      {
+        "repo_name": "Zackriya-Solutions/meetily",
+        "cluster_id": 1658,
+        "x": 2.02114582061768,
+        "y": 13.1421318054199,
+        "total_stars": 28228
+      },
+      {
+        "repo_name": "Starmel/OpenSuperWhisper",
+        "cluster_id": 1658,
+        "x": 4.03381776809692,
+        "y": 12.2321949005127,
+        "total_stars": 1920
+      },
+      {
+        "repo_name": "huggingface/speech-to-speech",
+        "cluster_id": 1658,
+        "x": 3.8903534412384,
+        "y": 12.4044017791748,
+        "total_stars": 12074
+      },
+      {
+        "repo_name": "kyutai-labs/pocket-tts",
+        "cluster_id": 1658,
+        "x": 4.1159462928772,
+        "y": 12.2198972702026,
+        "total_stars": 6698
+      },
+      {
+        "repo_name": "abus-aikorea/voice-pro",
+        "cluster_id": 1658,
+        "x": 4.0327205657959,
+        "y": 12.2774276733398,
+        "total_stars": 11930
+      },
+      {
+        "repo_name": "debpalash/VoiceStudio",
+        "cluster_id": 1658,
+        "x": 4.04934120178223,
+        "y": 12.272575378418,
+        "total_stars": 124231
+      },
+      {
+        "repo_name": "OpenWhispr/openwhispr",
+        "cluster_id": 1658,
+        "x": 4.0890941619873,
+        "y": 12.2065477371216,
+        "total_stars": 6610
+      },
+      {
+        "repo_name": "togatoga/karukan",
+        "cluster_id": 1658,
+        "x": 4.11293888092041,
+        "y": 12.2539510726929,
+        "total_stars": 517
+      },
+      {
+        "repo_name": "anomalyco/hex",
+        "cluster_id": 1658,
+        "x": 4.06172275543213,
+        "y": 12.1922264099121,
+        "total_stars": 6127
+      },
+      {
+        "repo_name": "cjpais/Handy",
+        "cluster_id": 1658,
+        "x": 4.12789869308472,
+        "y": 12.1961317062378,
+        "total_stars": 36249
+      }
+    ]
+  }
+}
