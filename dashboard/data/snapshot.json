@@ -1,56 +1,49 @@
 {
-  "generated_at": "2026-12-16T04:39:49.270404Z",
+  "generated_at": "2026-12-16T19:47:33.414814Z",
   "as_of_date": "2026-12-16",
   "today": {
     "daily": [
       {
-        "repo_name": "BitterSecurity/Decepticon",
-        "description": "Autonomous Hacking Agent for Red Team",
-        "language": "Python",
-        "owner_name": "BitterSecurity",
-        "owner_type": "individual",
-        "stars_in_period": 1685,
-        "total_stars": 16458,
-        "forks": 2922,
+        "repo_name": "openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "owner_name": "openai",
+        "owner_type": "big_tech",
+        "stars_in_period": 621,
+        "total_stars": 9905,
+        "forks": 1251,
         "rank": 1,
-        "purpose": "Decepticon is an autonomous AI-driven red\u2011team agent that can perform penetration testing tasks and generate reports via a CLI/TUI.",
-        "category": "Security",
+        "purpose": "This repository contains a curated collection of Codex plugin examples.",
+        "category": "Developer Tools",
         "key_themes": [
-          "autonomous",
-          "AI",
-          "red\u2011team",
-          "penetration testing",
-          "LLM",
-          "agent"
+          "plugins",
+          "Codex",
+          "development",
+          "integration",
+          "AI"
         ],
-        "notable_because": "Unlike the comparison projects, Decepticon specifically targets autonomous red\u2011team operations with a focus on AI\u2011generated exploit workflows and reporting, and it is transitioning to a Rust\u2011based desktop app while still offering a Docker\u2011compose CLI, giving it a unique blend of AI automation and cross\u2011platform deployment.",
-        "first_seen": "2026-12-06",
-        "days_trended": 5,
-        "weeks_trended": 3
+        "notable_because": "This repository stands out due to its comprehensive collection of plugins that enhance the capabilities of Codex, providing rich examples for various applications, unlike other trending repositories that focus on singular functionalities.",
+        "first_seen": "2026-06-06",
+        "days_trended": 8,
+        "weeks_trended": 5
       },
       {
-        "repo_name": "heygen-com/hyperframes",
-        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-        "language": "TypeScript",
-        "owner_name": "heygen-com",
-        "owner_type": "startup",
-        "stars_in_period": 3193,
-        "total_stars": 107092,
-        "forks": 10103,
+        "repo_name": "danieldaeschle/rusty-teams",
+        "description": "A fast, native Microsoft Teams chat client.",
+        "language": "Rust",
+        "owner_name": "danieldaeschle",
+        "owner_type": null,
+        "stars_in_period": 830,
+        "total_stars": 2487,
+        "forks": 284,
         "rank": 2,
-        "purpose": "Hyperframes is an open-source video rendering framework that lets you create, preview, and render HTML-based video compositions with first-class support for AI agents.",
-        "category": "AI/ML",
-        "key_themes": [
-          "ai",
-          "video",
-          "rendering",
-          "html",
-          "framework"
-        ],
-        "notable_because": "Hyperframes stands out by integrating AI coding agents into the video creation process, allowing for dynamic and intelligent video composition, unlike other tools that focus solely on traditional rendering techniques.",
-        "first_seen": "2026-06-22",
-        "days_trended": 8,
-        "weeks_trended": 4
+        "purpose": null,
+        "category": "Unknown",
+        "key_themes": [],
+        "notable_because": null,
+        "first_seen": "2026-12-16",
+        "days_trended": 1,
+        "weeks_trended": 1
       },
       {
         "repo_name": "NousResearch/hermes-agent",
@@ -77,22 +70,52 @@
         "weeks_trended": 13
       },
       {
-        "repo_name": "horizon-rust/horizon",
-        "description": "Minecraft 26.3 rewritten in Rust.",
-        "language": "Rust",
-        "owner_name": "horizon-rust",
-        "owner_type": null,
-        "stars_in_period": 1216,
-        "total_stars": 14137,
-        "forks": 2562,
+        "repo_name": "heygen-com/hyperframes",
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "owner_name": "heygen-com",
+        "owner_type": "startup",
+        "stars_in_period": 2126,
+        "total_stars": 108326,
+        "forks": 10201,
+        "rank": 3,
+        "purpose": "Hyperframes is an open-source video rendering framework that lets you create, preview, and render HTML-based video compositions with first-class support for AI agents.",
+        "category": "AI/ML",
+        "key_themes": [
+          "ai",
+          "video",
+          "rendering",
+          "html",
+          "framework"
+        ],
+        "notable_because": "Hyperframes stands out by integrating AI coding agents into the video creation process, allowing for dynamic and intelligent video composition, unlike other tools that focus solely on traditional rendering techniques.",
+        "first_seen": "2026-06-22",
+        "days_trended": 8,
+        "weeks_trended": 4
+      },
+      {
+        "repo_name": "shanraisshan/claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "owner_name": "shanraisshan",
+        "owner_type": "individual",
+        "stars_in_period": 899,
+        "total_stars": 71073,
+        "forks": 7012,
         "rank": 4,
-        "purpose": null,
-        "category": "Unknown",
-        "key_themes": [],
+        "purpose": "This repository provides best practices and implementations for using Claude AI effectively.",
+        "category": "AI/ML",
+        "key_themes": [
+          "agentic-engineering",
+          "best-practices",
+          "claude-ai",
+          "claude-code",
+          "vibe-coding"
+        ],
         "notable_because": null,
-        "first_seen": "2026-12-15",
-        "days_trended": 2,
-        "weeks_trended": 1
+        "first_seen": "2026-03-16",
+        "days_trended": 13,
+        "weeks_trended": 6
       },
       {
         "repo_name": "twobirdsfly/Hentai-Park",
@@ -120,6 +143,30 @@
         "weeks_trended": 2
       },
       {
+        "repo_name": "mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "owner_name": "mattpocock",
+        "owner_type": "individual",
+        "stars_in_period": 1313,
+        "total_stars": 349418,
+        "forks": 29676,
+        "rank": 5,
+        "purpose": "This repository is a personal directory of skills designed to enhance capabilities in planning, development, and tooling.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "skills",
+          "development",
+          "planning",
+          "tooling",
+          "productivity"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-04-26",
+        "days_trended": 59,
+        "weeks_trended": 21
+      },
+      {
         "repo_name": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
@@ -142,6 +189,31 @@
         "first_seen": "2026-02-17",
         "days_trended": 102,
         "weeks_trended": 31
+      },
+      {
+        "repo_name": "BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "owner_name": "BitterSecurity",
+        "owner_type": "individual",
+        "stars_in_period": 2615,
+        "total_stars": 17636,
+        "forks": 3114,
+        "rank": 6,
+        "purpose": "Decepticon is an autonomous AI-driven red\u2011team agent that can perform penetration testing tasks and generate reports via a CLI/TUI.",
+        "category": "Security",
+        "key_themes": [
+          "autonomous",
+          "AI",
+          "red\u2011team",
+          "penetration testing",
+          "LLM",
+          "agent"
+        ],
+        "notable_because": "Unlike the comparison projects, Decepticon specifically targets autonomous red\u2011team operations with a focus on AI\u2011generated exploit workflows and reporting, and it is transitioning to a Rust\u2011based desktop app while still offering a Docker\u2011compose CLI, giving it a unique blend of AI automation and cross\u2011platform deployment.",
+        "first_seen": "2026-12-06",
+        "days_trended": 5,
+        "weeks_trended": 3
       },
       {
         "repo_name": "mksglu/context-mode",
@@ -168,6 +240,24 @@
         "weeks_trended": 8
       },
       {
+        "repo_name": "Zaneris/passenger",
+        "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "language": "C#",
+        "owner_name": "Zaneris",
+        "owner_type": null,
+        "stars_in_period": 521,
+        "total_stars": 1817,
+        "forks": 132,
+        "rank": 7,
+        "purpose": null,
+        "category": "Unknown",
+        "key_themes": [],
+        "notable_because": null,
+        "first_seen": "2026-12-16",
+        "days_trended": 1,
+        "weeks_trended": 1
+      },
+      {
         "repo_name": "shiyu-coder/Kronos",
         "description": "Kronos: A Foundation Model for the Language of Financial Markets",
         "language": "Python",
@@ -192,38 +282,57 @@
         "weeks_trended": 15
       },
       {
-        "repo_name": "mattpocock/skills",
-        "description": "Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
-        "owner_name": "mattpocock",
-        "owner_type": "individual",
-        "stars_in_period": 953,
-        "total_stars": 348512,
-        "forks": 29602,
-        "rank": 9,
-        "purpose": "This repository is a personal directory of skills designed to enhance capabilities in planning, development, and tooling.",
-        "category": "Developer Tools",
-        "key_themes": [
-          "skills",
-          "development",
-          "planning",
-          "tooling",
-          "productivity"
-        ],
+        "repo_name": "horizon-rust/horizon",
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "owner_name": "horizon-rust",
+        "owner_type": null,
+        "stars_in_period": 1040,
+        "total_stars": 14713,
+        "forks": 2600,
+        "rank": 8,
+        "purpose": null,
+        "category": "Unknown",
+        "key_themes": [],
         "notable_because": null,
-        "first_seen": "2026-04-26",
-        "days_trended": 59,
-        "weeks_trended": 21
+        "first_seen": "2026-12-15",
+        "days_trended": 2,
+        "weeks_trended": 1
       },
       {
-        "repo_name": "danieldaeschle/rusty-teams",
-        "description": "A fast, native Microsoft Teams chat client.",
-        "language": "Rust",
-        "owner_name": "danieldaeschle",
-        "owner_type": null,
-        "stars_in_period": 621,
-        "total_stars": 1979,
-        "forks": 221,
+        "repo_name": "jamwithai/production-agentic-rag-course",
+        "description": null,
+        "language": "Python",
+        "owner_name": "jamwithai",
+        "owner_type": "individual",
+        "stars_in_period": 170,
+        "total_stars": 10830,
+        "forks": 2345,
+        "rank": 9,
+        "purpose": "This repository provides a comprehensive course on building a production-grade Retrieval-Augmented Generation (RAG) system for academic research.",
+        "category": "Education",
+        "key_themes": [
+          "RAG",
+          "AI systems",
+          "academic research",
+          "Docker",
+          "FastAPI",
+          "production-grade"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-03-22",
+        "days_trended": 5,
+        "weeks_trended": 5
+      },
+      {
+        "repo_name": "vllm-project/vllm-ascend",
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "language": "Python",
+        "owner_name": "vllm-project",
+        "owner_type": "academic",
+        "stars_in_period": 6,
+        "total_stars": 3335,
+        "forks": 3054,
         "rank": 10,
         "purpose": null,
         "category": "Unknown",
@@ -234,28 +343,46 @@
         "weeks_trended": 1
       },
       {
-        "repo_name": "openai/plugins",
-        "description": "OpenAI Plugins",
-        "language": "JavaScript",
-        "owner_name": "openai",
-        "owner_type": "big_tech",
-        "stars_in_period": 106,
-        "total_stars": 9310,
-        "forks": 1197,
+        "repo_name": "aquasecurity/trivy",
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "language": "Go",
+        "owner_name": "aquasecurity",
+        "owner_type": "open_source_org",
+        "stars_in_period": 77,
+        "total_stars": 40417,
+        "forks": 1056,
         "rank": 11,
-        "purpose": "This repository contains a curated collection of Codex plugin examples.",
-        "category": "Developer Tools",
+        "purpose": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "category": "Security",
         "key_themes": [
-          "plugins",
-          "Codex",
-          "development",
-          "integration",
-          "AI"
+          "containers",
+          "devsecops",
+          "vulnerability",
+          "security-tools",
+          "infrastructure-as-code"
         ],
-        "notable_because": "This repository stands out due to its comprehensive collection of plugins that enhance the capabilities of Codex, providing rich examples for various applications, unlike other trending repositories that focus on singular functionalities.",
-        "first_seen": "2026-06-06",
-        "days_trended": 8,
-        "weeks_trended": 5
+        "notable_because": null,
+        "first_seen": "2026-02-20",
+        "days_trended": 9,
+        "weeks_trended": 6
+      },
+      {
+        "repo_name": "gofiber/fiber",
+        "description": "\u26a1\ufe0f Express inspired web framework written in Go",
+        "language": "Go",
+        "owner_name": "gofiber",
+        "owner_type": null,
+        "stars_in_period": 124,
+        "total_stars": 40613,
+        "forks": 2293,
+        "rank": 12,
+        "purpose": null,
+        "category": "Unknown",
+        "key_themes": [],
+        "notable_because": null,
+        "first_seen": "2026-12-16",
+        "days_trended": 1,
+        "weeks_trended": 1
       }
     ],
     "weekly": [
@@ -266,8 +393,8 @@
         "owner_name": "mksglu",
         "owner_type": "individual",
         "stars_in_period": 5826,
-        "total_stars": 41325,
-        "forks": 2731,
+        "total_stars": 41710,
+        "forks": 2770,
         "rank": 1,
         "purpose": "Context window optimization for AI coding agents, achieving a 98% reduction in tool output across 14 platforms.",
         "category": "Developer Tools",
@@ -290,8 +417,8 @@
         "owner_name": "BitterSecurity",
         "owner_type": "individual",
         "stars_in_period": 5745,
-        "total_stars": 16457,
-        "forks": 2922,
+        "total_stars": 17636,
+        "forks": 3114,
         "rank": 2,
         "purpose": "Decepticon is an autonomous AI-driven red\u2011team agent that can perform penetration testing tasks and generate reports via a CLI/TUI.",
         "category": "Security",
@@ -309,27 +436,28 @@
         "weeks_trended": 3
       },
       {
-        "repo_name": "magnitudedev/magnitude",
-        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "language": "Rust",
-        "owner_name": "magnitudedev",
+        "repo_name": "twobirdsfly/Hentai-Park",
+        "description": "\u8de8\u5e73\u53f0\u6210\u4eba\u5185\u5bb9\u805a\u5408\u5ba2\u6237\u7aef\uff1a\u56fe\u96c6\u3001\u89c6\u9891\u3001\u97f3\u58f0\u3001\u5c0f\u8bf4\u4e0e\u6e38\u620f\u8d44\u6e90\uff0c\u652f\u6301\u805a\u5408\u641c\u7d22\u3001\u6392\u884c\u699c\u3001\u9605\u8bfb\u64ad\u653e\u3001\u8ba2\u9605\u8ffd\u66f4\u3001\u79bb\u7ebf\u4e0b\u8f7d\u4e0e\u9690\u79c1\u4fdd\u62a4 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "owner_name": "twobirdsfly",
         "owner_type": "individual",
-        "stars_in_period": 7804,
-        "total_stars": 20648,
-        "forks": 1712,
+        "stars_in_period": 11968,
+        "total_stars": 18535,
+        "forks": 2167,
         "rank": 3,
-        "purpose": "Provides an open\u2011source inference server that profiles hardware and runs the best local AI models, integrating them with existing agents.",
-        "category": "AI/ML",
+        "purpose": "A cross\u2011platform client that aggregates adult content (images, videos, audio, novels, games) from multiple sites with search, reading, playback, subscription, download and privacy features.",
+        "category": "Productivity",
         "key_themes": [
-          "local model inference",
-          "hardware profiling",
-          "agent integration",
-          "offline privacy",
-          "cross\u2011platform CLI"
+          "adult content aggregation",
+          "cross\u2011platform",
+          "offline download",
+          "privacy controls",
+          "multi\u2011site search",
+          "media playback"
         ],
-        "notable_because": "Unlike generic inference servers, Magnitude auto\u2011profiles hardware to recommend optimal models and offers a seamless CLI onboarding flow that directly plugs into a wide range of existing AI agents, emphasizing privacy and zero token costs.",
-        "first_seen": "2026-09-03",
-        "days_trended": 8,
+        "notable_because": "Unlike the comparison repos which are developer\u2011oriented tools, this project targets end\u2011users with a specialized, all\u2011in\u2011one adult media client, offering extensive platform support and privacy features not found in typical productivity or developer tools.",
+        "first_seen": "2026-12-13",
+        "days_trended": 4,
         "weeks_trended": 2
       },
       {
@@ -339,8 +467,8 @@
         "owner_name": "langbot-app",
         "owner_type": "startup",
         "stars_in_period": 5036,
-        "total_stars": 25102,
-        "forks": 2354,
+        "total_stars": 25268,
+        "forks": 2375,
         "rank": 4,
         "purpose": "Provides an open\u2011source platform to create and deploy AI agents that operate within various chat applications such as Discord, Slack, Telegram, WeChat, and more.",
         "category": "AI/ML",
@@ -357,15 +485,63 @@
         "weeks_trended": 1
       },
       {
+        "repo_name": "MiniMax-AI/minimax-code",
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "language": "TypeScript",
+        "owner_name": "MiniMax-AI",
+        "owner_type": "startup",
+        "stars_in_period": 1218,
+        "total_stars": 3673,
+        "forks": 442,
+        "rank": 5,
+        "purpose": "Provides an open\u2011source agentic coding harness with a terminal UI, CLI, TypeScript/Python SDKs, ACP server, and the Bunny multi\u2011workline coordinator for cost\u2011aware AI\u2011driven development.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "agentic coding",
+          "multi\u2011surface runtime",
+          "cost/attention constraints",
+          "terminal UI",
+          "SDK integration"
+        ],
+        "notable_because": "Unlike the comparison repos, MiniMax Code combines a full\u2011stack local runtime (terminal TUI, headless CLI, SDKs, and ACP server) with a novel \"Bunny\" coordinator that tracks long\u2011lived AI conversations in a SQLite ledger, offering a unified, cost\u2011aware development experience across multiple languages.",
+        "first_seen": "2026-12-11",
+        "days_trended": 2,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "magnitudedev/magnitude",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "owner_name": "magnitudedev",
+        "owner_type": "individual",
+        "stars_in_period": 7804,
+        "total_stars": 21075,
+        "forks": 1737,
+        "rank": 6,
+        "purpose": "Provides an open\u2011source inference server that profiles hardware and runs the best local AI models, integrating them with existing agents.",
+        "category": "AI/ML",
+        "key_themes": [
+          "local model inference",
+          "hardware profiling",
+          "agent integration",
+          "offline privacy",
+          "cross\u2011platform CLI"
+        ],
+        "notable_because": "Unlike generic inference servers, Magnitude auto\u2011profiles hardware to recommend optimal models and offers a seamless CLI onboarding flow that directly plugs into a wide range of existing AI agents, emphasizing privacy and zero token costs.",
+        "first_seen": "2026-09-03",
+        "days_trended": 8,
+        "weeks_trended": 2
+      },
+      {
         "repo_name": "koala73/worldmonitor",
         "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
         "language": "TypeScript",
         "owner_name": "koala73",
         "owner_type": "individual",
         "stars_in_period": 3337,
-        "total_stars": 95050,
-        "forks": 14778,
-        "rank": 5,
+        "total_stars": 95183,
+        "forks": 14790,
+        "rank": 7,
         "purpose": "Real-time global intelligence dashboard for AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking.",
         "category": "AI/ML",
         "key_themes": [
@@ -387,9 +563,9 @@
         "owner_name": "PurpleDoubleD",
         "owner_type": "individual",
         "stars_in_period": 3996,
-        "total_stars": 9409,
-        "forks": 1205,
-        "rank": 6,
+        "total_stars": 9588,
+        "forks": 1228,
+        "rank": 8,
         "purpose": "Provides a single desktop application that runs locally to offer chat, image/video generation, and a coding assistant without requiring Docker, terminals, or cloud services.",
         "category": "AI/ML",
         "key_themes": [
@@ -405,62 +581,14 @@
         "weeks_trended": 1
       },
       {
-        "repo_name": "RinDig/icm-architect",
-        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-        "language": "Python",
-        "owner_name": "RinDig",
-        "owner_type": "individual",
-        "stars_in_period": 3050,
-        "total_stars": 12798,
-        "forks": 1082,
-        "rank": 7,
-        "purpose": "Provides an agent skill that designs or restructures folder-based workspaces using the Interpretable Context Methodology (ICM).",
-        "category": "Productivity",
-        "key_themes": [
-          "ICM",
-          "agent skill",
-          "workspace scaffolding",
-          "folder architecture",
-          "process automation"
-        ],
-        "notable_because": "Unlike the comparison repos, this tool focuses on structuring work via plain folders and markdown rather than providing a full application or service, offering a lightweight, model\u2011agnostic way to represent agent workflows.",
-        "first_seen": "2026-12-06",
-        "days_trended": 3,
-        "weeks_trended": 2
-      },
-      {
-        "repo_name": "stablyai/orca",
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "language": "TypeScript",
-        "owner_name": "stablyai",
-        "owner_type": "startup",
-        "stars_in_period": 19879,
-        "total_stars": 186594,
-        "forks": 12010,
-        "rank": 8,
-        "purpose": "Orca is the ADE for working with a fleet of parallel agents, allowing users to run coding agents with their own subscription on desktop and mobile.",
-        "category": "Developer Tools",
-        "key_themes": [
-          "parallel agents",
-          "AI orchestration",
-          "mobile companion",
-          "development environment",
-          "productivity"
-        ],
-        "notable_because": "Orca stands out by allowing users to run multiple AI coding agents in parallel worktrees, enabling comparison and merging of results, which is not commonly offered by other tools.",
-        "first_seen": "2026-06-24",
-        "days_trended": 8,
-        "weeks_trended": 4
-      },
-      {
         "repo_name": "jesdga95/basalt",
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
         "owner_name": "jesdga95",
         "owner_type": "individual",
         "stars_in_period": 2937,
-        "total_stars": 7457,
-        "forks": 1233,
+        "total_stars": 7668,
+        "forks": 1264,
         "rank": 9,
         "purpose": "Provides a local inference engine for large language models optimized for NVIDIA Blackwell GPUs, exposing OpenAI and Anthropic compatible APIs.",
         "category": "AI/ML",
@@ -477,27 +605,27 @@
         "weeks_trended": 1
       },
       {
-        "repo_name": "hindsightai/hindsight",
-        "description": "Hindsight: Agent Memory That Learns",
+        "repo_name": "KKKKhazix/khazix-skills",
+        "description": "\u6570\u5b57\u751f\u547d\u5361\u5179\u514b\u5f00\u6e90\u7684 AI Skills \u5408\u96c6 | agent-cast\uff08\u591a\u6a21\u578b\u534f\u4f5c\uff09\u3001leader\u3001storage-analyzer\u3001aihot\u3001neat-freak\u3001hv-analysis\u3001khazix-writer \u2014 Claude Code, Codex & 40+ agents",
         "language": "Python",
-        "owner_name": "hindsightai",
-        "owner_type": "startup",
-        "stars_in_period": 8856,
-        "total_stars": 73762,
-        "forks": 9138,
+        "owner_name": "KKKKhazix",
+        "owner_type": "individual",
+        "stars_in_period": 1038,
+        "total_stars": 23952,
+        "forks": 2492,
         "rank": 10,
-        "purpose": "Provides an agent memory system that enables AI agents to learn and retain knowledge over time rather than just recalling conversation history.",
-        "category": "AI/ML",
+        "purpose": "Provides a collection of open\u2011source AI Skills that can be loaded by Claude Code, Codex and other agents to add functionality like multi\u2011model collaboration, goal definition, storage analysis, AI news fetching, project cleanup, analysis reports, and custom writing.",
+        "category": "Developer Tools",
         "key_themes": [
-          "agent memory",
-          "long\u2011term learning",
-          "LLM integration",
-          "open\u2011source SDKs",
-          "cloud service"
+          "AI Skills",
+          "Agent Integration",
+          "Productivity Automation",
+          "Multi\u2011model Collaboration",
+          "Open\u2011source Plugins"
         ],
-        "notable_because": "Unlike many agent memory projects that only store conversation context, Hindsight emphasizes continual learning and provides a unified API across Python, Node, and cloud, positioning it as a more comprehensive, learnable memory layer compared to the more deployment\u2011focused tools in the comparison set.",
-        "first_seen": "2026-12-10",
-        "days_trended": 3,
+        "notable_because": "Unlike the comparison repos that focus on frameworks, UI libraries, or specialized AI platforms, this repo offers ready\u2011to\u2011use, standards\u2011compliant skill packs that work across 40+ agents, enabling immediate functional extensions without writing code.",
+        "first_seen": "2026-12-12",
+        "days_trended": 1,
         "weeks_trended": 1
       },
       {
@@ -532,9 +660,9 @@
         "owner_name": "forcedotcom",
         "owner_type": "big_tech",
         "stars_in_period": 446,
-        "total_stars": 1679,
-        "forks": 474,
-        "rank": 12,
+        "total_stars": 1712,
+        "forks": 477,
+        "rank": 11,
         "purpose": "Provides a curated library of Salesforce agent skills, plugins, and sample apps to enable AI-driven development on the Salesforce platform.",
         "category": "Developer Tools",
         "key_themes": [
@@ -556,9 +684,9 @@
         "owner_name": "NousResearch",
         "owner_type": "startup",
         "stars_in_period": 3788,
-        "total_stars": 273122,
-        "forks": 62585,
-        "rank": 13,
+        "total_stars": 273490,
+        "forks": 62689,
+        "rank": 12,
         "purpose": "Hermes Agent is a self-improving AI agent that learns from experience and interacts across multiple platforms.",
         "category": "AI/ML",
         "key_themes": [
@@ -572,6 +700,30 @@
         "first_seen": "2026-03-01",
         "days_trended": 33,
         "weeks_trended": 13
+      },
+      {
+        "repo_name": "stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "owner_name": "stablyai",
+        "owner_type": "startup",
+        "stars_in_period": 19879,
+        "total_stars": 188506,
+        "forks": 12170,
+        "rank": 13,
+        "purpose": "Orca is the ADE for working with a fleet of parallel agents, allowing users to run coding agents with their own subscription on desktop and mobile.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "parallel agents",
+          "AI orchestration",
+          "mobile companion",
+          "development environment",
+          "productivity"
+        ],
+        "notable_because": "Orca stands out by allowing users to run multiple AI coding agents in parallel worktrees, enabling comparison and merging of results, which is not commonly offered by other tools.",
+        "first_seen": "2026-06-24",
+        "days_trended": 8,
+        "weeks_trended": 4
       },
       {
         "repo_name": "flectar/mail",
@@ -599,15 +751,63 @@
         "weeks_trended": 1
       },
       {
+        "repo_name": "hindsightai/hindsight",
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "owner_name": "hindsightai",
+        "owner_type": "startup",
+        "stars_in_period": 8856,
+        "total_stars": 74002,
+        "forks": 9164,
+        "rank": 14,
+        "purpose": "Provides an agent memory system that enables AI agents to learn and retain knowledge over time rather than just recalling conversation history.",
+        "category": "AI/ML",
+        "key_themes": [
+          "agent memory",
+          "long\u2011term learning",
+          "LLM integration",
+          "open\u2011source SDKs",
+          "cloud service"
+        ],
+        "notable_because": "Unlike many agent memory projects that only store conversation context, Hindsight emphasizes continual learning and provides a unified API across Python, Node, and cloud, positioning it as a more comprehensive, learnable memory layer compared to the more deployment\u2011focused tools in the comparison set.",
+        "first_seen": "2026-12-10",
+        "days_trended": 3,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "RinDig/icm-architect",
+        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+        "language": "Python",
+        "owner_name": "RinDig",
+        "owner_type": "individual",
+        "stars_in_period": 3050,
+        "total_stars": 12968,
+        "forks": 1094,
+        "rank": 15,
+        "purpose": "Provides an agent skill that designs or restructures folder-based workspaces using the Interpretable Context Methodology (ICM).",
+        "category": "Productivity",
+        "key_themes": [
+          "ICM",
+          "agent skill",
+          "workspace scaffolding",
+          "folder architecture",
+          "process automation"
+        ],
+        "notable_because": "Unlike the comparison repos, this tool focuses on structuring work via plain folders and markdown rather than providing a full application or service, offering a lightweight, model\u2011agnostic way to represent agent workflows.",
+        "first_seen": "2026-12-06",
+        "days_trended": 3,
+        "weeks_trended": 2
+      },
+      {
         "repo_name": "DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "language": "JavaScript",
         "owner_name": "DietrichGebert",
         "owner_type": "individual",
         "stars_in_period": 6805,
-        "total_stars": 214062,
-        "forks": 12710,
-        "rank": 15,
+        "total_stars": 214590,
+        "forks": 12755,
+        "rank": 16,
         "purpose": "Provides an AI agent skill that makes code generation ultra\u2011minimal by replacing verbose implementations with single\u2011line solutions.",
         "category": "Developer Tools",
         "key_themes": [
@@ -669,6 +869,55 @@
         "first_seen": "2026-08-27",
         "days_trended": 6,
         "weeks_trended": 3
+      },
+      {
+        "repo_name": "openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "owner_name": "openai",
+        "owner_type": "big_tech",
+        "stars_in_period": 876,
+        "total_stars": 9905,
+        "forks": 1251,
+        "rank": 17,
+        "purpose": "This repository contains a curated collection of Codex plugin examples.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "plugins",
+          "Codex",
+          "development",
+          "integration",
+          "AI"
+        ],
+        "notable_because": "This repository stands out due to its comprehensive collection of plugins that enhance the capabilities of Codex, providing rich examples for various applications, unlike other trending repositories that focus on singular functionalities.",
+        "first_seen": "2026-06-06",
+        "days_trended": 8,
+        "weeks_trended": 5
+      },
+      {
+        "repo_name": "ArnasDon/wacrm",
+        "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "language": "TypeScript",
+        "owner_name": "ArnasDon",
+        "owner_type": "individual",
+        "stars_in_period": 923,
+        "total_stars": 4908,
+        "forks": 8067,
+        "rank": 18,
+        "purpose": "Provides a self\u2011hosted, open\u2011source CRM for WhatsApp Business API with shared inbox, contacts, pipelines, broadcasts, and no\u2011code automations.",
+        "category": "Productivity",
+        "key_themes": [
+          "whatsapp",
+          "crm",
+          "self-hosted",
+          "supabase",
+          "no-code",
+          "nextjs"
+        ],
+        "notable_because": "Unlike many hosted WhatsApp CRM solutions, wacrm is MIT\u2011licensed, fully self\u2011hostable, and leverages Supabase for data/auth, eliminating vendor lock\u2011in and per\u2011seat costs while offering a comparable feature set.",
+        "first_seen": "2026-12-05",
+        "days_trended": 2,
+        "weeks_trended": 1
       }
     ],
     "monthly": [
@@ -679,8 +928,8 @@
         "owner_name": "BaaRai",
         "owner_type": "individual",
         "stars_in_period": 39085,
-        "total_stars": 43073,
-        "forks": 15486,
+        "total_stars": 43862,
+        "forks": 15784,
         "rank": 1,
         "purpose": "Provides a self\u2011hosted, LLM\u2011driven autonomous penetration testing platform that runs real security tools and records evidence\u2011backed findings.",
         "category": "Security",
@@ -703,8 +952,8 @@
         "owner_name": "elementalsouls",
         "owner_type": "individual",
         "stars_in_period": 33071,
-        "total_stars": 38762,
-        "forks": 3613,
+        "total_stars": 38940,
+        "forks": 3632,
         "rank": 2,
         "purpose": "Provides a comprehensive Claude Code skill bundle that equips Claude with bug\u2011hunting and red\u2011team capabilities, including hundreds of vulnerability patterns and attack matrices.",
         "category": "Security",
@@ -722,28 +971,28 @@
         "weeks_trended": 4
       },
       {
-        "repo_name": "p-e-w/heretic",
-        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "repo_name": "mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
-        "owner_name": "p-e-w",
+        "owner_name": "mvanhorn",
         "owner_type": "individual",
-        "stars_in_period": 6804,
-        "total_stars": 47311,
-        "forks": 9932,
+        "stars_in_period": 17325,
+        "total_stars": 85039,
+        "forks": 7715,
         "rank": 3,
-        "purpose": "Heretic is a tool that removes censorship from transformer-based language models without expensive post-training.",
+        "purpose": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary.",
         "category": "AI/ML",
         "key_themes": [
-          "censorship",
-          "language models",
-          "abliteration",
-          "transformer",
-          "automation"
+          "AI",
+          "research",
+          "social media",
+          "trends",
+          "summarization"
         ],
         "notable_because": null,
-        "first_seen": "2026-02-17",
-        "days_trended": 10,
-        "weeks_trended": 7
+        "first_seen": "2026-03-25",
+        "days_trended": 33,
+        "weeks_trended": 9
       },
       {
         "repo_name": "google-labs-code/stitch-skills",
@@ -752,8 +1001,8 @@
         "owner_name": "google-labs-code",
         "owner_type": "open_source_org",
         "stars_in_period": 9279,
-        "total_stars": 18219,
-        "forks": 1821,
+        "total_stars": 18265,
+        "forks": 1823,
         "rank": 4,
         "purpose": "A library of Agent Skills designed to work with the Stitch MCP server, following the Agent Skills open standard.",
         "category": "Developer Tools",
@@ -770,39 +1019,15 @@
         "weeks_trended": 5
       },
       {
-        "repo_name": "mvanhorn/last30days-skill",
-        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-        "language": "Python",
-        "owner_name": "mvanhorn",
-        "owner_type": "individual",
-        "stars_in_period": 17325,
-        "total_stars": 84826,
-        "forks": 7696,
-        "rank": 5,
-        "purpose": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary.",
-        "category": "AI/ML",
-        "key_themes": [
-          "AI",
-          "research",
-          "social media",
-          "trends",
-          "summarization"
-        ],
-        "notable_because": null,
-        "first_seen": "2026-03-25",
-        "days_trended": 33,
-        "weeks_trended": 9
-      },
-      {
         "repo_name": "HKUDS/CLI-Anything",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
         "language": "Python",
         "owner_name": "HKUDS",
         "owner_type": "open_source_org",
         "stars_in_period": 15288,
-        "total_stars": 73953,
-        "forks": 6808,
-        "rank": 6,
+        "total_stars": 74113,
+        "forks": 6827,
+        "rank": 5,
         "purpose": "CLI-Anything aims to make all software agent-native by bridging the gap between AI agents and existing software.",
         "category": "Developer Tools",
         "key_themes": [
@@ -816,6 +1041,30 @@
         "first_seen": "2026-05-18",
         "days_trended": 27,
         "weeks_trended": 8
+      },
+      {
+        "repo_name": "p-e-w/heretic",
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "language": "Python",
+        "owner_name": "p-e-w",
+        "owner_type": "individual",
+        "stars_in_period": 6804,
+        "total_stars": 47394,
+        "forks": 9983,
+        "rank": 6,
+        "purpose": "Heretic is a tool that removes censorship from transformer-based language models without expensive post-training.",
+        "category": "AI/ML",
+        "key_themes": [
+          "censorship",
+          "language models",
+          "abliteration",
+          "transformer",
+          "automation"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-02-17",
+        "days_trended": 10,
+        "weeks_trended": 7
       },
       {
         "repo_name": "EL4CTEO/blender-skills",
@@ -842,9 +1091,9 @@
         "owner_name": "pingdotgg",
         "owner_type": "individual",
         "stars_in_period": 41116,
-        "total_stars": 102045,
-        "forks": 17162,
-        "rank": 8,
+        "total_stars": 102787,
+        "forks": 17264,
+        "rank": 7,
         "purpose": "T3 Code is a minimal web GUI for coding agents, currently supporting Codex and Claude.",
         "category": "AI/ML",
         "key_themes": [
@@ -866,9 +1115,9 @@
         "owner_name": "cursor",
         "owner_type": "open_source_org",
         "stars_in_period": 8931,
-        "total_stars": 25377,
-        "forks": 2943,
-        "rank": 9,
+        "total_stars": 25617,
+        "forks": 2971,
+        "rank": 8,
         "purpose": "Cursor plugin specification and official plugins for popular developer tools.",
         "category": "Developer Tools",
         "key_themes": [
@@ -884,15 +1133,63 @@
         "weeks_trended": 9
       },
       {
+        "repo_name": "Tencent/LoopForge",
+        "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+        "language": "Go",
+        "owner_name": "Tencent",
+        "owner_type": "big_tech",
+        "stars_in_period": 6191,
+        "total_stars": 6762,
+        "forks": 966,
+        "rank": 9,
+        "purpose": "LoopForge provides a self\u2011hosted platform to orchestrate multiple AI coding agents with sandboxed Docker workspaces, SOPs, and human approval gates for repeatable software delivery.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "agent-orchestration",
+          "self-hosted",
+          "coding\u2011agents",
+          "SOP automation",
+          "human\u2011in\u2011the\u2011loop"
+        ],
+        "notable_because": "Unlike the comparison tools, LoopForge combines a wide range of coding agents, Docker sandboxing, and repeatable SOP workflows into a single self\u2011hosted solution, enabling end\u2011to\u2011end AI\u2011assisted code delivery with built\u2011in human approval gates.",
+        "first_seen": "2026-11-14",
+        "days_trended": 3,
+        "weeks_trended": 2
+      },
+      {
+        "repo_name": "stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "owner_name": "stablyai",
+        "owner_type": "startup",
+        "stars_in_period": 60391,
+        "total_stars": 188509,
+        "forks": 12170,
+        "rank": 10,
+        "purpose": "Orca is the ADE for working with a fleet of parallel agents, allowing users to run coding agents with their own subscription on desktop and mobile.",
+        "category": "Developer Tools",
+        "key_themes": [
+          "parallel agents",
+          "AI orchestration",
+          "mobile companion",
+          "development environment",
+          "productivity"
+        ],
+        "notable_because": "Orca stands out by allowing users to run multiple AI coding agents in parallel worktrees, enabling comparison and merging of results, which is not commonly offered by other tools.",
+        "first_seen": "2026-06-24",
+        "days_trended": 8,
+        "weeks_trended": 4
+      },
+      {
         "repo_name": "jingyaogong/minimind",
         "description": "\ud83e\udde0 \u4e24\u5c0f\u65f6\u4ece 0 \u8bad\u51fa\u4f60\u7684 64M \u5927\u6a21\u578b\u3002Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
         "owner_name": "jingyaogong",
         "owner_type": "individual",
         "stars_in_period": 12099,
-        "total_stars": 77118,
-        "forks": 10056,
-        "rank": 10,
+        "total_stars": 77212,
+        "forks": 10068,
+        "rank": 11,
         "purpose": "Train a 64M-parameter GPT from scratch in just 2 hours.",
         "category": "AI/ML",
         "key_themes": [
@@ -914,9 +1211,9 @@
         "owner_name": "anthropics",
         "owner_type": "open_source_org",
         "stars_in_period": 13920,
-        "total_stars": 208493,
-        "forks": 24421,
-        "rank": 11,
+        "total_stars": 208695,
+        "forks": 24438,
+        "rank": 12,
         "purpose": "This repository contains Anthropic's implementation of skills for Claude, allowing for dynamic loading of instructions and resources to enhance performance on specialized tasks.",
         "category": "AI/ML",
         "key_themes": [
@@ -932,38 +1229,14 @@
         "weeks_trended": 8
       },
       {
-        "repo_name": "kajisho5/ffmpeg-skill",
-        "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-        "language": "Python",
-        "owner_name": "kajisho5",
-        "owner_type": "individual",
-        "stars_in_period": 11193,
-        "total_stars": 17043,
-        "forks": 1296,
-        "rank": 12,
-        "purpose": "Provides a local, Python\u2011based FFmpeg toolkit and MCP server that lets AI coding agents edit, process, and verify video/audio files without cloud services.",
-        "category": "Developer Tools",
-        "key_themes": [
-          "ffmpeg",
-          "agent\u2011skill",
-          "local video editing",
-          "MCP server",
-          "Python"
-        ],
-        "notable_because": "Unlike the comparison repos, this project delivers a fully local, zero\u2011API\u2011key video editing skill set for AI agents, emphasizing privacy and self\u2011hosted operation while offering a rich set of 42 FFmpeg tools and a contract\u2011driven MCP interface.",
-        "first_seen": "2026-11-16",
-        "days_trended": 1,
-        "weeks_trended": 1
-      },
-      {
         "repo_name": "obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "owner_name": "obra",
         "owner_type": "individual",
         "stars_in_period": 24466,
-        "total_stars": 338654,
-        "forks": 30212,
+        "total_stars": 339138,
+        "forks": 30254,
         "rank": 13,
         "purpose": "Superpowers is a complete software development workflow for coding agents, utilizing a set of composable skills and instructions.",
         "category": "Developer Tools",
@@ -980,27 +1253,51 @@
         "weeks_trended": 31
       },
       {
-        "repo_name": "stablyai/orca",
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "language": "TypeScript",
-        "owner_name": "stablyai",
-        "owner_type": "startup",
-        "stars_in_period": 60391,
-        "total_stars": 186602,
-        "forks": 12010,
+        "repo_name": "kajisho5/ffmpeg-skill",
+        "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+        "language": "Python",
+        "owner_name": "kajisho5",
+        "owner_type": "individual",
+        "stars_in_period": 11193,
+        "total_stars": 17197,
+        "forks": 1305,
         "rank": 14,
-        "purpose": "Orca is the ADE for working with a fleet of parallel agents, allowing users to run coding agents with their own subscription on desktop and mobile.",
+        "purpose": "Provides a local, Python\u2011based FFmpeg toolkit and MCP server that lets AI coding agents edit, process, and verify video/audio files without cloud services.",
         "category": "Developer Tools",
         "key_themes": [
-          "parallel agents",
-          "AI orchestration",
-          "mobile companion",
-          "development environment",
-          "productivity"
+          "ffmpeg",
+          "agent\u2011skill",
+          "local video editing",
+          "MCP server",
+          "Python"
         ],
-        "notable_because": "Orca stands out by allowing users to run multiple AI coding agents in parallel worktrees, enabling comparison and merging of results, which is not commonly offered by other tools.",
-        "first_seen": "2026-06-24",
-        "days_trended": 8,
+        "notable_because": "Unlike the comparison repos, this project delivers a fully local, zero\u2011API\u2011key video editing skill set for AI agents, emphasizing privacy and self\u2011hosted operation while offering a rich set of 42 FFmpeg tools and a contract\u2011driven MCP interface.",
+        "first_seen": "2026-11-16",
+        "days_trended": 1,
+        "weeks_trended": 1
+      },
+      {
+        "repo_name": "LadybirdBrowser/ladybird",
+        "description": "Truly independent web browser",
+        "language": "Rust",
+        "owner_name": "LadybirdBrowser",
+        "owner_type": "open_source_org",
+        "stars_in_period": 4997,
+        "total_stars": 71963,
+        "forks": 3478,
+        "rank": 15,
+        "purpose": "Ladybird is a truly independent web browser using a novel engine based on web standards.",
+        "category": "Productivity",
+        "key_themes": [
+          "web browser",
+          "independent",
+          "open source",
+          "multi-process architecture",
+          "development"
+        ],
+        "notable_because": null,
+        "first_seen": "2026-02-25",
+        "days_trended": 5,
         "weeks_trended": 4
       },
       {
@@ -1010,9 +1307,9 @@
         "owner_name": "VoltAgent",
         "owner_type": "open_source_org",
         "stars_in_period": 13667,
-        "total_stars": 141084,
-        "forks": 15282,
-        "rank": 15,
+        "total_stars": 141438,
+        "forks": 15304,
+        "rank": 16,
         "purpose": "A collection of DESIGN.md files analysis by popular brand design systems that allows coding agents to generate matching UIs.",
         "category": "AI/ML",
         "key_themes": [
@@ -1052,28 +1349,22 @@
         "weeks_trended": null
       },
       {
-        "repo_name": "LadybirdBrowser/ladybird",
-        "description": "Truly independent web browser",
-        "language": "Rust",
-        "owner_name": "LadybirdBrowser",
-        "owner_type": "open_source_org",
-        "stars_in_period": 4997,
-        "total_stars": 71893,
-        "forks": 3470,
+        "repo_name": "MengTo/Skills",
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+        "language": "HTML",
+        "owner_name": "MengTo",
+        "owner_type": null,
+        "stars_in_period": 2974,
+        "total_stars": 10613,
+        "forks": 1189,
         "rank": 17,
-        "purpose": "Ladybird is a truly independent web browser using a novel engine based on web standards.",
-        "category": "Productivity",
-        "key_themes": [
-          "web browser",
-          "independent",
-          "open source",
-          "multi-process architecture",
-          "development"
-        ],
+        "purpose": null,
+        "category": "Unknown",
+        "key_themes": [],
         "notable_because": null,
-        "first_seen": "2026-02-25",
-        "days_trended": 5,
-        "weeks_trended": 4
+        "first_seen": null,
+        "days_trended": null,
+        "weeks_trended": null
       }
     ]
   },
@@ -1101,27 +1392,31 @@
   "history": [
     {
       "date": "2026-12-16",
-      "repo_count": 11,
+      "repo_count": 17,
       "top_repos": [
-        "heygen-com/hyperframes",
         "twobirdsfly/Hentai-Park",
         "BitterSecurity/Decepticon",
-        "horizon-rust/horizon",
-        "mksglu/context-mode"
+        "heygen-com/hyperframes",
+        "mattpocock/skills",
+        "horizon-rust/horizon"
       ],
       "category_counts": {
+        "Unknown": 5,
+        "AI/ML": 4,
         "Developer Tools": 4,
-        "AI/ML": 3,
-        "Unknown": 2,
-        "Security": 1,
-        "Productivity": 1
+        "Security": 2,
+        "Productivity": 1,
+        "Education": 1
       },
       "language_counts": {
-        "Python": 3,
+        "Python": 5,
         "TypeScript": 2,
-        "Rust": 2,
         "Shell": 2,
-        "JavaScript": 2
+        "JavaScript": 2,
+        "Rust": 2,
+        "Go": 2,
+        "HTML": 1,
+        "C#": 1
       }
     },
     {
@@ -3330,7 +3625,7 @@
         "cluster_id": 1683,
         "x": 3.28948569297791,
         "y": 12.9542713165283,
-        "total_stars": 4576
+        "total_stars": 4908
       },
       {
         "repo_name": "666ghj/BettaFish",
@@ -3365,7 +3660,7 @@
         "cluster_id": 1684,
         "x": 5.07159519195557,
         "y": 13.4116430282593,
-        "total_stars": 95050
+        "total_stars": 95183
       },
       {
         "repo_name": "xai-org/x-algorithm",
@@ -3848,14 +4143,14 @@
         "cluster_id": 1689,
         "x": 2.56877613067627,
         "y": 10.2706422805786,
-        "total_stars": 16458
+        "total_stars": 17636
       },
       {
         "repo_name": "BaaRai/ARTEX",
         "cluster_id": 1689,
         "x": 2.57124328613281,
         "y": 10.3185472488403,
-        "total_stars": 43073
+        "total_stars": 43862
       },
       {
         "repo_name": "datagouv/datagouv-mcp",
@@ -4345,7 +4640,7 @@
         "cluster_id": 1693,
         "x": 5.95653486251831,
         "y": 12.7899789810181,
-        "total_stars": 20648
+        "total_stars": 21075
       },
       {
         "repo_name": "roboflow/rf-detr",
@@ -4485,7 +4780,7 @@
         "cluster_id": 1693,
         "x": 6.53372669219971,
         "y": 12.1801815032959,
-        "total_stars": 7457
+        "total_stars": 7668
       },
       {
         "repo_name": "CJackHwang/ds2api",
@@ -5157,7 +5452,7 @@
         "cluster_id": 1706,
         "x": 1.99878656864166,
         "y": 13.6989498138428,
-        "total_stars": 25377
+        "total_stars": 25617
       },
       {
         "repo_name": "dbt-labs/dbt-core",
@@ -5346,7 +5641,7 @@
         "cluster_id": 1710,
         "x": 4.19192314147949,
         "y": 11.8593196868896,
-        "total_stars": 17043
+        "total_stars": 17197
       },
       {
         "repo_name": "browser-use/video-use",
@@ -5647,7 +5942,7 @@
         "cluster_id": 1715,
         "x": 4.92953109741211,
         "y": 12.1448488235474,
-        "total_stars": 107092
+        "total_stars": 108326
       },
       {
         "repo_name": "NVlabs/Sana",
@@ -6270,7 +6565,7 @@
         "cluster_id": 1723,
         "x": 1.16361618041992,
         "y": 14.1636590957642,
-        "total_stars": 71893
+        "total_stars": 71963
       },
       {
         "repo_name": "ryanmcdermott/clean-code-javascript",
@@ -6361,7 +6656,7 @@
         "cluster_id": 1724,
         "x": 2.16425967216492,
         "y": 15.2589921951294,
-        "total_stars": 73953
+        "total_stars": 74113
       },
       {
         "repo_name": "google/agents-cli",
